@@ -23,7 +23,8 @@ TEXT_SUFFIX = {".py", ".pyi", ".md", ".txt", ".json", ".jsonl", ".csv", ".tsv",
                ".xdc", ".yml", ".yaml", ".toml", ".cfg", ".ini", ".conf", ".sh",
                ".ps1", ".bat", ".cmd", ".rs", ".c", ".h", ".cc", ".cpp", ".hpp",
                ".cu", ".qsl", ".qs", ".js", ".ts", ".css", ".html", ".rst",
-               ".adoc", ".sp", ".mem", ".smv", ".def", ".upf", ".mk", ".cmake"}
+               ".adoc", ".sp", ".mem", ".smv", ".def", ".upf", ".mk", ".cmake",
+               ".svg", ".xml"}
 
 
 def digest(p: Path) -> str:
