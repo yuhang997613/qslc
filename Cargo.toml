@@ -1,0 +1,9 @@
+# Workspace root for the standalone QSL compiler repository.
+#
+# Without this file `cargo` invoked anywhere under this directory walks UP the tree,
+# finds an ancestor workspace (`WeaveSummer/Cargo.toml`) and silently builds *that*
+# workspace instead -- the compiler in this repository would never be compiled or
+# tested. Declaring the workspace here pins every cargo command to this checkout.
+[workspace]
+resolver = "2"
+members = ["qslc"]

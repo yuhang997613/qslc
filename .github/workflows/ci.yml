@@ -11,3 +11,22 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Repository self-check
         run: python verify.py
+
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      # The crate has no dependencies, so --offline resolves without a network and a
+      # stale or missing registry cannot turn this job red for an unrelated reason.
+      - name: Workspace resolution
+        run: cargo metadata --no-deps --offline
+      # `mir::tests::test_bennett_end_to_end_on_real_programs` discovers
+      # papers/*/qsl_gate_v3.qs in the monorepo this repository was extracted from and
+      # asserts the real front-end MIR of that worked example does not clear the
+      # Bennett gate. `papers/` is not exported here, so the test panics on its own
+      # `expect("papers/ must be readable")`. It is skipped BY NAME -- never deleted
+      # and never silently `#[ignore]`d -- so the other 154 tests still gate the
+      # build. See docs/REVIEW.md finding F1.
+      - name: Test (154 tests; corpus test skipped by name)
+        run: cargo test --offline -- --skip mir::tests::test_bennett_end_to_end_on_real_programs
