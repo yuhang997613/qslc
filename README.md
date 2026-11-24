@@ -1,5 +1,9 @@
 # Weave QSLC — the QSL → QIS compiler
 
+[![CI](https://github.com/yuhang997613/weave-qslc/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/weave-qslc/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> Part of the **WeaveSummer** research portfolio — [all repositories](https://github.com/yuhang997613?tab=repositories).
+
 A standalone Rust compiler for **QSL**, the source language of the WeaveSummer
 wave-domain compute stack. It lowers QSL through four intermediate
 representations to **QIS2**, the binary container consumed by the reference
