@@ -1,0 +1,6 @@
+fn main() {
+    let q: wave = qq(0);
+    let s: wave = ewadd();
+    barrier;
+    return s;
+}

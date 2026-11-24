@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.qis binary
+*.qis2 binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.gds binary
+*.oas binary
+*.mem text

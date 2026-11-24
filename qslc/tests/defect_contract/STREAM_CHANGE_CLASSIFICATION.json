@@ -1,0 +1,25 @@
+{
+ "classified_with": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\target\\release\\qslc.exe",
+ "files": 1,
+ "by_defect": {
+  "C36+C31/C37": 1
+ },
+ "rows": [
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_graphics_pipeline.qs",
+   "compile_exit": 0,
+   "n_instructions": 29,
+   "has_branch": false,
+   "branch_ops": [],
+   "n_const_materialisation": 1,
+   "n_legacy_long_li": 0,
+   "n_pass_rd0": 2,
+   "mir_live_mli": 3,
+   "mir_mret": 1,
+   "mir_branch": 0,
+   "mir_instructions": 35,
+   "defect": "C36+C31/C37",
+   "reason": "3 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 1 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 1 constant(s) materialised as TTC zero seed + MSP; 2 PASS(rd=0) return path(s)"
+  }
+ ]
+}

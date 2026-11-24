@@ -1,0 +1,115 @@
+{
+ "affected": [
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_builtins.qs",
+   "gaps": 9,
+   "ops": [
+    "wvconstruct",
+    "wvconstruct",
+    "wdot",
+    "wvconstruct",
+    "wvconstruct",
+    "wvcross",
+    "wvlerp",
+    "wvsat",
+    "wvclamp"
+   ]
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_discard.qs",
+   "gaps": 2,
+   "ops": [
+    "wvconstruct",
+    "wvswiz"
+   ]
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_fs.qs",
+   "gaps": 3,
+   "ops": [
+    "wvswiz",
+    "wvswiz",
+    "wvconstruct"
+   ]
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_graphics_pipeline.qs",
+   "gaps": 8,
+   "ops": [
+    "wtex",
+    "wgeo",
+    "wrt",
+    "wrop",
+    "wdepth",
+    "wcb",
+    "wsync",
+    "wpres"
+   ]
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_matmul.qs",
+   "gaps": 1,
+   "ops": [
+    "wvconstruct"
+   ]
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_sample.qs",
+   "gaps": 2,
+   "ops": [
+    "wvconstruct",
+    "wtex"
+   ]
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_swizzle.qs",
+   "gaps": 6,
+   "ops": [
+    "wvconstruct",
+    "wvswiz",
+    "wvconstruct",
+    "wvswiz",
+    "wvconstruct",
+    "wvswiz"
+   ]
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_vec_types.qs",
+   "gaps": 4,
+   "ops": [
+    "wvconstruct",
+    "wvconstruct",
+    "wvconstruct",
+    "wvconstruct"
+   ]
+  },
+  {
+   "file": "qsl_viz_engine\\out\\_tmp\\shader_vs.qs",
+   "gaps": 4,
+   "ops": [
+    "wgeo",
+    "wtex",
+    "wvconstruct",
+    "wpmat"
+   ]
+  }
+ ],
+ "op_frequency": {
+  "wvconstruct": 16,
+  "wdot": 1,
+  "wvcross": 1,
+  "wvlerp": 1,
+  "wvsat": 1,
+  "wvclamp": 1,
+  "wvswiz": 6,
+  "wtex": 3,
+  "wgeo": 2,
+  "wrt": 1,
+  "wrop": 1,
+  "wdepth": 1,
+  "wcb": 1,
+  "wsync": 1,
+  "wpres": 1,
+  "wpmat": 1
+ }
+}

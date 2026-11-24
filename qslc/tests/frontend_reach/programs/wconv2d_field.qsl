@@ -1,0 +1,9 @@
+// front-end reachability fixture: the 2-D wave convolution, reached by name.
+// The operand names the wave field the executing unit transforms; the 3x3 window is
+// the unit's, so this encoding carries no window/size argument (see run_frontend_reach.py).
+fn main() {
+    let q: wave = qq(0);
+    let g: wave = wconv2d(q);
+    barrier;
+    return g;
+}

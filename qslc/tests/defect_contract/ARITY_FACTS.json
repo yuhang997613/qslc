@@ -1,0 +1,142 @@
+{
+ "compiling_files": 36,
+ "scanned_files": 76,
+ "builtin_arity_band": {
+  "emq_cpmg": [
+   1,
+   1,
+   2
+  ],
+  "emq_rabi": [
+   1,
+   2,
+   4
+  ],
+  "mac": [
+   2,
+   2,
+   2
+  ],
+  "mma": [
+   1,
+   1,
+   1
+  ],
+  "mrt": [
+   1,
+   1,
+   16
+  ],
+  "msp": [
+   2,
+   2,
+   4
+  ],
+  "pop_poe": [
+   1,
+   1,
+   1
+  ],
+  "pop_pqc": [
+   1,
+   1,
+   1
+  ],
+  "pop_ptr": [
+   1,
+   1,
+   1
+  ],
+  "qent": [
+   1,
+   1,
+   3
+  ],
+  "qft": [
+   1,
+   2,
+   11
+  ],
+  "qq": [
+   1,
+   1,
+   12
+  ],
+  "qwt": [
+   1,
+   2,
+   6
+  ],
+  "ttc": [
+   1,
+   2,
+   3
+  ],
+  "watt": [
+   1,
+   2,
+   12
+  ],
+  "wcb": [
+   3,
+   3,
+   1
+  ],
+  "wconv": [
+   1,
+   2,
+   17
+  ],
+  "wdepth": [
+   3,
+   3,
+   1
+  ],
+  "wgeo": [
+   2,
+   2,
+   2
+  ],
+  "wnorm": [
+   0,
+   1,
+   4
+  ],
+  "wpmat": [
+   2,
+   2,
+   1
+  ],
+  "wpool": [
+   1,
+   2,
+   8
+  ],
+  "wpres": [
+   2,
+   2,
+   1
+  ],
+  "wrop": [
+   3,
+   3,
+   1
+  ],
+  "wrt": [
+   2,
+   2,
+   1
+  ],
+  "wsync": [
+   0,
+   0,
+   1
+  ],
+  "wtex": [
+   2,
+   2,
+   2
+  ]
+ },
+ "note": "min..max arity observed among programs that the compiler currently accepts"
+}

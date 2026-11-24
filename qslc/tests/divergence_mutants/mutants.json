@@ -1,0 +1,139 @@
+{
+  "schema": "weave_summer.qsl_divergence_mutants/v1",
+  "purpose": "Re-injectable mutants for the three RTL-vs-model divergences that the frozen v3.4 evidence base records as A_vs_RTL = 1104/1143.  Each mutant restores exactly one defect in a scratch copy of qis_rtl_v35/qis_qext2.v so the frozen number, and each defect's share of it, can be reproduced on demand after the fix.",
+  "why_this_shape": "The divergences are a property of the executed hardware, not of a model: model A (qslc/src/sim.rs) and model C (papers/OOPSLA2027R1_QSL/indep/isa_ref.py) already implement the corrected reading on all three.  The mutant therefore has to be an RTL mutant.  Model A is measured by running the real simulator, so restoring the defect in the hardware is the only way to move A_vs_RTL.",
+  "how_to_run": "python qslc/tests/divergence_mutants/run_mutants.py",
+  "harness": "papers/OOPSLA2027R1_QSL/extern/run_external_validation.py, driven through QSL_RTL_QEXT2 (mutated RTL source) and QSL_RTL_TAG (artifact suffix).  EXT stays on the frozen as-coded readings, so RTL_vs_EXT remains a transcription check and A_vs_RTL is model-versus-hardware.",
+  "invariants": {
+    "instructions_executed": 1143,
+    "input_vectors": 39,
+    "operations_covered": 14,
+    "qis_rtl_must_stay_byte_identical": true
+  },
+  "derivation": {
+    "note": "Both columns are derived, not fitted. Let n = {qifft: 28, qphase: 10, qrd: 1} be the number of vectors each defect costs, and let D be the set of defects a mutant RESTORES.",
+    "A_vs_RTL": "1143 - sum(n[d] for d in D).  Model A implements the corrected reading on all three, so it disagrees with the mutant exactly on the defects the mutant puts back.",
+    "RTL_vs_EXT": "1143 - sum(n[d] for d NOT in D).  EXT transcribes the v3.4 readings of ALL THREE defects, so the mutant agrees with it on precisely the defects the mutant restores.",
+    "why_RTL_vs_EXT_is_not_1143_for_a_partial_mutant": "A mutant that restores only ONE defect is still corrected on the other two, and the as-coded EXT is not: the remaining two defects are disagreements. Only M-FROZEN-ALL, which restores all three, can reach RTL_vs_EXT = 1143/1143.",
+    "A_vs_EXT_is_always_1104_for_a_partial_mutant": "EXT is fully as-coded while model A is fully corrected, so they differ on all 39 vectors whatever the mutant hardware does. A_vs_EXT is therefore not diagnostic of a single mutant; A_vs_RTL is."
+  },
+  "mutants": [
+    {
+      "id": "M-FROZEN-ALL",
+      "defect": "all three defects, i.e. the frozen v3.4 module itself",
+      "source": "qis_rtl/qis_qext2.v",
+      "patches": [],
+      "citations": [
+        "docs/QIS_ISA_SPEC.md is SILENT on qifft/qphase/qrd -- none of them is in its 45-instruction table",
+        "arbiter is the module banner qis_qext2.v:1-8; see qis_rtl_v35/README.md"
+      ],
+      "expected": {
+        "A_vs_RTL": "1104/1143",
+        "A_vs_EXT": "1104/1143",
+        "RTL_vs_EXT": "1143/1143",
+        "A_vs_C": "1143/1143"
+      },
+      "note": "This is THE frozen paper state. Reproducing it is the T4 acceptance condition: if this row does not come back 1104/1143 the fix is not complete."
+    },
+    {
+      "id": "M-QIFFT-12BIT-SLICE",
+      "defect": "qifft output slice is 12 bits, so the lane is zero-extended into [0,4095] and can never be negative",
+      "citations": [
+        "IEEE 1800-2017 section 11.8.2 -- a part-select of a signed vector is unsigned",
+        "qis_qext2.v:86-87 (frozen) selects sr[29:18]; qis_qext2.v:71-72 selects sr[29:14], 16 bits",
+        "qis_qext2.v:2 declares 16-bit Q1.14 lanes, in which bit 15 is the sign bit"
+      ],
+      "patches": [
+        {
+          "file": "qis_qext2.v",
+          "find": "psi_re_out[k*16 +: 16] <= sr[33:18];   // FIX 2: was sr[29:18] (12 bits, zero-extended)",
+          "replace": "psi_re_out[k*16 +: 16] <= sr[29:18];"
+        },
+        {
+          "file": "qis_qext2.v",
+          "find": "psi_im_out[k*16 +: 16] <= si[33:18];   // FIX 2: was si[29:18]",
+          "replace": "psi_im_out[k*16 +: 16] <= si[29:18];"
+        }
+      ],
+      "expected": {
+        "A_vs_RTL": "1115/1143",
+        "A_vs_EXT": "1104/1143",
+        "RTL_vs_EXT": "1132/1143"
+      },
+      "expected_divergent_vectors": 28,
+      "expected_divergent_vectors_RTL_vs_EXT": 11,
+      "note": "28 = the qifft vectors that diverge in the frozen matrix (A_vs_RTL qifft 11/39). Both output slices carry the defect, which is why the vector count 28 exceeds the 25 vectors whose REAL part differs (EXTERNAL_VALIDATION.json .qiifft_output_slice.per_vector counts the re part only, while the pairwise matrix compares re and im)."
+    },
+    {
+      "id": "M-QPHASE-UNSIGNED-4LANE",
+      "defect": "qphase reads 4 lanes as raw unsigned containers, so both sums are non-negative, the guards are always true and 6 of the 8 declared octants are dead code",
+      "citations": [
+        "$signed({16'd0, lane}) has bit 31 = 0, so no sign extension happens",
+        "qis_qext2.v:2 declares the lanes Q1.14, and the sibling read at qis_qext2.v:65 uses $signed(lane)",
+        "qis_qext2.v:7 declares a 3-bit octant code of the FIELD vector sum"
+      ],
+      "patches": [
+        {
+          "file": "qis_qext2.v",
+          "find": "wire signed [31:0] sum_re = $signed(psi_re_in[  0 +: 16]) + $signed(psi_re_in[ 16 +: 16])\n                            + $signed(psi_re_in[ 32 +: 16]) + $signed(psi_re_in[ 48 +: 16])\n                            + $signed(psi_re_in[ 64 +: 16]) + $signed(psi_re_in[ 80 +: 16])\n                            + $signed(psi_re_in[ 96 +: 16]) + $signed(psi_re_in[112 +: 16])\n                            + $signed(psi_re_in[128 +: 16]) + $signed(psi_re_in[144 +: 16])\n                            + $signed(psi_re_in[160 +: 16]) + $signed(psi_re_in[176 +: 16])\n                            + $signed(psi_re_in[192 +: 16]) + $signed(psi_re_in[208 +: 16])\n                            + $signed(psi_re_in[224 +: 16]) + $signed(psi_re_in[240 +: 16]);",
+          "replace": "wire signed [31:0] sum_re = $signed({16'd0, psi_re_in[0 +: 16]}) + $signed({16'd0, psi_re_in[16 +: 16]}) + $signed({16'd0, psi_re_in[32 +: 16]}) + $signed({16'd0, psi_re_in[48 +: 16]});"
+        },
+        {
+          "file": "qis_qext2.v",
+          "find": "wire signed [31:0] sum_im = $signed(psi_im_in[  0 +: 16]) + $signed(psi_im_in[ 16 +: 16])\n                            + $signed(psi_im_in[ 32 +: 16]) + $signed(psi_im_in[ 48 +: 16])\n                            + $signed(psi_im_in[ 64 +: 16]) + $signed(psi_im_in[ 80 +: 16])\n                            + $signed(psi_im_in[ 96 +: 16]) + $signed(psi_im_in[112 +: 16])\n                            + $signed(psi_im_in[128 +: 16]) + $signed(psi_im_in[144 +: 16])\n                            + $signed(psi_im_in[160 +: 16]) + $signed(psi_im_in[176 +: 16])\n                            + $signed(psi_im_in[192 +: 16]) + $signed(psi_im_in[208 +: 16])\n                            + $signed(psi_im_in[224 +: 16]) + $signed(psi_im_in[240 +: 16]);",
+          "replace": "wire signed [31:0] sum_im = $signed({16'd0, psi_im_in[0 +: 16]}) + $signed({16'd0, psi_im_in[16 +: 16]}) + $signed({16'd0, psi_im_in[32 +: 16]}) + $signed({16'd0, psi_im_in[48 +: 16]});"
+        }
+      ],
+      "expected": {
+        "A_vs_RTL": "1133/1143",
+        "A_vs_EXT": "1104/1143",
+        "RTL_vs_EXT": "1114/1143"
+      },
+      "expected_divergent_vectors": 10,
+      "expected_divergent_vectors_RTL_vs_EXT": 29,
+      "note": "10 = the vectors where the signed and unsigned readings differ, which is exactly the frozen A_vs_RTL qphase count 29/39. This mutant restores BOTH qphase sub-defects (sign and window) at once, because they are a single reduction expression."
+    },
+    {
+      "id": "M-QRD-16BIT-METRIC",
+      "defect": "qrd accumulates |re|+|im| into a 16-bit register, so the largest metric the field can express (65536) wraps to 0 and the lane holding it is never selected",
+      "citations": [
+        "qis_qext2.v:8 -- 'keep the lane with the largest |re|+|im|'",
+        "qis_qext2.v:27 (frozen) declares `reg [15:0] best_val, v;`",
+        "|re|+|im| <= 32768+32768 = 65536 = 2^16 needs 17 bits"
+      ],
+      "patches": [
+        {
+          "file": "qis_qext2.v",
+          "find": "  reg [31:0] best_val, v;",
+          "replace": "  reg [15:0] best_val, v;"
+        },
+        {
+          "file": "qis_qext2.v",
+          "find": "              v = {16'd0, mag_re} + {16'd0, mag_im};   // FIX 3: 32-bit sum, was a wrapping 16-bit sum",
+          "replace": "              v = mag_re + mag_im;"
+        },
+        {
+          "file": "qis_qext2.v",
+          "find": "            best_idx = 0; best_val = 32'd0;",
+          "replace": "            best_idx = 0; best_val = 16'd0;"
+        }
+      ],
+      "expected": {
+        "A_vs_RTL": "1142/1143",
+        "A_vs_EXT": "1104/1143",
+        "RTL_vs_EXT": "1105/1143"
+      },
+      "expected_divergent_vectors": 1,
+      "expected_divergent_vectors_RTL_vs_EXT": 38,
+      "note": "1 = the single vector EXTERNAL_VALIDATION.json records as qrd_wrap_selects_other, which is the whole of the frozen A_vs_RTL qrd count 38/39."
+    }
+  ],
+  "sum_check": {
+    "statement": "The per-defect shares must account for the frozen total exactly. 28 + 10 + 1 = 39 divergent vectors, and 1143 - 39 = 1104.",
+    "qifft": 28,
+    "qphase": 10,
+    "qrd": 1,
+    "total_divergent": 39,
+    "frozen_A_vs_RTL": "1104/1143"
+  }
+}

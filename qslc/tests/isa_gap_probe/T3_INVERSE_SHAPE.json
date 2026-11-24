@@ -1,0 +1,129 @@
+{
+  "schema": "weave_summer.bennett.t3_inverse_shape/v1",
+  "question": "At the operand shape the corpus's qft/qq sites actually have, does the proposed inverse restore the destination's pre-value?",
+  "rule": "the rule the repository already applies to the qq row, inverse_surface/cost/COST_MODEL.md:87: the destination's pre-value must be a function of the surviving registers",
+  "summary": {
+    "sites_shapes_measured": 6,
+    "corpus_shape_restores_state": false,
+    "inplace_shape_restores_state": true,
+    "by_shape": {
+      "corpus": {
+        "n": 3,
+        "restored": 0
+      },
+      "func": {
+        "n": 1,
+        "restored": 0
+      },
+      "inplace": {
+        "n": 0,
+        "restored": 0
+      }
+    },
+    "corpus_operand_shapes_in_the_14_in_place_sites": {
+      "qft": "3 sites, all dest != src1 (qsl_gate_pass.qs idx 3: %r3 vs a; qsl_gate_v2.qs and qsl_gate_v3.qs idx 0: %r1 vs in0)",
+      "qq": "1 site, dest != src1 (test_full_stack.qs idx 1: %r1 vs %r2)"
+    }
+  },
+  "cases": [
+    {
+      "case": "qft corpus shape: QFT rd=1 rs1=3 ; QFT_INV rd=1 rs1=3",
+      "shape": "corpus (inverse takes the forward's SOURCE)",
+      "forward_words": [
+        "0x00203104"
+      ],
+      "inverse_words": [
+        "0x00203196"
+      ],
+      "destination_register": "r1",
+      "destination_pre_value": 5,
+      "forward_source_value": 1,
+      "destination_after_roundtrip": 2863311531,
+      "exit_code": 0,
+      "refusal": null,
+      "state_restored": false,
+      "note": "this is what mir.rs carry_inverse_state wires: rev.src1 = fwd.src1.  r1 ends at X, not at its pre-value A, so the destination is not restored"
+    },
+    {
+      "case": "qft corpus shape with the operand the state rule would want: QFT rd=1 rs1=3 ; QFT_INV rd=1 rs1=1",
+      "shape": "corpus, inverse re-wired to read the destination",
+      "forward_words": [
+        "0x00203104"
+      ],
+      "inverse_words": [
+        "0x00201196"
+      ],
+      "destination_register": "r1",
+      "destination_pre_value": 5,
+      "forward_source_value": 1,
+      "destination_after_roundtrip": 1,
+      "exit_code": 0,
+      "refusal": null,
+      "state_restored": false,
+      "note": "even reading the destination (r1 = X*f -> r1*f^-1 = X) does not restore r1: the forward write is a function of r3 alone, so r1's pre-value is unrecoverable"
+    },
+    {
+      "case": "qft in-place shape: QFT rd=1 rs1=1 ; QFT_INV rd=1 rs1=1",
+      "shape": "in-place (dest == src1)",
+      "forward_words": [
+        "0x00201104"
+      ],
+      "inverse_words": [
+        "0x00201196"
+      ],
+      "destination_register": "r1",
+      "destination_pre_value": 5,
+      "forward_source_value": 1,
+      "destination_after_roundtrip": 5,
+      "exit_code": 0,
+      "refusal": null,
+      "state_restored": true,
+      "note": "the only shape whose inverse exists: the forward reads what it writes, so r1*f*f^-1 = r1 exactly.  No corpus site has this shape"
+    },
+    {
+      "case": "qft functional round trip (the proposal's own form): QFT rd=2 rs1=1 ; QFT_INV rd=1 rs1=2",
+      "shape": "func",
+      "rc": 0,
+      "refusal": null,
+      "destination_register": "r1",
+      "destination_after_roundtrip": 1,
+      "note": "recovers the forward's INPUT from its OUTPUT into r1, which the forward never wrote: r1 is unchanged because nothing changed it.  It is the functional inverse f^-1 . f = id, not an uncompute"
+    },
+    {
+      "case": "qq corpus shape: QQ rd=1 rs1=3 ; QQ rd=1 rs1=3",
+      "shape": "corpus (dest != src1: a copy)",
+      "forward_words": [
+        "0x00003100"
+      ],
+      "inverse_words": [
+        "0x00003100"
+      ],
+      "destination_register": "r1",
+      "destination_pre_value": 5,
+      "forward_source_value": 1,
+      "destination_after_roundtrip": 1,
+      "exit_code": 0,
+      "refusal": null,
+      "state_restored": false,
+      "note": "the forward destroys r1's pre-value; re-executing the copy is a no-op, so r1 ends at X, not at A -- exactly what COST_MODEL.md:87 already records"
+    },
+    {
+      "case": "qq in-place shape: QQ rd=1 rs1=1",
+      "shape": "in-place (dest == src1)",
+      "forward_words": [
+        "0x00001100"
+      ],
+      "inverse_words": [
+        "0x00001100"
+      ],
+      "destination_register": "r1",
+      "destination_pre_value": 5,
+      "forward_source_value": 1,
+      "destination_after_roundtrip": 5,
+      "exit_code": 0,
+      "refusal": null,
+      "state_restored": true,
+      "note": "the self-copy is the identity, so it is trivially its own inverse.  No corpus site has this shape"
+    }
+  ]
+}

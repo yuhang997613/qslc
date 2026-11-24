@@ -1,0 +1,7 @@
+fn main() {
+    let q: wave = qq(0);
+    let k: wave = qq(1);
+    let s: wave = dot(q, k);
+    barrier;
+    return s;
+}

@@ -1,0 +1,92 @@
+{
+  "schema": "weave_summer.qslc.encoding_gap_classification/v1",
+  "claim": "model",
+  "source_evidence": "qslc/tests/defect_contract/ENCODING_GAP_EVIDENCE.json",
+  "classes": {
+    "a_emittable_not_emitted": {
+      "description": "目标 ISA 可表达 / 可由 lane expansion 或现有 SCALAR/MOP lane 组合表达，只是 qslc 当前未发射。",
+      "handling": "补 qslc 发射测试；缺口数只允许下降。"
+    },
+    "b_target_no_hardware": {
+      "description": "需要纹理/渲染目标/资源/屏障等 QIS2 没有的硬件语义，当前默认硬拒绝是正确行为。",
+      "handling": "保持显式拒绝 + 原因；若未来 SSOT 扩页，另立 Q4c 项目。"
+    },
+    "c_requires_ssot_extension": {
+      "description": "需要新增 SSOT 操作码/页（例如新的 QSYN 子码），不属于 v2.1 现有目标核。",
+      "handling": "单独立项；不允许先发 NOP 或假编码。"
+    }
+  },
+  "ops": {
+    "wvconstruct": {
+      "class": "a_emittable_not_emitted",
+      "reason": "向量构造可由 lane expansion 物化；qslc MIR 已能做静态 lane 展开，缺的是发射路径。"
+    },
+    "wvswiz": {
+      "class": "a_emittable_not_emitted",
+      "reason": "swizzle 是静态 lane 重排，可由 lane expansion 表达。"
+    },
+    "wdot": {
+      "class": "a_emittable_not_emitted",
+      "reason": "点积可由 MAC/MOP lane 组合表达。"
+    },
+    "wvcross": {
+      "class": "a_emittable_not_emitted",
+      "reason": "叉积可由乘加 lane 组合表达。"
+    },
+    "wvlerp": {
+      "class": "a_emittable_not_emitted",
+      "reason": "lerp = a + t*(b-a)，乘法/加法 lane 可表达。"
+    },
+    "wvsat": {
+      "class": "a_emittable_not_emitted",
+      "reason": "饱和需要把上下界物化到寄存器；qslc 已有宽立即数/常量车道契约，属于发射缺口而非硬件缺口。"
+    },
+    "wvclamp": {
+      "class": "a_emittable_not_emitted",
+      "reason": "clamp 可由 min/max lane 组合表达。"
+    },
+    "wgeo": {
+      "class": "a_emittable_not_emitted",
+      "reason": "几何管线阶段可由现有向量 lane + MOP 表达，属于前端 dialect 未落硬件。"
+    },
+    "wpmat": {
+      "class": "a_emittable_not_emitted",
+      "reason": "投影矩阵乘加可由 MOP/MOPX lane 组合表达。"
+    },
+    "wtex": {
+      "class": "b_target_no_hardware",
+      "reason": "纹理采样依赖 texture resource 语义，QIS2 没有对应资源/采样编码。"
+    },
+    "wrt": {
+      "class": "b_target_no_hardware",
+      "reason": "render target 写入依赖帧缓冲资源语义，不在 QIS2 编码面内。"
+    },
+    "wrop": {
+      "class": "b_target_no_hardware",
+      "reason": "固定功能 render op 需要图形管线硬件；当前目标核不提供。"
+    },
+    "wdepth": {
+      "class": "b_target_no_hardware",
+      "reason": "深度缓冲比较/写入需要图形专用状态，QIS2 无编码。"
+    },
+    "wcb": {
+      "class": "b_target_no_hardware",
+      "reason": "常量缓冲绑定是资源系统语义，不是指令编码。"
+    },
+    "wsync": {
+      "class": "b_target_no_hardware",
+      "reason": "图形阶段同步需要管线屏障/资源 hazard 模型；QIS2 只有 BARRIER，不能冒充。"
+    },
+    "wpres": {
+      "class": "b_target_no_hardware",
+      "reason": "present/呈现是显示资源语义，不在 QIS2 编码面内。"
+    }
+  },
+  "summary": {
+    "n_ops": 16,
+    "n_a": 9,
+    "n_b": 7,
+    "n_c": 0
+  },
+  "honesty": "分类是 Q4 规划评审结论（claim=model），不是 qslc 重跑结论；qslc 默认仍对未列编码运算硬拒绝。"
+}

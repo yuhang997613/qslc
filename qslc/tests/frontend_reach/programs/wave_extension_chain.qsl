@@ -1,0 +1,15 @@
+// front-end reachability fixture: all six newly wired surfaces in one program, in the order
+// the 2-D family and the elementwise family are meant to compose. The whole chain is checked
+// against the RTL formulas lane by lane (see run_frontend_reach.py), so this is the test that
+// the six names are not merely accepted but compose in the order the source writes them.
+fn main() {
+    let q: wave = qq(0);
+    let g: wave = wconv2d(q);
+    let p: wave = wpool2d(g);
+    let n: wave = wnorm2d(p);
+    let a: wave = ewadd(n);
+    let m: wave = ewmul(a);
+    let e: scalar = ewsum(m);
+    barrier;
+    return e;
+}

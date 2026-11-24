@@ -1,0 +1,7 @@
+// front-end reachability fixture: elementwise wave addition (re + im, lane by lane).
+fn main() {
+    let q: wave = qq(0);
+    let a: wave = ewadd(q);
+    barrier;
+    return a;
+}

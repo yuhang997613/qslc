@@ -1,0 +1,7 @@
+// front-end reachability fixture: elementwise wave multiplication ((re*im)>>8, lane by lane).
+fn main() {
+    let q: wave = qq(0);
+    let m: wave = ewmul(q);
+    barrier;
+    return m;
+}

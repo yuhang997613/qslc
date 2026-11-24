@@ -1,0 +1,458 @@
+[
+  {
+    "program": "demo.qs",
+    "source": "qslc/demo.qs",
+    "site_ordinal": 1,
+    "index": 1,
+    "op": "MWop",
+    "func": "wconv",
+    "dest": "%r1",
+    "imm": 4,
+    "later_wave_ops": [
+      {
+        "index": 3,
+        "op": "MWop",
+        "func": "watt",
+        "dest": "%r3",
+        "src1": "psi",
+        "src2": ""
+      },
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r5",
+        "src1": "conv",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "demo.qs",
+    "source": "qslc/demo.qs",
+    "site_ordinal": 2,
+    "index": 3,
+    "op": "MWop",
+    "func": "watt",
+    "dest": "%r3",
+    "imm": 8,
+    "later_wave_ops": [
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r5",
+        "src1": "conv",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "qsl_gate_pass.qs",
+    "source": "papers/Bennett_Compiler/qsl_gate_pass.qs",
+    "site_ordinal": 3,
+    "index": 3,
+    "op": "MQop",
+    "func": "qft",
+    "dest": "%r3",
+    "imm": 2,
+    "later_wave_ops": [
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "watt",
+        "dest": "%r4",
+        "src1": "b",
+        "src2": ""
+      },
+      {
+        "index": 6,
+        "op": "MWop",
+        "func": "wnorm",
+        "dest": "%r6",
+        "src1": "c",
+        "src2": ""
+      },
+      {
+        "index": 8,
+        "op": "MQop",
+        "func": "qq",
+        "dest": "%r7",
+        "src1": "d",
+        "src2": ""
+      },
+      {
+        "index": 10,
+        "op": "MQop",
+        "func": "qent",
+        "dest": "%r8",
+        "src1": "e",
+        "src2": "e"
+      },
+      {
+        "index": 12,
+        "op": "MQop",
+        "func": "qwt",
+        "dest": "%r9",
+        "src1": "f",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "qsl_gate_pass.qs",
+    "source": "papers/Bennett_Compiler/qsl_gate_pass.qs",
+    "site_ordinal": 4,
+    "index": 5,
+    "op": "MWop",
+    "func": "watt",
+    "dest": "%r4",
+    "imm": 8,
+    "later_wave_ops": [
+      {
+        "index": 6,
+        "op": "MWop",
+        "func": "wnorm",
+        "dest": "%r6",
+        "src1": "c",
+        "src2": ""
+      },
+      {
+        "index": 8,
+        "op": "MQop",
+        "func": "qq",
+        "dest": "%r7",
+        "src1": "d",
+        "src2": ""
+      },
+      {
+        "index": 10,
+        "op": "MQop",
+        "func": "qent",
+        "dest": "%r8",
+        "src1": "e",
+        "src2": "e"
+      },
+      {
+        "index": 12,
+        "op": "MQop",
+        "func": "qwt",
+        "dest": "%r9",
+        "src1": "f",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "qsl_gate_v2.qs",
+    "source": "papers/Bennett_Compiler/qsl_gate_v2.qs",
+    "site_ordinal": 5,
+    "index": 0,
+    "op": "MQop",
+    "func": "qft",
+    "dest": "%r1",
+    "imm": 2,
+    "later_wave_ops": [
+      {
+        "index": 1,
+        "op": "MWop",
+        "func": "wnorm",
+        "dest": "%r2",
+        "src1": "a",
+        "src2": ""
+      },
+      {
+        "index": 3,
+        "op": "MQop",
+        "func": "qq",
+        "dest": "%r3",
+        "src1": "b",
+        "src2": ""
+      },
+      {
+        "index": 5,
+        "op": "MQop",
+        "func": "qent",
+        "dest": "%r4",
+        "src1": "c",
+        "src2": "c"
+      },
+      {
+        "index": 7,
+        "op": "MQop",
+        "func": "qwt",
+        "dest": "%r5",
+        "src1": "d",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "qsl_gate_v3.qs",
+    "source": "papers/Bennett_Compiler/qsl_gate_v3.qs",
+    "site_ordinal": 6,
+    "index": 0,
+    "op": "MQop",
+    "func": "qft",
+    "dest": "%r1",
+    "imm": 2,
+    "later_wave_ops": [
+      {
+        "index": 1,
+        "op": "MWop",
+        "func": "wnorm",
+        "dest": "%r2",
+        "src1": "a",
+        "src2": ""
+      },
+      {
+        "index": 3,
+        "op": "MQop",
+        "func": "qq",
+        "dest": "%r3",
+        "src1": "b",
+        "src2": ""
+      },
+      {
+        "index": 5,
+        "op": "MQop",
+        "func": "qent",
+        "dest": "%r4",
+        "src1": "c",
+        "src2": "c"
+      },
+      {
+        "index": 7,
+        "op": "MQop",
+        "func": "qwt",
+        "dest": "%r5",
+        "src1": "d",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_full_stack.qs",
+    "source": "papers/PAPERS_2027/workloads/test_full_stack.qs",
+    "site_ordinal": 7,
+    "index": 1,
+    "op": "MQop",
+    "func": "qq",
+    "dest": "%r1",
+    "imm": 2,
+    "later_wave_ops": [
+      {
+        "index": 3,
+        "op": "MWop",
+        "func": "wconv",
+        "dest": "%r3",
+        "src1": "psi",
+        "src2": ""
+      },
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "watt",
+        "dest": "%r5",
+        "src1": "conv",
+        "src2": ""
+      },
+      {
+        "index": 7,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r7",
+        "src1": "attn",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_full_stack.qs",
+    "source": "papers/PAPERS_2027/workloads/test_full_stack.qs",
+    "site_ordinal": 8,
+    "index": 3,
+    "op": "MWop",
+    "func": "wconv",
+    "dest": "%r3",
+    "imm": 4,
+    "later_wave_ops": [
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "watt",
+        "dest": "%r5",
+        "src1": "conv",
+        "src2": ""
+      },
+      {
+        "index": 7,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r7",
+        "src1": "attn",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_full_stack.qs",
+    "source": "papers/PAPERS_2027/workloads/test_full_stack.qs",
+    "site_ordinal": 9,
+    "index": 5,
+    "op": "MWop",
+    "func": "watt",
+    "dest": "%r5",
+    "imm": 8,
+    "later_wave_ops": [
+      {
+        "index": 7,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r7",
+        "src1": "attn",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_graphics_pipeline.qs",
+    "source": "papers/PAPERS_2027/workloads/test_graphics_pipeline.qs",
+    "site_ordinal": 10,
+    "index": 9,
+    "op": "MWop",
+    "func": "wconv",
+    "dest": "%r4",
+    "imm": 1,
+    "later_wave_ops": [
+      {
+        "index": 11,
+        "op": "MWop",
+        "func": "watt",
+        "dest": "%r7",
+        "src1": "t0",
+        "src2": ""
+      },
+      {
+        "index": 13,
+        "op": "MWop",
+        "func": "wconv",
+        "dest": "%r9",
+        "src1": "g0",
+        "src2": ""
+      },
+      {
+        "index": 28,
+        "op": "MWop",
+        "func": "wsync",
+        "dest": "%r18",
+        "src1": "",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_hello_wave.qs",
+    "source": "papers/PAPERS_2027/workloads/test_hello_wave.qs",
+    "site_ordinal": 11,
+    "index": 1,
+    "op": "MWop",
+    "func": "wconv",
+    "dest": "%r1",
+    "imm": 4,
+    "later_wave_ops": [
+      {
+        "index": 3,
+        "op": "MWop",
+        "func": "watt",
+        "dest": "%r3",
+        "src1": "",
+        "src2": ""
+      },
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r5",
+        "src1": "",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_hello_wave.qs",
+    "source": "papers/PAPERS_2027/workloads/test_hello_wave.qs",
+    "site_ordinal": 12,
+    "index": 3,
+    "op": "MWop",
+    "func": "watt",
+    "dest": "%r3",
+    "imm": 8,
+    "later_wave_ops": [
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r5",
+        "src1": "",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_loop_unroll.qs",
+    "source": "papers/PAPERS_2027/workloads/test_loop_unroll.qs",
+    "site_ordinal": 13,
+    "index": 2,
+    "op": "MWop",
+    "func": "wconv",
+    "dest": "%r2",
+    "imm": 3,
+    "later_wave_ops": [
+      {
+        "index": 4,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r4",
+        "src1": "",
+        "src2": ""
+      }
+    ]
+  },
+  {
+    "program": "test_pipe_chain.qs",
+    "source": "papers/PAPERS_2027/workloads/test_pipe_chain.qs",
+    "site_ordinal": 14,
+    "index": 1,
+    "op": "MWop",
+    "func": "wconv",
+    "dest": "%r1",
+    "imm": 4,
+    "later_wave_ops": [
+      {
+        "index": 3,
+        "op": "MWop",
+        "func": "watt",
+        "dest": "%r3",
+        "src1": "data",
+        "src2": ""
+      },
+      {
+        "index": 5,
+        "op": "MWop",
+        "func": "wpool",
+        "dest": "%r5",
+        "src1": "%r3",
+        "src2": ""
+      },
+      {
+        "index": 6,
+        "op": "MWop",
+        "func": "wnorm",
+        "dest": "%r7",
+        "src1": "%r5",
+        "src2": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,1886 @@
+{
+ "repo": "weave-qslc",
+ "source": "WeaveSummer monorepo",
+ "source_commit": "a68ec4a0ce57ee1e455592095faafa563aa9da41",
+ "extracted": "2026-11-24T16:51:01+0800",
+ "file_count": 268,
+ "total_bytes": 2746509,
+ "files": [
+  {
+   "path": "qslc/.gitignore",
+   "source_path": "qslc/.gitignore",
+   "size": 8,
+   "source_sha256": "44c92e3a70ad3307b7056871c2bdb096d8bfa9373f5bf06a79bb6324a20ff2fb",
+   "sha256": "44c92e3a70ad3307b7056871c2bdb096d8bfa9373f5bf06a79bb6324a20ff2fb"
+  },
+  {
+   "path": "qslc/Cargo.toml",
+   "source_path": "qslc/Cargo.toml",
+   "size": 195,
+   "source_sha256": "04d169f51bca109e6ba6a948131955d764d1b34a487b1567571d7d4057967640",
+   "sha256": "04d169f51bca109e6ba6a948131955d764d1b34a487b1567571d7d4057967640"
+  },
+  {
+   "path": "qslc/control.qis2",
+   "source_path": "qslc/control.qis2",
+   "size": 93,
+   "source_sha256": "c1757fa80c367efe0c00a4898432f1ac2fdc94dd2be76879deaadc647458b3b7",
+   "sha256": "c1757fa80c367efe0c00a4898432f1ac2fdc94dd2be76879deaadc647458b3b7"
+  },
+  {
+   "path": "qslc/demo.qis2",
+   "source_path": "qslc/demo.qis2",
+   "size": 93,
+   "source_sha256": "c1757fa80c367efe0c00a4898432f1ac2fdc94dd2be76879deaadc647458b3b7",
+   "sha256": "c1757fa80c367efe0c00a4898432f1ac2fdc94dd2be76879deaadc647458b3b7"
+  },
+  {
+   "path": "qslc/demo.qs",
+   "source_path": "qslc/demo.qs",
+   "size": 218,
+   "source_sha256": "26ebe746b83c9ae4e7d7affb2d8ab85026fcccb61d8a807d9d8824ca66cc0918",
+   "sha256": "26ebe746b83c9ae4e7d7affb2d8ab85026fcccb61d8a807d9d8824ca66cc0918"
+  },
+  {
+   "path": "qslc/demo_qslc.qis2",
+   "source_path": "qslc/demo_qslc.qis2",
+   "size": 38,
+   "source_sha256": "b22286de0ca32c20c79c9bd5812aff7f0dbef937549cc958485ed59216a13525",
+   "sha256": "b22286de0ca32c20c79c9bd5812aff7f0dbef937549cc958485ed59216a13525"
+  },
+  {
+   "path": "qslc/expect_fail.qis2",
+   "source_path": "qslc/expect_fail.qis2",
+   "size": 81,
+   "source_sha256": "2f23d0c12f593478781971a8a38ac618dde7d8edfb8298e1a04f8d939937ded4",
+   "sha256": "2f23d0c12f593478781971a8a38ac618dde7d8edfb8298e1a04f8d939937ded4"
+  },
+  {
+   "path": "qslc/gaps.qis2",
+   "source_path": "qslc/gaps.qis2",
+   "size": 89,
+   "source_sha256": "6b0230bd48cfb31cfca7d5c4af5b92e1a5af235a1855a9a5eb26b8eef0f63430",
+   "sha256": "6b0230bd48cfb31cfca7d5c4af5b92e1a5af235a1855a9a5eb26b8eef0f63430"
+  },
+  {
+   "path": "qslc/test_builtins.qis2",
+   "source_path": "qslc/test_builtins.qis2",
+   "size": 413,
+   "source_sha256": "d98d835b24c95959924f72eabc8aa61da26b4f3af1bd32429bca526fd5d9d341",
+   "sha256": "d98d835b24c95959924f72eabc8aa61da26b4f3af1bd32429bca526fd5d9d341"
+  },
+  {
+   "path": "qslc/test_discard.qis2",
+   "source_path": "qslc/test_discard.qis2",
+   "size": 73,
+   "source_sha256": "8e82137d1612396770e9e30d47dc7b0044b765568ca86901a01bc3bb15bad91b",
+   "sha256": "8e82137d1612396770e9e30d47dc7b0044b765568ca86901a01bc3bb15bad91b"
+  },
+  {
+   "path": "qslc/test_fs.qis2",
+   "source_path": "qslc/test_fs.qis2",
+   "size": 73,
+   "source_sha256": "18d0be893e75219d8f20390192d332628fd8835370cd8f54300fa12f19cf4ee6",
+   "sha256": "18d0be893e75219d8f20390192d332628fd8835370cd8f54300fa12f19cf4ee6"
+  },
+  {
+   "path": "qslc/test_full_stack.qis2",
+   "source_path": "qslc/test_full_stack.qis2",
+   "size": 113,
+   "source_sha256": "6a4195808685b7f0c46fcbed3514a8013ad4c49bbf9b9d5af60dbe3510347c50",
+   "sha256": "6a4195808685b7f0c46fcbed3514a8013ad4c49bbf9b9d5af60dbe3510347c50"
+  },
+  {
+   "path": "qslc/test_graphics_pipeline.qis2",
+   "source_path": "qslc/test_graphics_pipeline.qis2",
+   "size": 101,
+   "source_sha256": "da3d7117fadd823e824e0a94ee14ae88d1325e6b84350c23387eda95b7d09411",
+   "sha256": "da3d7117fadd823e824e0a94ee14ae88d1325e6b84350c23387eda95b7d09411"
+  },
+  {
+   "path": "qslc/test_hello_wave.qis2",
+   "source_path": "qslc/test_hello_wave.qis2",
+   "size": 85,
+   "source_sha256": "bb0475a1941c65465d8cdb7d5d4d8666381783de5fab490db477e2390308993f",
+   "sha256": "bb0475a1941c65465d8cdb7d5d4d8666381783de5fab490db477e2390308993f"
+  },
+  {
+   "path": "qslc/test_hyb_log_chain.qis2",
+   "source_path": "qslc/test_hyb_log_chain.qis2",
+   "size": 125,
+   "source_sha256": "ff2a1b3cf53cf9a10f75689d60679acebeb82466cd2443826886509201b9d29b",
+   "sha256": "ff2a1b3cf53cf9a10f75689d60679acebeb82466cd2443826886509201b9d29b"
+  },
+  {
+   "path": "qslc/test_if_else_branch.qis2",
+   "source_path": "qslc/test_if_else_branch.qis2",
+   "size": 101,
+   "source_sha256": "a7c886f5b0df1f57a1407b0d316d4874ffbe2157ad0fa7d0156453aafc884c0f",
+   "sha256": "a7c886f5b0df1f57a1407b0d316d4874ffbe2157ad0fa7d0156453aafc884c0f"
+  },
+  {
+   "path": "qslc/test_loop_unroll.qis2",
+   "source_path": "qslc/test_loop_unroll.qis2",
+   "size": 93,
+   "source_sha256": "32676033f5a97980f8e44d4a5c491622eed414d9d84d89d9be41ec8e1a82fdf6",
+   "sha256": "32676033f5a97980f8e44d4a5c491622eed414d9d84d89d9be41ec8e1a82fdf6"
+  },
+  {
+   "path": "qslc/test_matmul.qis2",
+   "source_path": "qslc/test_matmul.qis2",
+   "size": 189,
+   "source_sha256": "baf15c57727ffb17ab569d8804df690eb55280e46b2da57ffb2e4537a6752f74",
+   "sha256": "baf15c57727ffb17ab569d8804df690eb55280e46b2da57ffb2e4537a6752f74"
+  },
+  {
+   "path": "qslc/test_moe_routing.qis2",
+   "source_path": "qslc/test_moe_routing.qis2",
+   "size": 105,
+   "source_sha256": "afc830b750bebe43674e472efa642fa7d4fd84eaa4dd85ffb07fdea4a2db3b6c",
+   "sha256": "afc830b750bebe43674e472efa642fa7d4fd84eaa4dd85ffb07fdea4a2db3b6c"
+  },
+  {
+   "path": "qslc/test_pipe_chain.qis2",
+   "source_path": "qslc/test_pipe_chain.qis2",
+   "size": 81,
+   "source_sha256": "8ca26f9e149b4480f14ff56960718832dd5b91a369829f6c9e3e11cab1eaa96f",
+   "sha256": "8ca26f9e149b4480f14ff56960718832dd5b91a369829f6c9e3e11cab1eaa96f"
+  },
+  {
+   "path": "qslc/test_quantum_pipeline.qis2",
+   "source_path": "qslc/test_quantum_pipeline.qis2",
+   "size": 93,
+   "source_sha256": "0406588cd689666b4340b2bcae1b0595377e51525962dea7d91d173cb4c1c641",
+   "sha256": "0406588cd689666b4340b2bcae1b0595377e51525962dea7d91d173cb4c1c641"
+  },
+  {
+   "path": "qslc/test_sample.qis2",
+   "source_path": "qslc/test_sample.qis2",
+   "size": 73,
+   "source_sha256": "1a87fac6a3a440485d949c400f18dae6325f229fb09d7ade6f86128297ab871d",
+   "sha256": "1a87fac6a3a440485d949c400f18dae6325f229fb09d7ade6f86128297ab871d"
+  },
+  {
+   "path": "qslc/test_sec_hybrid_core.qis2",
+   "source_path": "qslc/test_sec_hybrid_core.qis2",
+   "size": 205,
+   "source_sha256": "ec576e4ab3374be2b7556055d0476dc65bbac6358dfea8249042f070d3e2f801",
+   "sha256": "ec576e4ab3374be2b7556055d0476dc65bbac6358dfea8249042f070d3e2f801"
+  },
+  {
+   "path": "qslc/test_sec_hyb_mix.qis2",
+   "source_path": "qslc/test_sec_hyb_mix.qis2",
+   "size": 161,
+   "source_sha256": "62e42a1dcf8bb331ae98d2089991fdac029d8e0e2e44258b8246ff800406e76e",
+   "sha256": "62e42a1dcf8bb331ae98d2089991fdac029d8e0e2e44258b8246ff800406e76e"
+  },
+  {
+   "path": "qslc/test_sec_ops_chain.qis2",
+   "source_path": "qslc/test_sec_ops_chain.qis2",
+   "size": 129,
+   "source_sha256": "6a39b7b3c8cbd75fdf990d95db8cb658955732d7b3cc922b3230b76eec8bec72",
+   "sha256": "6a39b7b3c8cbd75fdf990d95db8cb658955732d7b3cc922b3230b76eec8bec72"
+  },
+  {
+   "path": "qslc/test_swizzle.qis2",
+   "source_path": "qslc/test_swizzle.qis2",
+   "size": 65,
+   "source_sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72",
+   "sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72"
+  },
+  {
+   "path": "qslc/test_vec_types.qis2",
+   "source_path": "qslc/test_vec_types.qis2",
+   "size": 65,
+   "source_sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72",
+   "sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72"
+  },
+  {
+   "path": "qslc/test_vs.qis2",
+   "source_path": "qslc/test_vs.qis2",
+   "size": 69,
+   "source_sha256": "0d3f2c06c316e1843736fc4ac335b38f99f1b13a72d80a70be3f2c7cb4ae117e",
+   "sha256": "0d3f2c06c316e1843736fc4ac335b38f99f1b13a72d80a70be3f2c7cb4ae117e"
+  },
+  {
+   "path": "qslc/_pre_clean.qis2",
+   "source_path": "qslc/_pre_clean.qis2",
+   "size": 81,
+   "source_sha256": "a84efab5b77b87f38c9cb99cc7c3901af0f52ce244ea2ad09d50e00d96b3ff84",
+   "sha256": "a84efab5b77b87f38c9cb99cc7c3901af0f52ce244ea2ad09d50e00d96b3ff84"
+  },
+  {
+   "path": "qslc/_pre_stray.qis2",
+   "source_path": "qslc/_pre_stray.qis2",
+   "size": 81,
+   "source_sha256": "a84efab5b77b87f38c9cb99cc7c3901af0f52ce244ea2ad09d50e00d96b3ff84",
+   "sha256": "a84efab5b77b87f38c9cb99cc7c3901af0f52ce244ea2ad09d50e00d96b3ff84"
+  },
+  {
+   "path": "qslc/src/ast.rs",
+   "source_path": "qslc/src/ast.rs",
+   "size": 32929,
+   "source_sha256": "cb4aca2f49813e75bda22207c5cfd40e2d5fca34980bb3aabfa357b6d5406d8e",
+   "sha256": "cb4aca2f49813e75bda22207c5cfd40e2d5fca34980bb3aabfa357b6d5406d8e"
+  },
+  {
+   "path": "qslc/src/domain_fsm.rs",
+   "source_path": "qslc/src/domain_fsm.rs",
+   "size": 3907,
+   "source_sha256": "5d970acb38a837910cd3596624866056c3bd6714a54e1974b46c10b5fe3d2a90",
+   "sha256": "5d970acb38a837910cd3596624866056c3bd6714a54e1974b46c10b5fe3d2a90"
+  },
+  {
+   "path": "qslc/src/error.rs",
+   "source_path": "qslc/src/error.rs",
+   "size": 1198,
+   "source_sha256": "e6a01fd6a6ccaf4f54be58e54375e56174ff958601f4665031e2eb60cd9d333a",
+   "sha256": "e6a01fd6a6ccaf4f54be58e54375e56174ff958601f4665031e2eb60cd9d333a"
+  },
+  {
+   "path": "qslc/src/hir.rs",
+   "source_path": "qslc/src/hir.rs",
+   "size": 40146,
+   "source_sha256": "3687e3d409b4b0a4512b396e3027169a26bb80e69cd9a9306fa96195ae6949f1",
+   "sha256": "3687e3d409b4b0a4512b396e3027169a26bb80e69cd9a9306fa96195ae6949f1"
+  },
+  {
+   "path": "qslc/src/lib.rs",
+   "source_path": "qslc/src/lib.rs",
+   "size": 44063,
+   "source_sha256": "971ba2c501d50754cafadfdc501b0d68d04d42f78b5f007589ad9381f11e8eb3",
+   "sha256": "971ba2c501d50754cafadfdc501b0d68d04d42f78b5f007589ad9381f11e8eb3"
+  },
+  {
+   "path": "qslc/src/lir.rs",
+   "source_path": "qslc/src/lir.rs",
+   "size": 73781,
+   "source_sha256": "b54805549e80e175c9ded37075bde3a881d9a86a2015664f2f4c66139225757b",
+   "sha256": "b54805549e80e175c9ded37075bde3a881d9a86a2015664f2f4c66139225757b"
+  },
+  {
+   "path": "qslc/src/main.rs",
+   "source_path": "qslc/src/main.rs",
+   "size": 24201,
+   "source_sha256": "2c9f1ce6fa6fcaeecb811c67488a84ce61e1cf66213509e3ce611ba1929e43ec",
+   "sha256": "2c9f1ce6fa6fcaeecb811c67488a84ce61e1cf66213509e3ce611ba1929e43ec"
+  },
+  {
+   "path": "qslc/src/mir.rs",
+   "source_path": "qslc/src/mir.rs",
+   "size": 150553,
+   "source_sha256": "64cd833d95996e0c2bb9cb2ec179cb08d030b87e36018c520b08bb87f2a87ed8",
+   "sha256": "64cd833d95996e0c2bb9cb2ec179cb08d030b87e36018c520b08bb87f2a87ed8"
+  },
+  {
+   "path": "qslc/src/retreat.rs",
+   "source_path": "qslc/src/retreat.rs",
+   "size": 75471,
+   "source_sha256": "f6eac7a1e039533fde5fe0ce6bd97d0c9e7fc155f8d7f908539acdf2e06937a7",
+   "sha256": "f6eac7a1e039533fde5fe0ce6bd97d0c9e7fc155f8d7f908539acdf2e06937a7"
+  },
+  {
+   "path": "qslc/src/sim.rs",
+   "source_path": "qslc/src/sim.rs",
+   "size": 743094,
+   "source_sha256": "8138d0796ba09b83df5b6fa73d8099c6f288f2922616401df889f44bd7eebc5a",
+   "sha256": "8138d0796ba09b83df5b6fa73d8099c6f288f2922616401df889f44bd7eebc5a"
+  },
+  {
+   "path": "qslc/src/token.rs",
+   "source_path": "qslc/src/token.rs",
+   "size": 13233,
+   "source_sha256": "717f58015163b234230686306071124b3806469c71472c90cfb346c5c1897a0d",
+   "sha256": "717f58015163b234230686306071124b3806469c71472c90cfb346c5c1897a0d"
+  },
+  {
+   "path": "qslc/src/vector_rep.rs",
+   "source_path": "qslc/src/vector_rep.rs",
+   "size": 8301,
+   "source_sha256": "6949aac669ce29218b112ef86ffb38e183c0232e9165ecd0496e8a59a44f7dbb",
+   "sha256": "6949aac669ce29218b112ef86ffb38e183c0232e9165ecd0496e8a59a44f7dbb"
+  },
+  {
+   "path": "qslc/tests/defect_contract/adjudicated.json",
+   "source_path": "qslc/tests/defect_contract/adjudicated.json",
+   "size": 18218,
+   "source_sha256": "e4bf3570f503498f0cbb7f5b8808105c16c80f0c3b6bfb3cffdd47da84e107f4",
+   "sha256": "e4bf3570f503498f0cbb7f5b8808105c16c80f0c3b6bfb3cffdd47da84e107f4"
+  },
+  {
+   "path": "qslc/tests/defect_contract/apply_stream_adjudications.py",
+   "source_path": "qslc/tests/defect_contract/apply_stream_adjudications.py",
+   "size": 6146,
+   "source_sha256": "25bb008cca1d48e1df7f557b6eeee99014daeed42bc196b0e07c5aecc30c22fb",
+   "sha256": "25bb008cca1d48e1df7f557b6eeee99014daeed42bc196b0e07c5aecc30c22fb"
+  },
+  {
+   "path": "qslc/tests/defect_contract/ARITY_FACTS.json",
+   "source_path": "qslc/tests/defect_contract/ARITY_FACTS.json",
+   "size": 1241,
+   "source_sha256": "a3f7ad59d70c53e75455c1c8906f2398916de5c400d66f8ded68db5853ee1785",
+   "sha256": "a3f7ad59d70c53e75455c1c8906f2398916de5c400d66f8ded68db5853ee1785"
+  },
+  {
+   "path": "qslc/tests/defect_contract/baseline_hashes.json",
+   "source_path": "qslc/tests/defect_contract/baseline_hashes.json",
+   "size": 17531,
+   "source_sha256": "47b549e4459e4e1e07e576e11486526faff320d725dd0a226d79bebf663c53e4",
+   "sha256": "47b549e4459e4e1e07e576e11486526faff320d725dd0a226d79bebf663c53e4"
+  },
+  {
+   "path": "qslc/tests/defect_contract/classify_stream_change.py",
+   "source_path": "qslc/tests/defect_contract/classify_stream_change.py",
+   "size": 9115,
+   "source_sha256": "4bc5f52aeacd72e5265607465d56339c666d2ea9f7c9870d93b097e1cfe109f0",
+   "sha256": "4bc5f52aeacd72e5265607465d56339c666d2ea9f7c9870d93b097e1cfe109f0"
+  },
+  {
+   "path": "qslc/tests/defect_contract/compare_pre_post.py",
+   "source_path": "qslc/tests/defect_contract/compare_pre_post.py",
+   "size": 2160,
+   "source_sha256": "760b73b3e608e0e521019a739f1c0dbe5eff957f73498704e1391ddeec6c70bc",
+   "sha256": "760b73b3e608e0e521019a739f1c0dbe5eff957f73498704e1391ddeec6c70bc"
+  },
+  {
+   "path": "qslc/tests/defect_contract/DEFECT_CONTRACT_EVIDENCE.json",
+   "source_path": "qslc/tests/defect_contract/DEFECT_CONTRACT_EVIDENCE.json",
+   "size": 32130,
+   "source_sha256": "c6c25b41c2ee569f67cba4020d713ce64eacc9b08b0a0f45e15f42f29249105e",
+   "sha256": "c6c25b41c2ee569f67cba4020d713ce64eacc9b08b0a0f45e15f42f29249105e"
+  },
+  {
+   "path": "qslc/tests/defect_contract/derive_arity.py",
+   "source_path": "qslc/tests/defect_contract/derive_arity.py",
+   "size": 2385,
+   "source_sha256": "9f3786a04d076cd51570898f29efb88457ddf80416dcd5d9e10e404b8ac9c7e1",
+   "sha256": "9f3786a04d076cd51570898f29efb88457ddf80416dcd5d9e10e404b8ac9c7e1"
+  },
+  {
+   "path": "qslc/tests/defect_contract/ENCODING_GAP_CLASSIFICATION.json",
+   "source_path": "qslc/tests/defect_contract/ENCODING_GAP_CLASSIFICATION.json",
+   "size": 3637,
+   "source_sha256": "fea3720feedcee95e92aec24837460ad64c5259a507001dbe053d427504d6e10",
+   "sha256": "fea3720feedcee95e92aec24837460ad64c5259a507001dbe053d427504d6e10"
+  },
+  {
+   "path": "qslc/tests/defect_contract/ENCODING_GAP_EVIDENCE.json",
+   "source_path": "qslc/tests/defect_contract/ENCODING_GAP_EVIDENCE.json",
+   "size": 1897,
+   "source_sha256": "a0e9c08d452f16a33e27f455a89b232fed019300e35f53c8aef1089f93214c1a",
+   "sha256": "a0e9c08d452f16a33e27f455a89b232fed019300e35f53c8aef1089f93214c1a"
+  },
+  {
+   "path": "qslc/tests/defect_contract/LANE_VERIFICATION.json",
+   "source_path": "qslc/tests/defect_contract/LANE_VERIFICATION.json",
+   "size": 753,
+   "source_sha256": "79e83280c01af35510b267917ebec59256f0d22facbd654e59313e123d2b2263",
+   "sha256": "79e83280c01af35510b267917ebec59256f0d22facbd654e59313e123d2b2263"
+  },
+  {
+   "path": "qslc/tests/defect_contract/measure_encoding_gaps.py",
+   "source_path": "qslc/tests/defect_contract/measure_encoding_gaps.py",
+   "size": 1700,
+   "source_sha256": "9d1d5de650eeb66d73913666e6ab364737ffbd7e140b64416a2d6c4e6b649538",
+   "sha256": "9d1d5de650eeb66d73913666e6ab364737ffbd7e140b64416a2d6c4e6b649538"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probe_sim.py",
+   "source_path": "qslc/tests/defect_contract/probe_sim.py",
+   "size": 1334,
+   "source_sha256": "300f007fbfc0766e0265bbca0934b809759f6980796e9b9c0b227d501d3799ef",
+   "sha256": "300f007fbfc0766e0265bbca0934b809759f6980796e9b9c0b227d501d3799ef"
+  },
+  {
+   "path": "qslc/tests/defect_contract/record_baseline.py",
+   "source_path": "qslc/tests/defect_contract/record_baseline.py",
+   "size": 1419,
+   "source_sha256": "9aa11382a9c900def606faba9b5e00939e49505430a6893fec5ea838fb2f6644",
+   "sha256": "9aa11382a9c900def606faba9b5e00939e49505430a6893fec5ea838fb2f6644"
+  },
+  {
+   "path": "qslc/tests/defect_contract/run_contract.py",
+   "source_path": "qslc/tests/defect_contract/run_contract.py",
+   "size": 10015,
+   "source_sha256": "24dd13118f08f8c23cb630eb086f940fe0ab99f0071cd6e131da3be24c780e5e",
+   "sha256": "24dd13118f08f8c23cb630eb086f940fe0ab99f0071cd6e131da3be24c780e5e"
+  },
+  {
+   "path": "qslc/tests/defect_contract/STREAM_CHANGE_CLASSIFICATION.json",
+   "source_path": "qslc/tests/defect_contract/STREAM_CHANGE_CLASSIFICATION.json",
+   "size": 810,
+   "source_sha256": "bd921779953f4d4f159aae92f734efe5cfa8272d3a6235ac5d9dab0efc7b0646",
+   "sha256": "bd921779953f4d4f159aae92f734efe5cfa8272d3a6235ac5d9dab0efc7b0646"
+  },
+  {
+   "path": "qslc/tests/defect_contract/verify_lane_lowerings.py",
+   "source_path": "qslc/tests/defect_contract/verify_lane_lowerings.py",
+   "size": 3890,
+   "source_sha256": "723a36a46b64dd74fb97385a35e874c680140877d487f2582feb34b36bbc2173",
+   "sha256": "723a36a46b64dd74fb97385a35e874c680140877d487f2582feb34b36bbc2173"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/alias_check.qs",
+   "source_path": "qslc/tests/defect_contract/probes/alias_check.qs",
+   "size": 99,
+   "source_sha256": "6349482fd24aa4d41498590b4dfeb6a5c1d73c763138e9a237c929ff2073b95b",
+   "sha256": "6349482fd24aa4d41498590b4dfeb6a5c1d73c763138e9a237c929ff2073b95b"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/alias_scalar.qs",
+   "source_path": "qslc/tests/defect_contract/probes/alias_scalar.qs",
+   "size": 127,
+   "source_sha256": "86d9bde17922e8e9a335c2d1d3ad035c07a0264e892e3b0a359836cad52e5e21",
+   "sha256": "86d9bde17922e8e9a335c2d1d3ad035c07a0264e892e3b0a359836cad52e5e21"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/arity_4arg_wcb.qs",
+   "source_path": "qslc/tests/defect_contract/probes/arity_4arg_wcb.qs",
+   "size": 132,
+   "source_sha256": "81a4a67fbce0e5469fce8f4faf7ae42f39a5545b3df42a581cc51b1faecc2d3c",
+   "sha256": "81a4a67fbce0e5469fce8f4faf7ae42f39a5545b3df42a581cc51b1faecc2d3c"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/arity_extra.qs",
+   "source_path": "qslc/tests/defect_contract/probes/arity_extra.qs",
+   "size": 78,
+   "source_sha256": "417f81210b4ee8b3745632b974295e2aa8c6e3f0d37ffab98f3408ddcee0a2f5",
+   "sha256": "417f81210b4ee8b3745632b974295e2aa8c6e3f0d37ffab98f3408ddcee0a2f5"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/arity_wrong_band.qs",
+   "source_path": "qslc/tests/defect_contract/probes/arity_wrong_band.qs",
+   "size": 97,
+   "source_sha256": "be00c354a2d422558277d60442b2aa8cef859fad2d41161eb7b372e3c32f5a6e",
+   "sha256": "be00c354a2d422558277d60442b2aa8cef859fad2d41161eb7b372e3c32f5a6e"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/arity_zero.qs",
+   "source_path": "qslc/tests/defect_contract/probes/arity_zero.qs",
+   "size": 75,
+   "source_sha256": "8ecbcf13ea0ded2758ce7ec4e34ca5b8fe3c21c312050875e6b8c3b7544db848",
+   "sha256": "8ecbcf13ea0ded2758ce7ec4e34ca5b8fe3c21c312050875e6b8c3b7544db848"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/bad_builtin_attr.qs",
+   "source_path": "qslc/tests/defect_contract/probes/bad_builtin_attr.qs",
+   "size": 74,
+   "source_sha256": "e26c8f916ff24dd632ebf3a36107a3359240ce2eaed7f3610b4dc3fab3fb7618",
+   "sha256": "e26c8f916ff24dd632ebf3a36107a3359240ce2eaed7f3610b4dc3fab3fb7618"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/bare_attr.qs",
+   "source_path": "qslc/tests/defect_contract/probes/bare_attr.qs",
+   "size": 47,
+   "source_sha256": "59551bc4d142fd983e0ce2748206630caf2fa0e61c5e46765383708aaf1d910c",
+   "sha256": "59551bc4d142fd983e0ce2748206630caf2fa0e61c5e46765383708aaf1d910c"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/branch_two_operands.qs",
+   "source_path": "qslc/tests/defect_contract/probes/branch_two_operands.qs",
+   "size": 102,
+   "source_sha256": "e529249d90d593482025af479c24970ed7ed58ba70b9c7be6b35ca8747b6b961",
+   "sha256": "e529249d90d593482025af479c24970ed7ed58ba70b9c7be6b35ca8747b6b961"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/capability_geo.qs",
+   "source_path": "qslc/tests/defect_contract/probes/capability_geo.qs",
+   "size": 58,
+   "source_sha256": "a4818fec9df26cf587dc6958f8d1fb7cc8054237f17348fbf430f945cc01c50b",
+   "sha256": "a4818fec9df26cf587dc6958f8d1fb7cc8054237f17348fbf430f945cc01c50b"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/capability_tex.qs",
+   "source_path": "qslc/tests/defect_contract/probes/capability_tex.qs",
+   "size": 58,
+   "source_sha256": "9c2cbfaf513ceb24bbc0e1bd1bc306055abd4f8a745109b6da4640909b137d6b",
+   "sha256": "9c2cbfaf513ceb24bbc0e1bd1bc306055abd4f8a745109b6da4640909b137d6b"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/capability_tex_nonlit.qs",
+   "source_path": "qslc/tests/defect_contract/probes/capability_tex_nonlit.qs",
+   "size": 85,
+   "source_sha256": "601efa0b3f32f5cc033cebb355017f78b7ce457b30b5d2a5b534f8725308a5f1",
+   "sha256": "601efa0b3f32f5cc033cebb355017f78b7ce457b30b5d2a5b534f8725308a5f1"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/control_clean.qs",
+   "source_path": "qslc/tests/defect_contract/probes/control_clean.qs",
+   "size": 219,
+   "source_sha256": "e2525bf7d65687a17f7db3a435cd8b7fef905ee07da4e6866921754a09236e37",
+   "sha256": "e2525bf7d65687a17f7db3a435cd8b7fef905ee07da4e6866921754a09236e37"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/domain_mix_rejected.qs",
+   "source_path": "qslc/tests/defect_contract/probes/domain_mix_rejected.qs",
+   "size": 130,
+   "source_sha256": "eb08c1327d541387142dcfb98f7ca390d832fcbf0bc94160159f887c7889580f",
+   "sha256": "eb08c1327d541387142dcfb98f7ca390d832fcbf0bc94160159f887c7889580f"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/encoding_gap.qs",
+   "source_path": "qslc/tests/defect_contract/probes/encoding_gap.qs",
+   "size": 112,
+   "source_sha256": "ada77d0ef2630f85e717ea2ac86072958de6d27ac0ff9f3e3846f2679b771ba9",
+   "sha256": "ada77d0ef2630f85e717ea2ac86072958de6d27ac0ff9f3e3846f2679b771ba9"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/fixed_and_sat.qs",
+   "source_path": "qslc/tests/defect_contract/probes/fixed_and_sat.qs",
+   "size": 280,
+   "source_sha256": "b59cde4caf35e2e44010a3dfc3c79f5a0c656e8d83f0cd274be662fdcfc34e50",
+   "sha256": "b59cde4caf35e2e44010a3dfc3c79f5a0c656e8d83f0cd274be662fdcfc34e50"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/graphics_pipeline.qs",
+   "source_path": "qslc/tests/defect_contract/probes/graphics_pipeline.qs",
+   "size": 332,
+   "source_sha256": "71447a6ae00d0ca9dc0fa5bb86b3b54ab25b96ec0b0ce064daa2a3a735956112",
+   "sha256": "71447a6ae00d0ca9dc0fa5bb86b3b54ab25b96ec0b0ce064daa2a3a735956112"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/lanes_literal.qs",
+   "source_path": "qslc/tests/defect_contract/probes/lanes_literal.qs",
+   "size": 99,
+   "source_sha256": "91cc3c7d3d1b898d03fa8c3fee3a4aef1ba14ae0e634dd265a7c322cf51f856e",
+   "sha256": "91cc3c7d3d1b898d03fa8c3fee3a4aef1ba14ae0e634dd265a7c322cf51f856e"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/lanes_register.qs",
+   "source_path": "qslc/tests/defect_contract/probes/lanes_register.qs",
+   "size": 208,
+   "source_sha256": "ad0356f9dac36fc13624c0d346bb9a836cab66158da32df7816b41cc9423068f",
+   "sha256": "ad0356f9dac36fc13624c0d346bb9a836cab66158da32df7816b41cc9423068f"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/literal_lanes.qs",
+   "source_path": "qslc/tests/defect_contract/probes/literal_lanes.qs",
+   "size": 152,
+   "source_sha256": "24a9c0cacc8fea297b79520db0e9713c3b8b4656353b1d957e5a318b4b50859c",
+   "sha256": "24a9c0cacc8fea297b79520db0e9713c3b8b4656353b1d957e5a318b4b50859c"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/non_ident_call.qs",
+   "source_path": "qslc/tests/defect_contract/probes/non_ident_call.qs",
+   "size": 86,
+   "source_sha256": "23e714d41bee1fc8500b51e09456d3810018ca80e314555489c50f2deab24ce7",
+   "sha256": "23e714d41bee1fc8500b51e09456d3810018ca80e314555489c50f2deab24ce7"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/qext_arity_violation.qis2",
+   "source_path": "qslc/tests/defect_contract/probes/qext_arity_violation.qis2",
+   "size": 77,
+   "source_sha256": "ae95e071c682c2746f95ad2f5842c5a37ddb39e604ab14989d58ce8058b7936f",
+   "sha256": "ae95e071c682c2746f95ad2f5842c5a37ddb39e604ab14989d58ce8058b7936f"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/qext_arity_violation.qs",
+   "source_path": "qslc/tests/defect_contract/probes/qext_arity_violation.qs",
+   "size": 1357,
+   "source_sha256": "bdedcdc4ec6474165be0a1d9e19381dc45c67369af51d9a6ce3037305572fb36",
+   "sha256": "bdedcdc4ec6474165be0a1d9e19381dc45c67369af51d9a6ce3037305572fb36"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/stray_chars.qs",
+   "source_path": "qslc/tests/defect_contract/probes/stray_chars.qs",
+   "size": 227,
+   "source_sha256": "593d04ceddcf5274d984455988ca119b1239013877461429d932271826838268",
+   "sha256": "593d04ceddcf5274d984455988ca119b1239013877461429d932271826838268"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/temp_flow.qs",
+   "source_path": "qslc/tests/defect_contract/probes/temp_flow.qs",
+   "size": 82,
+   "source_sha256": "1f2bf284c9fddf54f90a7cbbf8af49bb88f823db09f072e382309f1302c356d1",
+   "sha256": "1f2bf284c9fddf54f90a7cbbf8af49bb88f823db09f072e382309f1302c356d1"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/unknown_attr.qs",
+   "source_path": "qslc/tests/defect_contract/probes/unknown_attr.qs",
+   "size": 54,
+   "source_sha256": "18c9db68bd3a908a146ae9c3529ce4fe5cdab2ba87c6927358fb78d60f2391d6",
+   "sha256": "18c9db68bd3a908a146ae9c3529ce4fe5cdab2ba87c6927358fb78d60f2391d6"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/unterminated_comment.qs",
+   "source_path": "qslc/tests/defect_contract/probes/unterminated_comment.qs",
+   "size": 65,
+   "source_sha256": "f76ac0def69a4d76aee2a3f94eff42cf5ffc0974d7e98d13907d4649fd026fa0",
+   "sha256": "f76ac0def69a4d76aee2a3f94eff42cf5ffc0974d7e98d13907d4649fd026fa0"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/unterminated_string.qs",
+   "source_path": "qslc/tests/defect_contract/probes/unterminated_string.qs",
+   "size": 53,
+   "source_sha256": "38c54baaec4ab93537ce9c0d21456fe0eb3783e2c2fd89ef3a145c4020c09210",
+   "sha256": "38c54baaec4ab93537ce9c0d21456fe0eb3783e2c2fd89ef3a145c4020c09210"
+  },
+  {
+   "path": "qslc/tests/defect_contract/probes/value_flow.qs",
+   "source_path": "qslc/tests/defect_contract/probes/value_flow.qs",
+   "size": 100,
+   "source_sha256": "5a75acd519872ea37686381e763681e167380297ce29c6d8f3785fbe144ce1f0",
+   "sha256": "5a75acd519872ea37686381e763681e167380297ce29c6d8f3785fbe144ce1f0"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/mutants.json",
+   "source_path": "qslc/tests/divergence_mutants/mutants.json",
+   "size": 9419,
+   "source_sha256": "2438c5142e588ee113c373569d29eeaed5c70856f8257996816f041a4bf3d4bc",
+   "sha256": "2438c5142e588ee113c373569d29eeaed5c70856f8257996816f041a4bf3d4bc"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/run_mutants.py",
+   "source_path": "qslc/tests/divergence_mutants/run_mutants.py",
+   "size": 6479,
+   "source_sha256": "b9d378c10b962dacad4a57673f3b649580554a359366d7e95dbc3d82a7bd9e45",
+   "sha256": "b9d378c10b962dacad4a57673f3b649580554a359366d7e95dbc3d82a7bd9e45"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/SIGNATURE.json",
+   "source_path": "qslc/tests/divergence_mutants/SIGNATURE.json",
+   "size": 5059,
+   "source_sha256": "1abf37a461030d776fc440aed45ba3c7e356115fe428e865ba6c09865af89be9",
+   "sha256": "1abf37a461030d776fc440aed45ba3c7e356115fe428e865ba6c09865af89be9"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/artifacts/M-FROZEN-ALL.json",
+   "source_path": "qslc/tests/divergence_mutants/artifacts/M-FROZEN-ALL.json",
+   "size": 96571,
+   "source_sha256": "3afebc5cf9c35ef8a209dc89ae2c1c5fc85e40ded0ad553ccf3c0093d33b3d55",
+   "sha256": "3afebc5cf9c35ef8a209dc89ae2c1c5fc85e40ded0ad553ccf3c0093d33b3d55"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/artifacts/M-QIFFT-12BIT-SLICE.json",
+   "source_path": "qslc/tests/divergence_mutants/artifacts/M-QIFFT-12BIT-SLICE.json",
+   "size": 96738,
+   "source_sha256": "b82cb37514b391c489a3741cafd9802573b3cb10c88924a5cd26257c397e4322",
+   "sha256": "b82cb37514b391c489a3741cafd9802573b3cb10c88924a5cd26257c397e4322"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/artifacts/M-QPHASE-UNSIGNED-4LANE.json",
+   "source_path": "qslc/tests/divergence_mutants/artifacts/M-QPHASE-UNSIGNED-4LANE.json",
+   "size": 97551,
+   "source_sha256": "1be96806d1c23a9a99ba0d2fcb74a0e37a3e5811af1e27363aad941de99c9160",
+   "sha256": "1be96806d1c23a9a99ba0d2fcb74a0e37a3e5811af1e27363aad941de99c9160"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/artifacts/M-QRD-16BIT-METRIC.json",
+   "source_path": "qslc/tests/divergence_mutants/artifacts/M-QRD-16BIT-METRIC.json",
+   "size": 97305,
+   "source_sha256": "7fec8680c7cdd42c2c550ba2a89f756baa86e82448abe144e09da8505f4696e1",
+   "sha256": "7fec8680c7cdd42c2c550ba2a89f756baa86e82448abe144e09da8505f4696e1"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/_scratch/M-QIFFT-12BIT-SLICE.v",
+   "source_path": "qslc/tests/divergence_mutants/_scratch/M-QIFFT-12BIT-SLICE.v",
+   "size": 17167,
+   "source_sha256": "106c0bafaa81732474f9923084014894b89c9bef9693f8f312d0bcc85797d536",
+   "sha256": "106c0bafaa81732474f9923084014894b89c9bef9693f8f312d0bcc85797d536"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/_scratch/M-QPHASE-UNSIGNED-4LANE.v",
+   "source_path": "qslc/tests/divergence_mutants/_scratch/M-QPHASE-UNSIGNED-4LANE.v",
+   "size": 16146,
+   "source_sha256": "916155a245d415b948528e8be9a0f47b4d0cd5a3fac6ea89f832cc6f13f845b0",
+   "sha256": "916155a245d415b948528e8be9a0f47b4d0cd5a3fac6ea89f832cc6f13f845b0"
+  },
+  {
+   "path": "qslc/tests/divergence_mutants/_scratch/M-QRD-16BIT-METRIC.v",
+   "source_path": "qslc/tests/divergence_mutants/_scratch/M-QRD-16BIT-METRIC.v",
+   "size": 17176,
+   "source_sha256": "5fb1ebe647acf4cc42e23190e5b529d6bc29a38f6856320c5b8a0fc9c4fb7962",
+   "sha256": "5fb1ebe647acf4cc42e23190e5b529d6bc29a38f6856320c5b8a0fc9c4fb7962"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/FRONTEND_REACH.json",
+   "source_path": "qslc/tests/frontend_reach/FRONTEND_REACH.json",
+   "size": 26025,
+   "source_sha256": "885cf2ca40f0394b63ec5281f8df1b814037e73e0b57022af9b10b434c4e0ed2",
+   "sha256": "885cf2ca40f0394b63ec5281f8df1b814037e73e0b57022af9b10b434c4e0ed2"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/run_frontend_reach.py",
+   "source_path": "qslc/tests/frontend_reach/run_frontend_reach.py",
+   "size": 26735,
+   "source_sha256": "0116e173fdcd185b7aedcc52d7aadeb8cbe305b0aa457d3d8da2d9765569ff3f",
+   "sha256": "0116e173fdcd185b7aedcc52d7aadeb8cbe305b0aa457d3d8da2d9765569ff3f"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/dot_vector4.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/dot_vector4.qis2",
+   "size": 121,
+   "source_sha256": "0117c4b84b741461429a8bd38322a90e605c1842fe69df49774f0cbbef0caec1",
+   "sha256": "0117c4b84b741461429a8bd38322a90e605c1842fe69df49774f0cbbef0caec1"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/ewadd_field.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/ewadd_field.qis2",
+   "size": 93,
+   "source_sha256": "7d205f96aa6031778803f8d12ba2316ee6ed708c04a9ecf9562821cb9b2d2645",
+   "sha256": "7d205f96aa6031778803f8d12ba2316ee6ed708c04a9ecf9562821cb9b2d2645"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/ewmul_field.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/ewmul_field.qis2",
+   "size": 93,
+   "source_sha256": "c720e26d0d48ed2f7fd18bfc3f2aeac945bf51b9581ba45606fcbf4f5b88e147",
+   "sha256": "c720e26d0d48ed2f7fd18bfc3f2aeac945bf51b9581ba45606fcbf4f5b88e147"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/ewsum_field.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/ewsum_field.qis2",
+   "size": 93,
+   "source_sha256": "9d858650ea5485935410bd2d014afce4f8c6ab1fe9c0c71f701a6376511e76f4",
+   "sha256": "9d858650ea5485935410bd2d014afce4f8c6ab1fe9c0c71f701a6376511e76f4"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_dot_no_static_lanes.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_dot_no_static_lanes.qsl",
+   "size": 127,
+   "source_sha256": "e65d385e784f5eecf4de6e1a4836bcfd644f965864e04ee8a49d598202a516d4",
+   "sha256": "e65d385e784f5eecf4de6e1a4836bcfd644f965864e04ee8a49d598202a516d4"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewadd_arity_overflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewadd_arity_overflow.qsl",
+   "size": 103,
+   "source_sha256": "97505d08c4f0fba28a215f5b76ce462f6322a2296fd87a304f41d0a15ef923c0",
+   "sha256": "97505d08c4f0fba28a215f5b76ce462f6322a2296fd87a304f41d0a15ef923c0"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewadd_arity_underflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewadd_arity_underflow.qsl",
+   "size": 99,
+   "source_sha256": "6ddcb6a4bdcecd6c067f980eb014ad5dcc6c7b47ac231a0d15c977b205fa80c9",
+   "sha256": "6ddcb6a4bdcecd6c067f980eb014ad5dcc6c7b47ac231a0d15c977b205fa80c9"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewadd_constant_operand.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewadd_constant_operand.qsl",
+   "size": 100,
+   "source_sha256": "f03e010e4f7ff790c6131e07bc4f42b7b91a0d1557a06936befbe03cf3694ebc",
+   "sha256": "f03e010e4f7ff790c6131e07bc4f42b7b91a0d1557a06936befbe03cf3694ebc"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewmul_arity_overflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewmul_arity_overflow.qsl",
+   "size": 103,
+   "source_sha256": "a1b4023be00a51470c4ac7b404d01b356c9521e06fdff1775891920090255155",
+   "sha256": "a1b4023be00a51470c4ac7b404d01b356c9521e06fdff1775891920090255155"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewmul_arity_underflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewmul_arity_underflow.qsl",
+   "size": 99,
+   "source_sha256": "4f6a4b1463dd452109704e2c54405004069b8d48c6d180dace285844bd14be52",
+   "sha256": "4f6a4b1463dd452109704e2c54405004069b8d48c6d180dace285844bd14be52"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewmul_constant_operand.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewmul_constant_operand.qsl",
+   "size": 100,
+   "source_sha256": "37404dacf39b52d11c117301faa672e2d58f635c4e125208711df45040d0ccc1",
+   "sha256": "37404dacf39b52d11c117301faa672e2d58f635c4e125208711df45040d0ccc1"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewsum_arity_overflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewsum_arity_overflow.qsl",
+   "size": 103,
+   "source_sha256": "27e5e67abc1f5c072ee6d41273d70e53587f8f391046a55b8c25a66597ead941",
+   "sha256": "27e5e67abc1f5c072ee6d41273d70e53587f8f391046a55b8c25a66597ead941"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewsum_arity_underflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewsum_arity_underflow.qsl",
+   "size": 99,
+   "source_sha256": "b915b372c2698b2401b9cd0828e8ea476554575e4ceb159b1f9104a844ddfea0",
+   "sha256": "b915b372c2698b2401b9cd0828e8ea476554575e4ceb159b1f9104a844ddfea0"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_ewsum_constant_operand.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_ewsum_constant_operand.qsl",
+   "size": 100,
+   "source_sha256": "4dab6ff1977659988e805640c41c0b815aae325c3fd5259bca09d9e75041b654",
+   "sha256": "4dab6ff1977659988e805640c41c0b815aae325c3fd5259bca09d9e75041b654"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wconv2d_arity_overflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wconv2d_arity_overflow.qsl",
+   "size": 105,
+   "source_sha256": "69d87de4ab88f0bd8e851529fce9ac99d2883f0da2beec1ad75e68e5a77ec13b",
+   "sha256": "69d87de4ab88f0bd8e851529fce9ac99d2883f0da2beec1ad75e68e5a77ec13b"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wconv2d_arity_underflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wconv2d_arity_underflow.qsl",
+   "size": 101,
+   "source_sha256": "8fbdf14c3d4da2bcc391dec73b2e205b927fec24fb2bb9a0063f89a4710a7955",
+   "sha256": "8fbdf14c3d4da2bcc391dec73b2e205b927fec24fb2bb9a0063f89a4710a7955"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wconv2d_constant_operand.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wconv2d_constant_operand.qsl",
+   "size": 102,
+   "source_sha256": "6341417bf1c2d6d74e6d309523441c779038cefdbddc270c2c6f43a5a25878a9",
+   "sha256": "6341417bf1c2d6d74e6d309523441c779038cefdbddc270c2c6f43a5a25878a9"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wnorm2d_arity_overflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wnorm2d_arity_overflow.qsl",
+   "size": 105,
+   "source_sha256": "c762e8feafbb13c712f9090b9b7beecc18d7501ba0c73a5c12af164d58069360",
+   "sha256": "c762e8feafbb13c712f9090b9b7beecc18d7501ba0c73a5c12af164d58069360"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wnorm2d_arity_underflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wnorm2d_arity_underflow.qsl",
+   "size": 101,
+   "source_sha256": "c1646e766f9f4d71b294d8d6c64de5377d91422c04a52f01b70b9436f81c58b7",
+   "sha256": "c1646e766f9f4d71b294d8d6c64de5377d91422c04a52f01b70b9436f81c58b7"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wnorm2d_constant_operand.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wnorm2d_constant_operand.qsl",
+   "size": 102,
+   "source_sha256": "cad57a141b226f4cb461a37691a2b3a8bc3a0ca745cd6879ed9b5b91bafd7194",
+   "sha256": "cad57a141b226f4cb461a37691a2b3a8bc3a0ca745cd6879ed9b5b91bafd7194"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wpool2d_arity_overflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wpool2d_arity_overflow.qsl",
+   "size": 105,
+   "source_sha256": "090b5c66dad88d1fa292ba83b750d6353f58b7a2cd653c3c55b2af256b4352e9",
+   "sha256": "090b5c66dad88d1fa292ba83b750d6353f58b7a2cd653c3c55b2af256b4352e9"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wpool2d_arity_underflow.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wpool2d_arity_underflow.qsl",
+   "size": 101,
+   "source_sha256": "e0ad30aee998c758c668cf99efa4491f3aad4526d76709e76aa9f9fc1ad198d5",
+   "sha256": "e0ad30aee998c758c668cf99efa4491f3aad4526d76709e76aa9f9fc1ad198d5"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/neg_wpool2d_constant_operand.qsl",
+   "source_path": "qslc/tests/frontend_reach/build/neg_wpool2d_constant_operand.qsl",
+   "size": 102,
+   "source_sha256": "e4b578333163d6031cfb6c2aaffb9a71833f3eb74726b36134c2c5755bf11e50",
+   "sha256": "e4b578333163d6031cfb6c2aaffb9a71833f3eb74726b36134c2c5755bf11e50"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/wave2d_chain.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/wave2d_chain.qis2",
+   "size": 117,
+   "source_sha256": "76d9b961c6636453d3890b28731a90240021662717d61c3a91ddf3e782a364d2",
+   "sha256": "76d9b961c6636453d3890b28731a90240021662717d61c3a91ddf3e782a364d2"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/wave_extension_chain.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/wave_extension_chain.qis2",
+   "size": 141,
+   "source_sha256": "a394739fa72c008c412a87e8591a146127ede89ada89a57f5df7e6927c454c29",
+   "sha256": "a394739fa72c008c412a87e8591a146127ede89ada89a57f5df7e6927c454c29"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/wconv2d_field.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/wconv2d_field.qis2",
+   "size": 89,
+   "source_sha256": "744e888bc060e27f8b9b51a236848983d43787cd4b8d306190b35484ea17999c",
+   "sha256": "744e888bc060e27f8b9b51a236848983d43787cd4b8d306190b35484ea17999c"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/wnorm2d_field.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/wnorm2d_field.qis2",
+   "size": 89,
+   "source_sha256": "2b8113ebcfbe7b6203a7d2fed2e3d31eb832a136a756033c9c4a2bf716eef1f4",
+   "sha256": "2b8113ebcfbe7b6203a7d2fed2e3d31eb832a136a756033c9c4a2bf716eef1f4"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/build/wpool2d_field.qis2",
+   "source_path": "qslc/tests/frontend_reach/build/wpool2d_field.qis2",
+   "size": 89,
+   "source_sha256": "feae1d28e363730aee8437009aba7fde497c983580c9d4b6dcdc6a8b18d32f5d",
+   "sha256": "feae1d28e363730aee8437009aba7fde497c983580c9d4b6dcdc6a8b18d32f5d"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/dot_vector4.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/dot_vector4.qsl",
+   "size": 529,
+   "source_sha256": "4e75c80bce2dc6de868153e2d759a5b3a80d2e507f492e5ddd488a4327826ecd",
+   "sha256": "4e75c80bce2dc6de868153e2d759a5b3a80d2e507f492e5ddd488a4327826ecd"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/ewadd_field.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/ewadd_field.qsl",
+   "size": 180,
+   "source_sha256": "7d9042edafbe9c272237e294fd56f0d281e4abb42c2352d84347be472380fd33",
+   "sha256": "7d9042edafbe9c272237e294fd56f0d281e4abb42c2352d84347be472380fd33"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/ewmul_field.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/ewmul_field.qsl",
+   "size": 189,
+   "source_sha256": "4d542932d006f7889f57fb99bd1b2adac1aa04e6fa11b3a4b5d368228b624792",
+   "sha256": "4d542932d006f7889f57fb99bd1b2adac1aa04e6fa11b3a4b5d368228b624792"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/ewsum_field.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/ewsum_field.qsl",
+   "size": 273,
+   "source_sha256": "7a4c9655b89c8955771283b003c5040febc60f34b7549bb7086b5b3297f8bd2c",
+   "sha256": "7a4c9655b89c8955771283b003c5040febc60f34b7549bb7086b5b3297f8bd2c"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/wave2d_chain.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/wave2d_chain.qsl",
+   "size": 536,
+   "source_sha256": "4bf4779ae6359abc57f9387d59566ca2c47e53411fa63dba412e000438ba1883",
+   "sha256": "4bf4779ae6359abc57f9387d59566ca2c47e53411fa63dba412e000438ba1883"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/wave_extension_chain.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/wave_extension_chain.qsl",
+   "size": 614,
+   "source_sha256": "8431ef6abc0c429db279ecc937a31d9bf23983b9d5817bc09aa3d63bf7b34d9e",
+   "sha256": "8431ef6abc0c429db279ecc937a31d9bf23983b9d5817bc09aa3d63bf7b34d9e"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/wconv2d_field.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/wconv2d_field.qsl",
+   "size": 352,
+   "source_sha256": "39b383d90219d847e053c613fb30b22849ed6626d23e0e640e81e81b5f1c7acc",
+   "sha256": "39b383d90219d847e053c613fb30b22849ed6626d23e0e640e81e81b5f1c7acc"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/wnorm2d_field.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/wnorm2d_field.qsl",
+   "size": 176,
+   "source_sha256": "abf1351381ffd4fb8bf20ed9fa536f5974b0b511c878013fb6d9779a0d39bf82",
+   "sha256": "abf1351381ffd4fb8bf20ed9fa536f5974b0b511c878013fb6d9779a0d39bf82"
+  },
+  {
+   "path": "qslc/tests/frontend_reach/programs/wpool2d_field.qsl",
+   "source_path": "qslc/tests/frontend_reach/programs/wpool2d_field.qsl",
+   "size": 170,
+   "source_sha256": "6b1cf3951f87a34834733a79ef6f8ba0e82a0288536502968a05f9b121fe62fc",
+   "sha256": "6b1cf3951f87a34834733a79ef6f8ba0e82a0288536502968a05f9b121fe62fc"
+  },
+  {
+   "path": "qslc/tests/independent_sim/COMPILE_SUPERSET_RESULTS.json",
+   "source_path": "qslc/tests/independent_sim/COMPILE_SUPERSET_RESULTS.json",
+   "size": 7604,
+   "source_sha256": "fd8a146378921a5865bf372052982e73d2d275abeb846e81febf259fb54b0d61",
+   "sha256": "fd8a146378921a5865bf372052982e73d2d275abeb846e81febf259fb54b0d61"
+  },
+  {
+   "path": "qslc/tests/independent_sim/crosscheck.py",
+   "source_path": "qslc/tests/independent_sim/crosscheck.py",
+   "size": 24475,
+   "source_sha256": "e95855bd41a87d789910b7236cfc3376cc177de4565cc876ec90b5fbd6a6293f",
+   "sha256": "e95855bd41a87d789910b7236cfc3376cc177de4565cc876ec90b5fbd6a6293f"
+  },
+  {
+   "path": "qslc/tests/independent_sim/CROSSCHECK_RESULTS.json",
+   "source_path": "qslc/tests/independent_sim/CROSSCHECK_RESULTS.json",
+   "size": 358730,
+   "source_sha256": "353f8ca1ed5f9511bb222273245ab5dd769e502f47f6a18d0f1b3d52b9ad7717",
+   "sha256": "353f8ca1ed5f9511bb222273245ab5dd769e502f47f6a18d0f1b3d52b9ad7717"
+  },
+  {
+   "path": "qslc/tests/independent_sim/isa_sim.py",
+   "source_path": "qslc/tests/independent_sim/isa_sim.py",
+   "size": 49383,
+   "source_sha256": "8cd71edd1431ee1a44c2878fd28241143abccc8260803dc570c0dc6fab4df38e",
+   "sha256": "8cd71edd1431ee1a44c2878fd28241143abccc8260803dc570c0dc6fab4df38e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/MODEL_B_DISPOSITION.md",
+   "source_path": "qslc/tests/independent_sim/MODEL_B_DISPOSITION.md",
+   "size": 7148,
+   "source_sha256": "2ab6abfbe4173711ac7454a908c22d57c3beb09350bbceb43d63786364b44d58",
+   "sha256": "2ab6abfbe4173711ac7454a908c22d57c3beb09350bbceb43d63786364b44d58"
+  },
+  {
+   "path": "qslc/tests/independent_sim/probe_model_b_qop_ext.py",
+   "source_path": "qslc/tests/independent_sim/probe_model_b_qop_ext.py",
+   "size": 4242,
+   "source_sha256": "35866fdc5a711300dee8c34249a0e5b88e22078a827c08a817e5e9f67b7f1d17",
+   "sha256": "35866fdc5a711300dee8c34249a0e5b88e22078a827c08a817e5e9f67b7f1d17"
+  },
+  {
+   "path": "qslc/tests/independent_sim/qis2.py",
+   "source_path": "qslc/tests/independent_sim/qis2.py",
+   "size": 17309,
+   "source_sha256": "679ccb067108ec1944cb2a38852048f8b21ba000953ecf03c232927fa8b523d4",
+   "sha256": "679ccb067108ec1944cb2a38852048f8b21ba000953ecf03c232927fa8b523d4"
+  },
+  {
+   "path": "qslc/tests/independent_sim/rtl_crosscheck.py",
+   "source_path": "qslc/tests/independent_sim/rtl_crosscheck.py",
+   "size": 16659,
+   "source_sha256": "4191ad91bf7f3694d7912f2e79d70109c8cc5e65a0008074ffea30aac6370d28",
+   "sha256": "4191ad91bf7f3694d7912f2e79d70109c8cc5e65a0008074ffea30aac6370d28"
+  },
+  {
+   "path": "qslc/tests/independent_sim/RTL_CROSSCHECK_RESULTS.json",
+   "source_path": "qslc/tests/independent_sim/RTL_CROSSCHECK_RESULTS.json",
+   "size": 143358,
+   "source_sha256": "e4faf04165bb0128f5c2b0d062956b9c8e46905ea9fa952f679be8bb0fb1ff96",
+   "sha256": "e4faf04165bb0128f5c2b0d062956b9c8e46905ea9fa952f679be8bb0fb1ff96"
+  },
+  {
+   "path": "qslc/tests/independent_sim/test_rtl_bridge.py",
+   "source_path": "qslc/tests/independent_sim/test_rtl_bridge.py",
+   "size": 7356,
+   "source_sha256": "fffb349340061e8e9d281112bdf0b8a1c0bead1a96180657d918e7c468018793",
+   "sha256": "fffb349340061e8e9d281112bdf0b8a1c0bead1a96180657d918e7c468018793"
+  },
+  {
+   "path": "qslc/tests/independent_sim/vectors.py",
+   "source_path": "qslc/tests/independent_sim/vectors.py",
+   "size": 17746,
+   "source_sha256": "f350572f9abdc2d8e25c8eeb43036aca5214cf387af5dd66fdf9b9265484fac5",
+   "sha256": "f350572f9abdc2d8e25c8eeb43036aca5214cf387af5dd66fdf9b9265484fac5"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/control_clean.qis2",
+   "source_path": "qslc/tests/independent_sim/build/control_clean.qis2",
+   "size": 93,
+   "source_sha256": "c1757fa80c367efe0c00a4898432f1ac2fdc94dd2be76879deaadc647458b3b7",
+   "sha256": "c1757fa80c367efe0c00a4898432f1ac2fdc94dd2be76879deaadc647458b3b7"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_if_else.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_if_else.qis2",
+   "size": 101,
+   "source_sha256": "67ddcacb92480b6c5700dfa2fc2c1132b2a6a85af0010500ff7707b559bb1f7a",
+   "sha256": "67ddcacb92480b6c5700dfa2fc2c1132b2a6a85af0010500ff7707b559bb1f7a"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_loop.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_loop.qis2",
+   "size": 89,
+   "source_sha256": "8551b485bdbe5f73c9f5008487cc86d4f851e8af9cf96e605cce8f7ee65a558e",
+   "sha256": "8551b485bdbe5f73c9f5008487cc86d4f851e8af9cf96e605cce8f7ee65a558e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_loop_wide.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_loop_wide.qis2",
+   "size": 129,
+   "source_sha256": "1937d41c5cd76a760021a0c711f9637d820faf5e1657f7e558084da749882046",
+   "sha256": "1937d41c5cd76a760021a0c711f9637d820faf5e1657f7e558084da749882046"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_pop_emq.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_pop_emq.qis2",
+   "size": 101,
+   "source_sha256": "858e574f8cb72d38edf7b2c076b0c5bc54b73b19f2ec0000c472f38612487ee2",
+   "sha256": "858e574f8cb72d38edf7b2c076b0c5bc54b73b19f2ec0000c472f38612487ee2"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_scalar_alu.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_scalar_alu.qis2",
+   "size": 105,
+   "source_sha256": "78ed7cc60dc4d935d4bf46600e83805105e2aa778d55613a202f03016e800dbe",
+   "sha256": "78ed7cc60dc4d935d4bf46600e83805105e2aa778d55613a202f03016e800dbe"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_sec_hybrid.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_sec_hybrid.qis2",
+   "size": 105,
+   "source_sha256": "0587e4b3eed5f494326e2706a32b7c39f608b5ad2c184bdb24ba026ecbb1620e",
+   "sha256": "0587e4b3eed5f494326e2706a32b7c39f608b5ad2c184bdb24ba026ecbb1620e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_sec_hybrid2.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_sec_hybrid2.qis2",
+   "size": 113,
+   "source_sha256": "8d52b6ea5f2db1b0c7cf8904093d3560286319a716d2bbeb23d72288d13f542b",
+   "sha256": "8d52b6ea5f2db1b0c7cf8904093d3560286319a716d2bbeb23d72288d13f542b"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/cp_wide_imm.qis2",
+   "source_path": "qslc/tests/independent_sim/build/cp_wide_imm.qis2",
+   "size": 121,
+   "source_sha256": "e64a342b0c740670210603833107aa957305901ce801bece3ad88730ece8a957",
+   "sha256": "e64a342b0c740670210603833107aa957305901ce801bece3ad88730ece8a957"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_builtins.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_builtins.qis2",
+   "size": 413,
+   "source_sha256": "d98d835b24c95959924f72eabc8aa61da26b4f3af1bd32429bca526fd5d9d341",
+   "sha256": "d98d835b24c95959924f72eabc8aa61da26b4f3af1bd32429bca526fd5d9d341"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_discard.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_discard.qis2",
+   "size": 73,
+   "source_sha256": "8e82137d1612396770e9e30d47dc7b0044b765568ca86901a01bc3bb15bad91b",
+   "sha256": "8e82137d1612396770e9e30d47dc7b0044b765568ca86901a01bc3bb15bad91b"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_fs.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_fs.qis2",
+   "size": 73,
+   "source_sha256": "18d0be893e75219d8f20390192d332628fd8835370cd8f54300fa12f19cf4ee6",
+   "sha256": "18d0be893e75219d8f20390192d332628fd8835370cd8f54300fa12f19cf4ee6"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_full_stack.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_full_stack.qis2",
+   "size": 113,
+   "source_sha256": "f6d90ae89adcb5183b85469700335e11a4b280970ebeec576bb2fafbb8e52a93",
+   "sha256": "f6d90ae89adcb5183b85469700335e11a4b280970ebeec576bb2fafbb8e52a93"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_graphics_pipeline.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_graphics_pipeline.qis2",
+   "size": 197,
+   "source_sha256": "f8380e1ea034e07574aaea59a31d0eae4ba1b8bf2a14919d6cdd46de650f948a",
+   "sha256": "f8380e1ea034e07574aaea59a31d0eae4ba1b8bf2a14919d6cdd46de650f948a"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_hello_wave.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_hello_wave.qis2",
+   "size": 81,
+   "source_sha256": "7796dc14f5c3d878f4443db2cc7e862d9102fa7f3e4379a6060186e104854c74",
+   "sha256": "7796dc14f5c3d878f4443db2cc7e862d9102fa7f3e4379a6060186e104854c74"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_if_else_branch.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_if_else_branch.qis2",
+   "size": 97,
+   "source_sha256": "31ea3ea88fc587099210ff1be9e40934e531bfeed6498215cc85979d10a88a73",
+   "sha256": "31ea3ea88fc587099210ff1be9e40934e531bfeed6498215cc85979d10a88a73"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_loop_unroll.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_loop_unroll.qis2",
+   "size": 93,
+   "source_sha256": "32676033f5a97980f8e44d4a5c491622eed414d9d84d89d9be41ec8e1a82fdf6",
+   "sha256": "32676033f5a97980f8e44d4a5c491622eed414d9d84d89d9be41ec8e1a82fdf6"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_matmul.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_matmul.qis2",
+   "size": 189,
+   "source_sha256": "baf15c57727ffb17ab569d8804df690eb55280e46b2da57ffb2e4537a6752f74",
+   "sha256": "baf15c57727ffb17ab569d8804df690eb55280e46b2da57ffb2e4537a6752f74"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_moe_routing.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_moe_routing.qis2",
+   "size": 105,
+   "source_sha256": "afc830b750bebe43674e472efa642fa7d4fd84eaa4dd85ffb07fdea4a2db3b6c",
+   "sha256": "afc830b750bebe43674e472efa642fa7d4fd84eaa4dd85ffb07fdea4a2db3b6c"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_pipe_chain.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_pipe_chain.qis2",
+   "size": 81,
+   "source_sha256": "8ca26f9e149b4480f14ff56960718832dd5b91a369829f6c9e3e11cab1eaa96f",
+   "sha256": "8ca26f9e149b4480f14ff56960718832dd5b91a369829f6c9e3e11cab1eaa96f"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_quantum_pipeline.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_quantum_pipeline.qis2",
+   "size": 93,
+   "source_sha256": "f8c34832132e5497f174d3eedb5355f99098aa719b7c392688ed8528d80319cf",
+   "sha256": "f8c34832132e5497f174d3eedb5355f99098aa719b7c392688ed8528d80319cf"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_sample.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_sample.qis2",
+   "size": 73,
+   "source_sha256": "1a87fac6a3a440485d949c400f18dae6325f229fb09d7ade6f86128297ab871d",
+   "sha256": "1a87fac6a3a440485d949c400f18dae6325f229fb09d7ade6f86128297ab871d"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_swizzle.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_swizzle.qis2",
+   "size": 65,
+   "source_sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72",
+   "sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_vec_types.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_vec_types.qis2",
+   "size": 65,
+   "source_sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72",
+   "sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/test_vs.qis2",
+   "source_path": "qslc/tests/independent_sim/build/test_vs.qis2",
+   "size": 69,
+   "source_sha256": "0d3f2c06c316e1843736fc4ac335b38f99f1b13a72d80a70be3f2c7cb4ae117e",
+   "sha256": "0d3f2c06c316e1843736fc4ac335b38f99f1b13a72d80a70be3f2c7cb4ae117e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_branch_backward.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_branch_backward.qis2",
+   "size": 66,
+   "source_sha256": "bc715bed5505abbe756e4a8297c80fc0be6d0664b450983b40030bead2b4241f",
+   "sha256": "bc715bed5505abbe756e4a8297c80fc0be6d0664b450983b40030bead2b4241f"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_branch_forward.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_branch_forward.qis2",
+   "size": 126,
+   "source_sha256": "2ea4ad1ef94859f7ec93efb646b9be6bf3b6a7c5a5e9d2401a75d0b02a118ace",
+   "sha256": "2ea4ad1ef94859f7ec93efb646b9be6bf3b6a7c5a5e9d2401a75d0b02a118ace"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_branch_spec_offsets.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_branch_spec_offsets.qis2",
+   "size": 86,
+   "source_sha256": "55575425a2be615755c9774979c601ba9eba8a67b9e2c5dfc6e31248e0cfc68f",
+   "sha256": "55575425a2be615755c9774979c601ba9eba8a67b9e2c5dfc6e31248e0cfc68f"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_00.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_00.qis2",
+   "size": 162,
+   "source_sha256": "e42354401024c9f51951bcd3d239e2b4dde63e490c8c433dc59e882be9ba24e6",
+   "sha256": "e42354401024c9f51951bcd3d239e2b4dde63e490c8c433dc59e882be9ba24e6"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_01.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_01.qis2",
+   "size": 162,
+   "source_sha256": "c605106a3ecdae0df88bc8278a82b0ad00b1d82be39521ce9823d3a83be8179d",
+   "sha256": "c605106a3ecdae0df88bc8278a82b0ad00b1d82be39521ce9823d3a83be8179d"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_02.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_02.qis2",
+   "size": 166,
+   "source_sha256": "33629946f7135330eb75973343e0df7ae2fdcd1798ab5c739cf50aa7c3d2462b",
+   "sha256": "33629946f7135330eb75973343e0df7ae2fdcd1798ab5c739cf50aa7c3d2462b"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_03.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_03.qis2",
+   "size": 166,
+   "source_sha256": "99ab67770185889ac2fb395b026cf6b48389cff5eef2e6b55a240e574efc8f03",
+   "sha256": "99ab67770185889ac2fb395b026cf6b48389cff5eef2e6b55a240e574efc8f03"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_04.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_04.qis2",
+   "size": 162,
+   "source_sha256": "28f2a5e8fe80f8349c2a59c6bd973b7ef812decd72cd59df8ec96285f5342acb",
+   "sha256": "28f2a5e8fe80f8349c2a59c6bd973b7ef812decd72cd59df8ec96285f5342acb"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_05.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_05.qis2",
+   "size": 166,
+   "source_sha256": "d101992deb7a112a8f8faaf0e7d6ba9a445351bfbeb26318011d1fa25df38e60",
+   "sha256": "d101992deb7a112a8f8faaf0e7d6ba9a445351bfbeb26318011d1fa25df38e60"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_06.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_06.qis2",
+   "size": 162,
+   "source_sha256": "7a45754eea17fb1a4386fc90273cac726cf423e941d6e771c0e6a01b873a2004",
+   "sha256": "7a45754eea17fb1a4386fc90273cac726cf423e941d6e771c0e6a01b873a2004"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_07.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_07.qis2",
+   "size": 166,
+   "source_sha256": "32e87f48bc5871d2b9cc3bbb50472734ad2b747d73bec51ee7ce2346942d6a6d",
+   "sha256": "32e87f48bc5871d2b9cc3bbb50472734ad2b747d73bec51ee7ce2346942d6a6d"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_08.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_08.qis2",
+   "size": 170,
+   "source_sha256": "2662ec0e605354eb21ad8c3b174b6f538aa807b3bee4966256a5d551a0c26924",
+   "sha256": "2662ec0e605354eb21ad8c3b174b6f538aa807b3bee4966256a5d551a0c26924"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_fuzz_09.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_fuzz_09.qis2",
+   "size": 166,
+   "source_sha256": "1c54a201777e02de11224b8890dc19b31854e607aca1e16bc7aec8515da8099d",
+   "sha256": "1c54a201777e02de11224b8890dc19b31854e607aca1e16bc7aec8515da8099d"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_hybrid.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_hybrid.qis2",
+   "size": 114,
+   "source_sha256": "6cde766f1a7b3cb81f2116ed82ad08653b9fdbf487b33f4f987c088d2f6d381e",
+   "sha256": "6cde766f1a7b3cb81f2116ed82ad08653b9fdbf487b33f4f987c088d2f6d381e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_lsu_mem.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_lsu_mem.qis2",
+   "size": 90,
+   "source_sha256": "794d8b5600e75b00a8ffea97a35fc3228fd9e00d0926d310c95f31b5ecbf8652",
+   "sha256": "794d8b5600e75b00a8ffea97a35fc3228fd9e00d0926d310c95f31b5ecbf8652"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_qop_mop.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_qop_mop.qis2",
+   "size": 82,
+   "source_sha256": "dc67fd0a0f5518c81b0cb49a9e867ef77e6a3bdaf5f4fe97732c76350ac4d9ed",
+   "sha256": "dc67fd0a0f5518c81b0cb49a9e867ef77e6a3bdaf5f4fe97732c76350ac4d9ed"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_scalar_alu.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_scalar_alu.qis2",
+   "size": 86,
+   "source_sha256": "651b01c4a2998eb9a12a5f699223ba656abc3e283cbafa565d9e246a16dab2f2",
+   "sha256": "651b01c4a2998eb9a12a5f699223ba656abc3e283cbafa565d9e246a16dab2f2"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_sec.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_sec.qis2",
+   "size": 86,
+   "source_sha256": "2b37757df15453cce628e082ce86e7d39cb3fff8f732a8d4a6676f1f4a5e146d",
+   "sha256": "2b37757df15453cce628e082ce86e7d39cb3fff8f732a8d4a6676f1f4a5e146d"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_sys_hlt.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_sys_hlt.qis2",
+   "size": 62,
+   "source_sha256": "9253272afbc37679fd5e3632d41e2ad3f34aab52a65e8363fc9903612281640d",
+   "sha256": "9253272afbc37679fd5e3632d41e2ad3f34aab52a65e8363fc9903612281640d"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_top_pop_emq.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_top_pop_emq.qis2",
+   "size": 78,
+   "source_sha256": "bc79094d7b068808d35afcc686add3cf35377c4e989b1b3f36459cbaa04ec226",
+   "sha256": "bc79094d7b068808d35afcc686add3cf35377c4e989b1b3f36459cbaa04ec226"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_v34_ext.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_v34_ext.qis2",
+   "size": 274,
+   "source_sha256": "cd1e02775e65b199407304a65e23d8a99f7c56e2ff86a3c653e132bb7baea700",
+   "sha256": "cd1e02775e65b199407304a65e23d8a99f7c56e2ff86a3c653e132bb7baea700"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_wide_imm.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_wide_imm.qis2",
+   "size": 126,
+   "source_sha256": "763cff4fded05de8feb813dd5062fc1dcd207b7eb09f224c1ca6385b177abfcd",
+   "sha256": "763cff4fded05de8feb813dd5062fc1dcd207b7eb09f224c1ca6385b177abfcd"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_wop_defaults.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_wop_defaults.qis2",
+   "size": 46,
+   "source_sha256": "3a360105402d1b85e2d80230e20a609dfb7bf1be2d1a1f8ccd5764d3d85c9f2b",
+   "sha256": "3a360105402d1b85e2d80230e20a609dfb7bf1be2d1a1f8ccd5764d3d85c9f2b"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/vec_wop_explicit.qis2",
+   "source_path": "qslc/tests/independent_sim/build/vec_wop_explicit.qis2",
+   "size": 66,
+   "source_sha256": "db7a1af9899d6223077d8409547188db199adfd4bb0bead60d88136285bd5788",
+   "sha256": "db7a1af9899d6223077d8409547188db199adfd4bb0bead60d88136285bd5788"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/p1.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/p1.qs",
+   "size": 298,
+   "source_sha256": "739f5600f349b8c0afef77bd6ecc26d25f75bfc607c242e14050bfd0bb58d35b",
+   "sha256": "739f5600f349b8c0afef77bd6ecc26d25f75bfc607c242e14050bfd0bb58d35b"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/p2.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/p2.qs",
+   "size": 209,
+   "source_sha256": "743c615a7b8d5d3cbc164c4a8518bfe0beb4420bb4c397f8df8e060db6ac36ec",
+   "sha256": "743c615a7b8d5d3cbc164c4a8518bfe0beb4420bb4c397f8df8e060db6ac36ec"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/p3.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/p3.qis2",
+   "size": 93,
+   "source_sha256": "c87389a923f19c7d6a6b9fdec6d1b5dfc1f707c47bdc488f2842c73ecda00e95",
+   "sha256": "c87389a923f19c7d6a6b9fdec6d1b5dfc1f707c47bdc488f2842c73ecda00e95"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/p3.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/p3.qs",
+   "size": 267,
+   "source_sha256": "875c727dc3827636c9be17b24fa40ba3314b7cd842bca38d6cd7835a1a5ee6f5",
+   "sha256": "875c727dc3827636c9be17b24fa40ba3314b7cd842bca38d6cd7835a1a5ee6f5"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/p4.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/p4.qs",
+   "size": 301,
+   "source_sha256": "0d2fd630ded266013c00787f333e8c55e6f8aff8733dad776d05a4f5b35b1785",
+   "sha256": "0d2fd630ded266013c00787f333e8c55e6f8aff8733dad776d05a4f5b35b1785"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/p5.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/p5.qs",
+   "size": 212,
+   "source_sha256": "931ab0b6ae1e3a8026a782cdf7b9bcb79ac413dc3438e393f490bef0045a398c",
+   "sha256": "931ab0b6ae1e3a8026a782cdf7b9bcb79ac413dc3438e393f490bef0045a398c"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/p6.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/p6.qs",
+   "size": 102,
+   "source_sha256": "4a8a92417964fffda8cb8b396fb75ca499b71814bca5ebaf4327824b2cbe54d9",
+   "sha256": "4a8a92417964fffda8cb8b396fb75ca499b71814bca5ebaf4327824b2cbe54d9"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q1.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/q1.qis2",
+   "size": 101,
+   "source_sha256": "61ee82f7905ea27a08e94c91cbad40873121b81bdf3f25e8e87636004451e5d9",
+   "sha256": "61ee82f7905ea27a08e94c91cbad40873121b81bdf3f25e8e87636004451e5d9"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q1.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/q1.qs",
+   "size": 289,
+   "source_sha256": "c13b9636cd9c5185c5f6294a404071eea01dee2624daf7bff6fdcd5535baf215",
+   "sha256": "c13b9636cd9c5185c5f6294a404071eea01dee2624daf7bff6fdcd5535baf215"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q2.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/q2.qis2",
+   "size": 89,
+   "source_sha256": "821ecac2259074f71e0f25f6e8cf89bb288c13dcec2439e769ad4427a2a9be76",
+   "sha256": "821ecac2259074f71e0f25f6e8cf89bb288c13dcec2439e769ad4427a2a9be76"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q2.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/q2.qs",
+   "size": 168,
+   "source_sha256": "da705503e50563de66ebc9d64d6bd48720fd97a95a39e4f7f2ba26549e9e54ba",
+   "sha256": "da705503e50563de66ebc9d64d6bd48720fd97a95a39e4f7f2ba26549e9e54ba"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q4.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/q4.qs",
+   "size": 271,
+   "source_sha256": "1f027446b202b4bb69414fd15ddaa75a0319b562f80c2c97cffa3077f14811d1",
+   "sha256": "1f027446b202b4bb69414fd15ddaa75a0319b562f80c2c97cffa3077f14811d1"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q5.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/q5.qis2",
+   "size": 69,
+   "source_sha256": "13d5215770017e01ed5d43408ac253e44ec314b5568cd7ef3e722f07b120574c",
+   "sha256": "13d5215770017e01ed5d43408ac253e44ec314b5568cd7ef3e722f07b120574c"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q5.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/q5.qs",
+   "size": 113,
+   "source_sha256": "63513349509d4c786c0f90c470ab239130e7ed4bf53ccf8f831fd226caabe530",
+   "sha256": "63513349509d4c786c0f90c470ab239130e7ed4bf53ccf8f831fd226caabe530"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q7.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/q7.qis2",
+   "size": 73,
+   "source_sha256": "f2c055e956eb9900c30f138eab893ac152d2e4beed5525f73051f4b4460bb95c",
+   "sha256": "f2c055e956eb9900c30f138eab893ac152d2e4beed5525f73051f4b4460bb95c"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q7.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/q7.qs",
+   "size": 135,
+   "source_sha256": "0957e4a0d0905c0282a856406c4726993dd34e02caa5d49d6b337b23630164d5",
+   "sha256": "0957e4a0d0905c0282a856406c4726993dd34e02caa5d49d6b337b23630164d5"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q8.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/q8.qis2",
+   "size": 101,
+   "source_sha256": "0b8b09ad48ba6bd60b0906307ab495ae5b7db50619ca093f6cf8b1f83705303e",
+   "sha256": "0b8b09ad48ba6bd60b0906307ab495ae5b7db50619ca093f6cf8b1f83705303e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/q8.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/q8.qs",
+   "size": 337,
+   "source_sha256": "dc65925a4d5fdfba1ee975acf6dcc4db7259295ce7ac3aed51136c816fb1dc8c",
+   "sha256": "dc65925a4d5fdfba1ee975acf6dcc4db7259295ce7ac3aed51136c816fb1dc8c"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/r1.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/r1.qis2",
+   "size": 109,
+   "source_sha256": "e01eb6123b491cd90fe5ef94954688e3b142e5d805728f77991b83aa9ce22c29",
+   "sha256": "e01eb6123b491cd90fe5ef94954688e3b142e5d805728f77991b83aa9ce22c29"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/r1.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/r1.qs",
+   "size": 240,
+   "source_sha256": "5b275017c26548ced395ef8ef150f72a070470fa51b8a0d2c1bfbc93d3cb3196",
+   "sha256": "5b275017c26548ced395ef8ef150f72a070470fa51b8a0d2c1bfbc93d3cb3196"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/r2.qis2",
+   "source_path": "qslc/tests/independent_sim/build/probe/r2.qis2",
+   "size": 89,
+   "source_sha256": "5cfdde6174884e93f674f18803e03f841816e821b5486a0662ba1b168a6a3543",
+   "sha256": "5cfdde6174884e93f674f18803e03f841816e821b5486a0662ba1b168a6a3543"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/r2.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/r2.qs",
+   "size": 229,
+   "source_sha256": "669eb60c942c2a26738bb312ce087343168b1293f46abb6aa1e21c5f743cbc09",
+   "sha256": "669eb60c942c2a26738bb312ce087343168b1293f46abb6aa1e21c5f743cbc09"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build/probe/r3.qs",
+   "source_path": "qslc/tests/independent_sim/build/probe/r3.qs",
+   "size": 272,
+   "source_sha256": "fbbc5c8ecbc8a7edd8ffe8ccf3fb1e6ed39aa79fe07e7d1986f60b4fbcd59dba",
+   "sha256": "fbbc5c8ecbc8a7edd8ffe8ccf3fb1e6ed39aa79fe07e7d1986f60b4fbcd59dba"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_if_else.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_if_else.qis2",
+   "size": 101,
+   "source_sha256": "67ddcacb92480b6c5700dfa2fc2c1132b2a6a85af0010500ff7707b559bb1f7a",
+   "sha256": "67ddcacb92480b6c5700dfa2fc2c1132b2a6a85af0010500ff7707b559bb1f7a"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_loop.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_loop.qis2",
+   "size": 89,
+   "source_sha256": "8551b485bdbe5f73c9f5008487cc86d4f851e8af9cf96e605cce8f7ee65a558e",
+   "sha256": "8551b485bdbe5f73c9f5008487cc86d4f851e8af9cf96e605cce8f7ee65a558e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_loop_wide.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_loop_wide.qis2",
+   "size": 129,
+   "source_sha256": "1937d41c5cd76a760021a0c711f9637d820faf5e1657f7e558084da749882046",
+   "sha256": "1937d41c5cd76a760021a0c711f9637d820faf5e1657f7e558084da749882046"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_pop_emq.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_pop_emq.qis2",
+   "size": 101,
+   "source_sha256": "858e574f8cb72d38edf7b2c076b0c5bc54b73b19f2ec0000c472f38612487ee2",
+   "sha256": "858e574f8cb72d38edf7b2c076b0c5bc54b73b19f2ec0000c472f38612487ee2"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_scalar_alu.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_scalar_alu.qis2",
+   "size": 105,
+   "source_sha256": "78ed7cc60dc4d935d4bf46600e83805105e2aa778d55613a202f03016e800dbe",
+   "sha256": "78ed7cc60dc4d935d4bf46600e83805105e2aa778d55613a202f03016e800dbe"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_sec_hybrid.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_sec_hybrid.qis2",
+   "size": 105,
+   "source_sha256": "0587e4b3eed5f494326e2706a32b7c39f608b5ad2c184bdb24ba026ecbb1620e",
+   "sha256": "0587e4b3eed5f494326e2706a32b7c39f608b5ad2c184bdb24ba026ecbb1620e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_sec_hybrid2.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_sec_hybrid2.qis2",
+   "size": 113,
+   "source_sha256": "8d52b6ea5f2db1b0c7cf8904093d3560286319a716d2bbeb23d72288d13f542b",
+   "sha256": "8d52b6ea5f2db1b0c7cf8904093d3560286319a716d2bbeb23d72288d13f542b"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/cp_wide_imm.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/cp_wide_imm.qis2",
+   "size": 121,
+   "source_sha256": "e64a342b0c740670210603833107aa957305901ce801bece3ad88730ece8a957",
+   "sha256": "e64a342b0c740670210603833107aa957305901ce801bece3ad88730ece8a957"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_builtins.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_builtins.qis2",
+   "size": 413,
+   "source_sha256": "d98d835b24c95959924f72eabc8aa61da26b4f3af1bd32429bca526fd5d9d341",
+   "sha256": "d98d835b24c95959924f72eabc8aa61da26b4f3af1bd32429bca526fd5d9d341"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_full_stack.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_full_stack.qis2",
+   "size": 113,
+   "source_sha256": "f6d90ae89adcb5183b85469700335e11a4b280970ebeec576bb2fafbb8e52a93",
+   "sha256": "f6d90ae89adcb5183b85469700335e11a4b280970ebeec576bb2fafbb8e52a93"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_graphics_pipeline.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_graphics_pipeline.qis2",
+   "size": 197,
+   "source_sha256": "f8380e1ea034e07574aaea59a31d0eae4ba1b8bf2a14919d6cdd46de650f948a",
+   "sha256": "f8380e1ea034e07574aaea59a31d0eae4ba1b8bf2a14919d6cdd46de650f948a"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_hello_wave.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_hello_wave.qis2",
+   "size": 81,
+   "source_sha256": "7796dc14f5c3d878f4443db2cc7e862d9102fa7f3e4379a6060186e104854c74",
+   "sha256": "7796dc14f5c3d878f4443db2cc7e862d9102fa7f3e4379a6060186e104854c74"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_if_else_branch.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_if_else_branch.qis2",
+   "size": 97,
+   "source_sha256": "31ea3ea88fc587099210ff1be9e40934e531bfeed6498215cc85979d10a88a73",
+   "sha256": "31ea3ea88fc587099210ff1be9e40934e531bfeed6498215cc85979d10a88a73"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_loop_unroll.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_loop_unroll.qis2",
+   "size": 93,
+   "source_sha256": "32676033f5a97980f8e44d4a5c491622eed414d9d84d89d9be41ec8e1a82fdf6",
+   "sha256": "32676033f5a97980f8e44d4a5c491622eed414d9d84d89d9be41ec8e1a82fdf6"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_matmul.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_matmul.qis2",
+   "size": 189,
+   "source_sha256": "baf15c57727ffb17ab569d8804df690eb55280e46b2da57ffb2e4537a6752f74",
+   "sha256": "baf15c57727ffb17ab569d8804df690eb55280e46b2da57ffb2e4537a6752f74"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_moe_routing.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_moe_routing.qis2",
+   "size": 105,
+   "source_sha256": "afc830b750bebe43674e472efa642fa7d4fd84eaa4dd85ffb07fdea4a2db3b6c",
+   "sha256": "afc830b750bebe43674e472efa642fa7d4fd84eaa4dd85ffb07fdea4a2db3b6c"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_pipe_chain.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_pipe_chain.qis2",
+   "size": 81,
+   "source_sha256": "8ca26f9e149b4480f14ff56960718832dd5b91a369829f6c9e3e11cab1eaa96f",
+   "sha256": "8ca26f9e149b4480f14ff56960718832dd5b91a369829f6c9e3e11cab1eaa96f"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_quantum_pipeline.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_quantum_pipeline.qis2",
+   "size": 93,
+   "source_sha256": "f8c34832132e5497f174d3eedb5355f99098aa719b7c392688ed8528d80319cf",
+   "sha256": "f8c34832132e5497f174d3eedb5355f99098aa719b7c392688ed8528d80319cf"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_swizzle.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_swizzle.qis2",
+   "size": 65,
+   "source_sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72",
+   "sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_vec_types.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_vec_types.qis2",
+   "size": 65,
+   "source_sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72",
+   "sha256": "94354ce1f9729cd6dc6d1781a760047603131a5e8ffea07139656afd438efb72"
+  },
+  {
+   "path": "qslc/tests/independent_sim/build_rtl/test_vs.qis2",
+   "source_path": "qslc/tests/independent_sim/build_rtl/test_vs.qis2",
+   "size": 69,
+   "source_sha256": "0d3f2c06c316e1843736fc4ac335b38f99f1b13a72d80a70be3f2c7cb4ae117e",
+   "sha256": "0d3f2c06c316e1843736fc4ac335b38f99f1b13a72d80a70be3f2c7cb4ae117e"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_if_else.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_if_else.qs",
+   "size": 291,
+   "source_sha256": "54ef6feaf99261245744546115a910915a69eac95ade59ee13bba2c85fbdfd14",
+   "sha256": "54ef6feaf99261245744546115a910915a69eac95ade59ee13bba2c85fbdfd14"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_loop.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_loop.qs",
+   "size": 260,
+   "source_sha256": "e9ffde22d83a8ad412a5c3a3051f6e79ef9afb7faa05fd7820e52bc66864b541",
+   "sha256": "e9ffde22d83a8ad412a5c3a3051f6e79ef9afb7faa05fd7820e52bc66864b541"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_loop_wide.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_loop_wide.qs",
+   "size": 1157,
+   "source_sha256": "2d28635cfa56e40dff49c643d016c5655a56b47824334df086ca67f1ee6d124d",
+   "sha256": "2d28635cfa56e40dff49c643d016c5655a56b47824334df086ca67f1ee6d124d"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_mop_top.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_mop_top.qs",
+   "size": 356,
+   "source_sha256": "5f07aec5622b68fa88979e0a5b62663944d90d3c5390641a7a2773e1e3e9ac31",
+   "sha256": "5f07aec5622b68fa88979e0a5b62663944d90d3c5390641a7a2773e1e3e9ac31"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_pop_emq.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_pop_emq.qs",
+   "size": 290,
+   "source_sha256": "9c3e95b808ba996ad5c054858e5eca1cf828834ee435ca12f5d6f215b3d032db",
+   "sha256": "9c3e95b808ba996ad5c054858e5eca1cf828834ee435ca12f5d6f215b3d032db"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_qop_wop.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_qop_wop.qs",
+   "size": 347,
+   "source_sha256": "e375cd7786047c4c3aa842b2bc42f733d0ea63bf921c8d06fa0758bc7f9cab81",
+   "sha256": "e375cd7786047c4c3aa842b2bc42f733d0ea63bf921c8d06fa0758bc7f9cab81"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_scalar_alu.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_scalar_alu.qs",
+   "size": 304,
+   "source_sha256": "cdafc96c0060336a3b17605792af38f3b784d6a14189b48640d81f05b503cee6",
+   "sha256": "cdafc96c0060336a3b17605792af38f3b784d6a14189b48640d81f05b503cee6"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_sec_hybrid.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_sec_hybrid.qs",
+   "size": 337,
+   "source_sha256": "b7fd0d9588cfe25e02c0838aaaefafcafcc23d4f3116ef6cdf4c8728b5e120a7",
+   "sha256": "b7fd0d9588cfe25e02c0838aaaefafcafcc23d4f3116ef6cdf4c8728b5e120a7"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_sec_hybrid2.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_sec_hybrid2.qs",
+   "size": 429,
+   "source_sha256": "3bd2766c9c125972183274bf5fe88ceb3ca1a54bbcecd1c69a5f4f58646f261b",
+   "sha256": "3bd2766c9c125972183274bf5fe88ceb3ca1a54bbcecd1c69a5f4f58646f261b"
+  },
+  {
+   "path": "qslc/tests/independent_sim/programs/cp_wide_imm.qs",
+   "source_path": "qslc/tests/independent_sim/programs/cp_wide_imm.qs",
+   "size": 395,
+   "source_sha256": "a4e53acb2efa4a912e4f5db850d55a63552f0f8d1ab316ed29509a7397e606e6",
+   "sha256": "a4e53acb2efa4a912e4f5db850d55a63552f0f8d1ab316ed29509a7397e606e6"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/compare_gap.py",
+   "source_path": "qslc/tests/isa_gap_probe/compare_gap.py",
+   "size": 1972,
+   "source_sha256": "4b4f306b8499e188b684f1b03f28db4ae55ee09ca05fd38b6529751d1bca15f7",
+   "sha256": "4b4f306b8499e188b684f1b03f28db4ae55ee09ca05fd38b6529751d1bca15f7"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/disasm.py",
+   "source_path": "qslc/tests/isa_gap_probe/disasm.py",
+   "size": 702,
+   "source_sha256": "287e23b1dbd0a1711528ce81d250289788e70f0c69757e2f1abb56d70e053b41",
+   "sha256": "287e23b1dbd0a1711528ce81d250289788e70f0c69757e2f1abb56d70e053b41"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/dump_sites.py",
+   "source_path": "qslc/tests/isa_gap_probe/dump_sites.py",
+   "size": 584,
+   "source_sha256": "b3ef0ad7e18698c719f1e64f438fd97fd122a1975834695d1f3dfa471e425766",
+   "sha256": "b3ef0ad7e18698c719f1e64f438fd97fd122a1975834695d1f3dfa471e425766"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/inspect_gap.py",
+   "source_path": "qslc/tests/isa_gap_probe/inspect_gap.py",
+   "size": 1019,
+   "source_sha256": "d3ea34951a383b22e2db135e274cbab3896faa684325d22309a31ad4b89afbf0",
+   "sha256": "d3ea34951a383b22e2db135e274cbab3896faa684325d22309a31ad4b89afbf0"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/paper_revext_text_final.py",
+   "source_path": "qslc/tests/isa_gap_probe/paper_revext_text_final.py",
+   "size": 4286,
+   "source_sha256": "31c4cd85c2c645af336144c88866ca508ecbff3b3f24c571ccf382c5097bab47",
+   "sha256": "31c4cd85c2c645af336144c88866ca508ecbff3b3f24c571ccf382c5097bab47"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/paper_revext_text_fix.py",
+   "source_path": "qslc/tests/isa_gap_probe/paper_revext_text_fix.py",
+   "size": 9054,
+   "source_sha256": "3eb8f407d8be601ef6d02fdd9dc83ffb206292796076b2ccbd0ca178b0d268b5",
+   "sha256": "3eb8f407d8be601ef6d02fdd9dc83ffb206292796076b2ccbd0ca178b0d268b5"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/paper_revext_text_tighten.py",
+   "source_path": "qslc/tests/isa_gap_probe/paper_revext_text_tighten.py",
+   "size": 4792,
+   "source_sha256": "eb8208deaeb257b61df3ef264076c39613c59f397ca20998b8b633566e3bab70",
+   "sha256": "eb8208deaeb257b61df3ef264076c39613c59f397ca20998b8b633566e3bab70"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/t1_in_place_raw.json",
+   "source_path": "qslc/tests/isa_gap_probe/t1_in_place_raw.json",
+   "size": 9147,
+   "source_sha256": "fae00a065381cb9b6d66d52cd5e27176ff6a8b7abb17664e0881ca85ade1ccfd",
+   "sha256": "fae00a065381cb9b6d66d52cd5e27176ff6a8b7abb17664e0881ca85ade1ccfd"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/T1_LIVENESS.json",
+   "source_path": "qslc/tests/isa_gap_probe/T1_LIVENESS.json",
+   "size": 19319,
+   "source_sha256": "83d13bafd4d23428cbdacdef5db9a039c9ca7fa6f370b525b12ed7f2c2cccc8a",
+   "sha256": "83d13bafd4d23428cbdacdef5db9a039c9ca7fa6f370b525b12ed7f2c2cccc8a"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/t1_liveness.py",
+   "source_path": "qslc/tests/isa_gap_probe/t1_liveness.py",
+   "size": 15962,
+   "source_sha256": "fd38d3adc3c8d13aee51e6b88fdd8ad8c98f1d209d2e6a0968a02e7d05204279",
+   "sha256": "fd38d3adc3c8d13aee51e6b88fdd8ad8c98f1d209d2e6a0968a02e7d05204279"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/t1_step1_locate.py",
+   "source_path": "qslc/tests/isa_gap_probe/t1_step1_locate.py",
+   "size": 3742,
+   "source_sha256": "209e48ed4409bc0eae737343c616ad806e8acb888d5ded8dfde174f12d122e36",
+   "sha256": "209e48ed4409bc0eae737343c616ad806e8acb888d5ded8dfde174f12d122e36"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/t1_step2_mir.py",
+   "source_path": "qslc/tests/isa_gap_probe/t1_step2_mir.py",
+   "size": 1680,
+   "source_sha256": "af25f7bf04797d8c3a6661acab2a2c96e9af8e699b7e821df7ec772b604b8263",
+   "sha256": "af25f7bf04797d8c3a6661acab2a2c96e9af8e699b7e821df7ec772b604b8263"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/T3_INVERSE_SHAPE.json",
+   "source_path": "qslc/tests/isa_gap_probe/T3_INVERSE_SHAPE.json",
+   "size": 4710,
+   "source_sha256": "4646528fc556e80c0b9de70c3746a0d6e4d2da4482b8bd62b08cb536ea3ab745",
+   "sha256": "4646528fc556e80c0b9de70c3746a0d6e4d2da4482b8bd62b08cb536ea3ab745"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/t3_inverse_shape.py",
+   "source_path": "qslc/tests/isa_gap_probe/t3_inverse_shape.py",
+   "size": 10022,
+   "source_sha256": "274e652006b871499674939ce5adc13f05a759582a32100128c2ef4681888fe5",
+   "sha256": "274e652006b871499674939ce5adc13f05a759582a32100128c2ef4681888fe5"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/t4_attribution.py",
+   "source_path": "qslc/tests/isa_gap_probe/t4_attribution.py",
+   "size": 17862,
+   "source_sha256": "04a7e3cda039d172c582874ded6df4071345975c788a2b0d42931d69d18de669",
+   "sha256": "04a7e3cda039d172c582874ded6df4071345975c788a2b0d42931d69d18de669"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/T5_LOOP_LIVENESS.json",
+   "source_path": "qslc/tests/isa_gap_probe/T5_LOOP_LIVENESS.json",
+   "size": 82501,
+   "source_sha256": "b0a62257e74ef9e3518e97bfb8ea4fe10328f1a7535ab436121469af9bea614d",
+   "sha256": "b0a62257e74ef9e3518e97bfb8ea4fe10328f1a7535ab436121469af9bea614d"
+  },
+  {
+   "path": "qslc/tests/isa_gap_probe/t5_loop_liveness.py",
+   "source_path": "qslc/tests/isa_gap_probe/t5_loop_liveness.py",
+   "size": 36830,
+   "source_sha256": "05d0ba9bcc39755c8e6fce266dbbf1ea7d81f29c8130a50bb6c0569390903335",
+   "sha256": "05d0ba9bcc39755c8e6fce266dbbf1ea7d81f29c8130a50bb6c0569390903335"
+  }
+ ]
+}

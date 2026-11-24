@@ -1,0 +1,817 @@
+{
+  "compiler": "target\\release\\qslc.exe",
+  "compile_probes": [
+    {
+      "probe": "qext_arity_violation.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "control_clean.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "domain_mix_rejected.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "stray_chars.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "unknown_attr.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "bare_attr.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "unterminated_string.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "unterminated_comment.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "arity_zero.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "arity_extra.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "arity_4arg_wcb.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "arity_wrong_band.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "bad_builtin_attr.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "non_ident_call.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "branch_two_operands.qs",
+      "want_exit": 1,
+      "exit": 1,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "encoding_gap.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "lanes_register.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "literal_lanes.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "fixed_and_sat.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "value_flow.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "capability_tex.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "capability_geo.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "probe": "graphics_pipeline.qs",
+      "want_exit": 0,
+      "exit": 0,
+      "missing": [],
+      "pass": true
+    }
+  ],
+  "compile_probes_failed": [],
+  "binary_integrity": [
+    {
+      "case": "valid",
+      "want_exit": 0,
+      "exit": 0,
+      "pass": true
+    },
+    {
+      "case": "corrupt_opcode",
+      "want_exit": 1,
+      "exit": 1,
+      "pass": true
+    },
+    {
+      "case": "truncated",
+      "want_exit": 1,
+      "exit": 1,
+      "pass": true
+    },
+    {
+      "case": "bitflip",
+      "want_exit": 1,
+      "exit": 1,
+      "pass": true
+    },
+    {
+      "case": "unimplementable_refused_precisely",
+      "want_exit": 1,
+      "exit": 1,
+      "pass": true
+    },
+    {
+      "case": "unwritable_output",
+      "exit": 1,
+      "pass": true
+    }
+  ],
+  "binary_integrity_failed": [],
+  "corpus_files": 121,
+  "corpus_accepted": 59,
+  "corpus_header_only_difference": 0,
+  "corpus_failures": [],
+  "corpus_adjudicated_changes": [
+    {
+      "file": "anchor14\\test_d8_qft.qs",
+      "baseline_stream": "B9651025F4F32F1F",
+      "now": "DE5E8AEB36D09236",
+      "adjudicated": {
+        "file": "anchor14\\test_d8_qft.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 1 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 1 constant(s) materialised as TTC zero seed + MSP; 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "anchor16\\nn_rabi_fixed.qs",
+      "baseline_stream": "34F4AB5430417D27",
+      "now": "6E4EE52BCE1F5FA8",
+      "adjudicated": {
+        "file": "anchor16\\nn_rabi_fixed.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 3 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "anchor16\\nn_wave_fixed.qs",
+      "baseline_stream": "2EA95B56F042CEE6",
+      "now": "D497AB21CF59EF4B",
+      "adjudicated": {
+        "file": "anchor16\\nn_wave_fixed.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "anchor16\\test_candA_rabi.qs",
+      "baseline_stream": "34F4AB5430417D27",
+      "now": "6E4EE52BCE1F5FA8",
+      "adjudicated": {
+        "file": "anchor16\\test_candA_rabi.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 3 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "anchor16\\test_candB_wave.qs",
+      "baseline_stream": "2EA95B56F042CEE6",
+      "now": "D497AB21CF59EF4B",
+      "adjudicated": {
+        "file": "anchor16\\test_candB_wave.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "anchor16\\test_candC_wave_init.qs",
+      "baseline_stream": "2EA95B56F042CEE6",
+      "now": "60524988C4106669",
+      "adjudicated": {
+        "file": "anchor16\\test_candC_wave_init.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "anchor18\\nn_realflow\\dyn_ops_exec.qs",
+      "baseline_stream": "E5430624D944C06D",
+      "now": "42B335CECB1CAE34",
+      "adjudicated": {
+        "file": "anchor18\\nn_realflow\\dyn_ops_exec.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "anchor18\\nn_realflow\\policy_dyn.qs",
+      "baseline_stream": "612778141294707D",
+      "now": "B90D61D58330CA2D",
+      "adjudicated": {
+        "file": "anchor18\\nn_realflow\\policy_dyn.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "anchor18\\nn_realflow\\rabi.qs",
+      "baseline_stream": "34F4AB5430417D27",
+      "now": "6E4EE52BCE1F5FA8",
+      "adjudicated": {
+        "file": "anchor18\\nn_realflow\\rabi.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 3 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "anchor18\\nn_realflow\\wave.qs",
+      "baseline_stream": "2EA95B56F042CEE6",
+      "now": "D497AB21CF59EF4B",
+      "adjudicated": {
+        "file": "anchor18\\nn_realflow\\wave.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "anchor18\\wide_front.qs",
+      "baseline_stream": "84539549A49BF2A0",
+      "now": "07B6C7FB5CD822A3",
+      "adjudicated": {
+        "file": "anchor18\\wide_front.qs",
+        "defect": "C28+C31",
+        "reason": "宽立即数此前被静默饱和到 2147483647; 返回值此前不在 r0"
+      }
+    },
+    {
+      "file": "demo_prod.qs",
+      "baseline_stream": "D7F9D3FA8B8A9727",
+      "now": "D9DA83D5AE6F551B",
+      "adjudicated": {
+        "file": "demo_prod.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "papers\\OOPSLA2027R1_QSL\\kernels\\attention_vector.qs",
+      "baseline_exit": 1,
+      "now": 0,
+      "adjudicated": {
+        "file": "papers\\OOPSLA2027R1_QSL\\kernels\\attention_vector.qs",
+        "defect": "C29",
+        "reason": "向量算符的类型导向选择缺失, 合法程序被误拒"
+      }
+    },
+    {
+      "file": "papers\\OOPSLA2027R1_QSL\\kernels\\attention_wave.qs",
+      "baseline_stream": "68170AA4D2080371",
+      "now": "72F4750F2192B268",
+      "adjudicated": {
+        "file": "papers\\OOPSLA2027R1_QSL\\kernels\\attention_wave.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "papers\\OOPSLA2027R1_QSL\\kernels\\kuramoto.qs",
+      "baseline_stream": "B06E395C41AEF0D0",
+      "now": "FF1AA36C7097990C",
+      "adjudicated": {
+        "file": "papers\\OOPSLA2027R1_QSL\\kernels\\kuramoto.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 7 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "papers\\Bennett_Compiler\\qsl_gate_fail.qs",
+      "baseline_stream": "A73FD078F8314DBE",
+      "now": "26E2B7DF72180085",
+      "adjudicated": {
+        "file": "papers\\Bennett_Compiler\\qsl_gate_fail.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "papers\\Bennett_Compiler\\qsl_gate_pass.qs",
+      "baseline_exit": 1,
+      "now": 0,
+      "adjudicated": {
+        "file": "papers\\Bennett_Compiler\\qsl_gate_pass.qs",
+        "defect": "C25",
+        "reason": "C25 (源码修复): 该程序以 1 个实参调用 qent, 而 QENT 的编码是 gpr[rd]=gpr[rs1]*gpr[rs2]; arity 契约落地后它被正确拒绝。2026-10-02 把缺失的操作数补成同一寄存器 (qent(e, e)), 程序重新合法 => 基线的 exit=1 变为 exit=0 并首次产生指令流。"
+      }
+    },
+    {
+      "file": "papers\\Bennett_Compiler\\qsl_gate_v2.qs",
+      "baseline_exit": 1,
+      "now": 0,
+      "adjudicated": {
+        "file": "papers\\Bennett_Compiler\\qsl_gate_v2.qs",
+        "defect": "C25",
+        "reason": "C25 (源码修复): 同上 (qent(c) -> qent(c, c))。"
+      }
+    },
+    {
+      "file": "papers\\Bennett_Compiler\\qsl_gate_v3.qs",
+      "baseline_exit": 1,
+      "now": 0,
+      "adjudicated": {
+        "file": "papers\\Bennett_Compiler\\qsl_gate_v3.qs",
+        "defect": "C25",
+        "reason": "C25 (源码修复): 同上 (qent(c) -> qent(c, c))。这是 Bennett 论文 worked example 用的程序, 修复前无法复现该例子。"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_builtins.qs",
+      "baseline_stream": "1239564F530650C5",
+      "now": "F81A0DBEAF775D14",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_builtins.qs",
+        "defect": "C36",
+        "reason": "C36: 常量此前从未进入产物 (MLi 在 LIR 被无条件当脚手架丢弃); 现在发射 LONG_LI (0x80/subop 7) 把常量真正物化进寄存器"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_full_stack.qs",
+      "baseline_stream": "CEEEF6E6AD5E700B",
+      "now": "76EAF21101D4DF2C",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_full_stack.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 1 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 1 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_graphics_pipeline.qs",
+      "baseline_stream": "E97C9E9E30BA4672",
+      "now": "843145CA1B487CF8",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_graphics_pipeline.qs",
+        "defect": "C36+C31/C37",
+        "reason": "C47 (2026-10-02, 最新): 该程序含 5 条 EWOP (EWMUL/EWADD)。EWOP 按规格是 8B 定长 (2 字) —— qis_rtl/qis_pkg.vh:161-166 与 qis_pipeline.v:299-302 (if_is_ewop => 取指 PC+2); 编译器此前按 1 字发射, 真核于是每遇一条 EWOP 就少取一条指令 (最小复现见账本 C47)。现在按规格发 2 字。此前的 C33 裁决仍然成立, 本条是该文件最近一次流变更的原因。",
+        "latest_change": "C47"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_hello_wave.qs",
+      "baseline_stream": "C7748EC97E62ABBD",
+      "now": "EE9A5BA436DCD817",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_hello_wave.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_if_else_branch.qs",
+      "baseline_stream": "81E409A47D20F754",
+      "now": "BDA0FADE367950E2",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_if_else_branch.qs",
+        "defect": "C34/C35/C37+C31/C37",
+        "reason": "2 MJmp/MBranch in MIR (pre-fix: dropped as scaffold, no branch emitted); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); branches present in the stream (0x60,0x68); 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_loop_unroll.qs",
+      "baseline_stream": "431BAA8214AC8FD3",
+      "now": "6CC0CFF0FC779BD2",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_loop_unroll.qs",
+        "defect": "C34/C35/C37",
+        "reason": "C34/C35/C37: 分支/跳转此前在 LIR 被无条件当脚手架丢弃 (全流无分支); 现在真实发射. **并且** 偏移口径已按 C40-补 改为**字位移** (target = 本指令字偏移 + 1 + s12(imm)) —— 依据是 RTL 的实现 qis_rtl/qis_pipeline.v:300-302 (if_pc_reg 对变长指令按字数步进) 与 :914 (branch_target = ex_pc_snap + 1 + offset, ex_pc_snap 是字地址)。凡含分支的程序, 这一处改动都会重写其指令流。"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_moe_routing.qs",
+      "baseline_stream": "C3F2492CE6F3FFBB",
+      "now": "8DDA99FE5BB7A0B1",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_moe_routing.qs",
+        "defect": "C36+C31/C37",
+        "reason": "2 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 1 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 2 constant(s) materialised as TTC zero seed + MSP; 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_quantum_pipeline.qs",
+      "baseline_stream": "ED6100C13BBFBEFC",
+      "now": "3F2B26660DE9A4A3",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_quantum_pipeline.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 1 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 3 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "papers\\PAPERS_2027\\workloads\\test_vs.qs",
+      "baseline_stream": "E3B0C44298FC1C14",
+      "now": "72BC68D99673B04F",
+      "adjudicated": {
+        "file": "papers\\PAPERS_2027\\workloads\\test_vs.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\demo.qs",
+      "baseline_stream": "D7F9D3FA8B8A9727",
+      "now": "D9DA83D5AE6F551B",
+      "adjudicated": {
+        "file": "qslc\\demo.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\p1.qs",
+      "baseline_stream": "94ADF175F72D1044",
+      "now": "2ABE57FA18BA7C63",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\p1.qs",
+        "defect": "C31",
+        "reason": "返回值留在分配器临时寄存器里, 仿真读到的 r0 是过期中间值"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\p3.qs",
+      "baseline_stream": "D109962AD12B43DE",
+      "now": "398498B82D4FD8DB",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\p3.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\p5.qs",
+      "baseline_exit": 1,
+      "now": 0,
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\p5.qs",
+        "defect": "baseline",
+        "reason": "该探针此前无基线记录; 现按当前产物登记 (仅基线登记, 非语义变更)"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\q2.qs",
+      "baseline_stream": "844C155599DB6F2E",
+      "now": "FF47F1D809F94E9F",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\q2.qs",
+        "defect": "C31",
+        "reason": "同上"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\q5.qs",
+      "baseline_stream": "90920EC1FE3EABE2",
+      "now": "95B04184940ED998",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\q5.qs",
+        "defect": "C34/C35/C37+C31/C37",
+        "reason": "1 MJmp/MBranch in MIR (pre-fix: dropped as scaffold, no branch emitted); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); branches present in the stream (0x68); 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\q7.qs",
+      "baseline_stream": "597F00275ED5ED39",
+      "now": "6DC8B802B623A2DB",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\q7.qs",
+        "defect": "C34/C35/C37+C31/C37",
+        "reason": "2 MJmp/MBranch in MIR (pre-fix: dropped as scaffold, no branch emitted); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); branches present in the stream (0x60,0x68); 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\q8.qs",
+      "baseline_stream": "B54302B99FDC4041",
+      "now": "DF30C884EDEE32C6",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\q8.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\r1.qs",
+      "baseline_stream": "B39FC2E6B35622DA",
+      "now": "4DECF32DD6F26670",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\r1.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\r2.qs",
+      "baseline_stream": "D6908B15EE77C99D",
+      "now": "0E73BF09C87E4659",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\r2.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\build\\probe\\r3.qs",
+      "baseline_stream": "CA9D3B56D5EF5AD4",
+      "now": "CE351B0E6E66E9A9",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\build\\probe\\r3.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 1 constant(s) materialised as TTC zero seed + MSP; 3 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\programs\\cp_if_else.qs",
+      "baseline_stream": "597F00275ED5ED39",
+      "now": "6DC8B802B623A2DB",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\programs\\cp_if_else.qs",
+        "defect": "C34/C35/C37+C31/C37",
+        "reason": "2 MJmp/MBranch in MIR (pre-fix: dropped as scaffold, no branch emitted); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); branches present in the stream (0x60,0x68); 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\programs\\cp_loop.qs",
+      "baseline_stream": "90920EC1FE3EABE2",
+      "now": "95B04184940ED998",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\programs\\cp_loop.qs",
+        "defect": "C34/C35/C37+C31/C37",
+        "reason": "1 MJmp/MBranch in MIR (pre-fix: dropped as scaffold, no branch emitted); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); branches present in the stream (0x68); 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\programs\\cp_pop_emq.qs",
+      "baseline_stream": "D6908B15EE77C99D",
+      "now": "0E73BF09C87E4659",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\programs\\cp_pop_emq.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\programs\\cp_scalar_alu.qs",
+      "baseline_stream": "844C155599DB6F2E",
+      "now": "FF47F1D809F94E9F",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\programs\\cp_scalar_alu.qs",
+        "defect": "C31",
+        "reason": "同上"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid.qs",
+      "baseline_stream": "D109962AD12B43DE",
+      "now": "398498B82D4FD8DB",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid2.qs",
+      "baseline_stream": "B54302B99FDC4041",
+      "now": "DF30C884EDEE32C6",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid2.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "qslc\\tests\\independent_sim\\programs\\cp_wide_imm.qs",
+      "baseline_stream": "B39FC2E6B35622DA",
+      "now": "4DECF32DD6F26670",
+      "adjudicated": {
+        "file": "qslc\\tests\\independent_sim\\programs\\cp_wide_imm.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p01_if_else_controlflow.qs",
+      "baseline_stream": "81E409A47D20F754",
+      "now": "CB85294A84AB920F",
+      "adjudicated": {
+        "file": "reports\\probes\\p01_if_else_controlflow.qs",
+        "defect": "C34/C35/C37+C31/C37",
+        "reason": "2 MJmp/MBranch in MIR (pre-fix: dropped as scaffold, no branch emitted); 3 MRet in MIR (pre-fix: dropped, so the return value never reached r0); branches present in the stream (0x60,0x68); 3 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "reports\\probes\\p02_attr_on_let.qs",
+      "baseline_stream": "D271D7C59AD1674A",
+      "now": "4BA296678A323080",
+      "adjudicated": {
+        "file": "reports\\probes\\p02_attr_on_let.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p02_attr_on_let_clean.qs",
+      "baseline_stream": "D271D7C59AD1674A",
+      "now": "4BA296678A323080",
+      "adjudicated": {
+        "file": "reports\\probes\\p02_attr_on_let_clean.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p04_assign_nonident_lhs_noassign.qs",
+      "baseline_stream": "E5BB126F22691016",
+      "now": "01742443781FE02E",
+      "adjudicated": {
+        "file": "reports\\probes\\p04_assign_nonident_lhs_noassign.qs",
+        "defect": "C31",
+        "reason": "同上"
+      }
+    },
+    {
+      "file": "reports\\probes\\p05_let_binding_value.qs",
+      "baseline_stream": "48D93FC33A8E323B",
+      "now": "FC058207E5739C24",
+      "adjudicated": {
+        "file": "reports\\probes\\p05_let_binding_value.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p06_loop_controlflow.qs",
+      "baseline_stream": "2BCCE49D3A455565",
+      "now": "F34DBD539A6A0F56",
+      "adjudicated": {
+        "file": "reports\\probes\\p06_loop_controlflow.qs",
+        "defect": "C34/C35/C37+C31/C37",
+        "reason": "1 MJmp/MBranch in MIR (pre-fix: dropped as scaffold, no branch emitted); 2 MRet in MIR (pre-fix: dropped, so the return value never reached r0); branches present in the stream (0x68); 2 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "reports\\probes\\p07_swizzle_assign.qs",
+      "baseline_stream": "9AC787365CE20765",
+      "now": "AD6B163F619DA6D0",
+      "adjudicated": {
+        "file": "reports\\probes\\p07_swizzle_assign.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p07_swizzle_assign_clean.qs",
+      "baseline_stream": "E6BFD42CB3EF4C11",
+      "now": "67AC7C1FE937E956",
+      "adjudicated": {
+        "file": "reports\\probes\\p07_swizzle_assign_clean.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p08_sec_hybrid_core.qs",
+      "baseline_stream": "48D93FC33A8E323B",
+      "now": "B01D1D487BBC0D75",
+      "adjudicated": {
+        "file": "reports\\probes\\p08_sec_hybrid_core.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p10_demo_like.qs",
+      "baseline_stream": "B43D0C4F24737DD1",
+      "now": "0FE8DCB27BAFFA6B",
+      "adjudicated": {
+        "file": "reports\\probes\\p10_demo_like.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\p12_bennett_threshold.qs",
+      "baseline_stream": "ED6100C13BBFBEFC",
+      "now": "3F2B26660DE9A4A3",
+      "adjudicated": {
+        "file": "reports\\probes\\p12_bennett_threshold.qs",
+        "defect": "C36+C31/C37",
+        "reason": "1 live MLi in MIR (pre-fix: dropped, so the constant never reached a register); 1 MRet in MIR (pre-fix: dropped, so the return value never reached r0); 3 PASS(rd=0) return path(s)"
+      }
+    },
+    {
+      "file": "reports\\probes\\scratch\\demo_prod.qs",
+      "baseline_stream": "D7F9D3FA8B8A9727",
+      "now": "D9DA83D5AE6F551B",
+      "adjudicated": {
+        "file": "reports\\probes\\scratch\\demo_prod.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "reports\\probes\\scratch\\noname.qs",
+      "baseline_stream": "D271D7C59AD1674A",
+      "now": "4BA296678A323080",
+      "adjudicated": {
+        "file": "reports\\probes\\scratch\\noname.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    },
+    {
+      "file": "weave_summer_os\\qsl\\sources\\hello_wave.qs",
+      "baseline_stream": "D6765543E9BD743E",
+      "now": "D7956FD14554893D",
+      "adjudicated": {
+        "file": "weave_summer_os\\qsl\\sources\\hello_wave.qs",
+        "defect": "C31/C37",
+        "reason": "C31/C37: 返回值此前从不落进 r0 (MRet 在 LIR 被无条件当脚手架丢弃); 现在发射 PASS(rd=0) 把返回值写进返回寄存器"
+      }
+    }
+  ],
+  "corpus_byte_identical": 4,
+  "corpus_stream_changed": 55,
+  "corpus_exit_changed": 5,
+  "corpus_legacy_byte_identical_field": 54,
+  "verdict": "PASS"
+}

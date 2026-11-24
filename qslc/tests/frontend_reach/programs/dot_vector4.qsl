@@ -1,0 +1,12 @@
+// front-end reachability fixture for the attention-style surface `dot`.
+// `dot` is not a builtin name in the front-end's operation table: the parser absorbs
+// `dot(a, b)` into the vector dot expression (ast.rs), which the HIR lowers through the
+// same lane-expanding path as `wdot`. This fixture therefore fixes the value the audit
+// predicts: 1*4 + 2*3 + 3*2 + 4*1 = 20.
+fn main() {
+    let a: float4 = float4(1, 2, 3, 4);
+    let b: float4 = float4(4, 3, 2, 1);
+    let r: scalar = dot(a, b);
+    barrier;
+    return r;
+}
