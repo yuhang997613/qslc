@@ -1,4 +1,6 @@
-* text=auto eol=lf
+# Store bytes exactly. Provenance hashes describe the checkout, so git
+# must not normalise line endings behind our back.
+* -text
 *.qis binary
 *.qis2 binary
 *.png binary
@@ -6,4 +8,3 @@
 *.pdf binary
 *.gds binary
 *.oas binary
-*.mem text
