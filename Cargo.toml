@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = ["qslc"]
+
+# Standalone publication of the QSL toolchain. The WeaveSummer monorepo root
+# keeps the sibling Rust crates (wave-translator, weave-rt, wop-llvm, ...);
+# this workspace intentionally contains only `qslc` so the compiler builds and
+# tests without any of them.
+
+[workspace.package]
+version = "0.4.0"
+edition = "2021"
+license = "MIT"
+authors = ["WeaveSummer Authors"]
+repository = "https://github.com/weavesummer/weave-qslc"
+
+# Copied from the monorepo root `Cargo.toml` so that any future crate added to
+# this workspace inherits identical versions and feature sets. `qslc` itself
+# currently depends on nothing outside `std` -- see docs/REVIEW.md -- so these
+# entries are declared for parity, not because they are resolved today.
+[workspace.dependencies]
+anyhow     = "1"
+thiserror  = "1"
+clap       = { version = "4", features = ["derive"] }
+serde      = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level     = 3
+lto           = "thin"
+codegen-units = 8
+debug         = false
+
+[profile.dev]
+opt-level = 0
+debug = true
+incremental = true

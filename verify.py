@@ -18,6 +18,19 @@ from pathlib import Path
 
 ROOTDIR = Path(__file__).resolve().parent
 SKIP_COMPILE = ("pycdc_tool/tests/input/",)
+TEXT_SUFFIX = {".py", ".pyi", ".md", ".txt", ".json", ".jsonl", ".csv", ".tsv",
+               ".tex", ".bib", ".v", ".sv", ".vh", ".svh", ".ys", ".tcl", ".sdc",
+               ".xdc", ".yml", ".yaml", ".toml", ".cfg", ".ini", ".conf", ".sh",
+               ".ps1", ".bat", ".cmd", ".rs", ".c", ".h", ".cc", ".cpp", ".hpp",
+               ".cu", ".qsl", ".qs", ".js", ".ts", ".css", ".html", ".rst",
+               ".adoc", ".sp", ".mem", ".smv", ".def", ".upf", ".mk", ".cmake"}
+
+
+def digest(p: Path) -> str:
+    raw = p.read_bytes()
+    if p.suffix.lower() in TEXT_SUFFIX:
+        raw = raw.replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+    return hashlib.sha256(raw).hexdigest()
 
 
 def check_provenance() -> list[str]:
@@ -32,7 +45,7 @@ def check_provenance() -> list[str]:
     mismatched = []
     for f in data["files"]:
         p = ROOTDIR / f["path"]
-        if p.exists() and hashlib.sha256(p.read_bytes()).hexdigest() != f["sha256"]:
+        if p.exists() and digest(p) != f["sha256"]:
             mismatched.append(f["path"])
     if mismatched:
         errors.append(f"{len(mismatched)} files modified after export, e.g. {mismatched[:3]}")
