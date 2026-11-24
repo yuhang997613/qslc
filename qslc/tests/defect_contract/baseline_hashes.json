@@ -1,0 +1,731 @@
+{
+ "recorded_with": "..\\..\\..\\target\\release\\qslc.exe",
+ "rows": [
+  {
+   "file": "anchor14\\test_d8_qft.qs",
+   "exit": 0,
+   "stream_sha16": "B9651025F4F32F1F",
+   "file_sha16": "FA65E9E781A41E64"
+  },
+  {
+   "file": "anchor16\\nn_rabi_emitted.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "anchor16\\nn_rabi_fixed.qs",
+   "exit": 0,
+   "stream_sha16": "34F4AB5430417D27",
+   "file_sha16": "B37E07284C636CCF"
+  },
+  {
+   "file": "anchor16\\nn_wave_emitted.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "anchor16\\nn_wave_fixed.qs",
+   "exit": 0,
+   "stream_sha16": "2EA95B56F042CEE6",
+   "file_sha16": "33CBF540F30A475F"
+  },
+  {
+   "file": "anchor16\\test_candA_rabi.qs",
+   "exit": 0,
+   "stream_sha16": "34F4AB5430417D27",
+   "file_sha16": "B37E07284C636CCF"
+  },
+  {
+   "file": "anchor16\\test_candB_wave.qs",
+   "exit": 0,
+   "stream_sha16": "2EA95B56F042CEE6",
+   "file_sha16": "33CBF540F30A475F"
+  },
+  {
+   "file": "anchor16\\test_candC_wave_init.qs",
+   "exit": 0,
+   "stream_sha16": "2EA95B56F042CEE6",
+   "file_sha16": "33CBF540F30A475F"
+  },
+  {
+   "file": "anchor18\\nn_realflow\\dyn_ops_exec.qs",
+   "exit": 0,
+   "stream_sha16": "E5430624D944C06D",
+   "file_sha16": "2E9D285E6C41DA2B"
+  },
+  {
+   "file": "anchor18\\nn_realflow\\policy_dyn.qs",
+   "exit": 0,
+   "stream_sha16": "612778141294707D",
+   "file_sha16": "856752D62ABCD6DF"
+  },
+  {
+   "file": "anchor18\\nn_realflow\\policy_dyn_exec.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "anchor18\\nn_realflow\\rabi.qs",
+   "exit": 0,
+   "stream_sha16": "34F4AB5430417D27",
+   "file_sha16": "B37E07284C636CCF"
+  },
+  {
+   "file": "anchor18\\nn_realflow\\wave.qs",
+   "exit": 0,
+   "stream_sha16": "2EA95B56F042CEE6",
+   "file_sha16": "33CBF540F30A475F"
+  },
+  {
+   "file": "anchor18\\oor.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "anchor18\\overflow_live17.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "anchor18\\overflow_many_vars.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "anchor18\\unknown_call.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "anchor18\\wide_front.qs",
+   "exit": 0,
+   "stream_sha16": "84539549A49BF2A0",
+   "file_sha16": "D2EA691D309A6757"
+  },
+  {
+   "file": "coverage_all.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "demo_ewop.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "demo_generic.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "demo_generic_simple.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "demo_prod.qs",
+   "exit": 0,
+   "stream_sha16": "D7F9D3FA8B8A9727",
+   "file_sha16": "BB1F463F50D51B3B"
+  },
+  {
+   "file": "demo_qsl.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "demo_qsl_v2.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "demo_qsl_v3.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "demo_qsl_v4.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "fft.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "math.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "os_kernel_b.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papercrane\\unified\\demo_store\\repos\\app\\.pc\\objects\\387311cf7df0d1cc70863cfc6cc38e6a8d1d0be3e457c454d44892a16befcc01\\src\\main.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papercrane\\unified\\demo_store\\repos\\app\\.pc\\objects\\a478d1771e6062b9b760890d828692f5b4e406bc44c9b982ed3145df40aa32e6\\src\\main.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papercrane\\unified\\demo_store\\repos\\app\\work\\src\\main.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\OOPSLA2027R1_QSL\\kernels\\attention_vector.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\OOPSLA2027R1_QSL\\kernels\\attention_wave.qs",
+   "exit": 0,
+   "stream_sha16": "68170AA4D2080371",
+   "file_sha16": "A95023FF6A1853BC"
+  },
+  {
+   "file": "papers\\OOPSLA2027R1_QSL\\kernels\\kuramoto.qs",
+   "exit": 0,
+   "stream_sha16": "B06E395C41AEF0D0",
+   "file_sha16": "1E1F19817F20CB4E"
+  },
+  {
+   "file": "papers\\Bennett_Compiler\\qsl_gate_fail.qs",
+   "exit": 0,
+   "stream_sha16": "A73FD078F8314DBE",
+   "file_sha16": "E6D879EC1071B1FD"
+  },
+  {
+   "file": "papers\\Bennett_Compiler\\qsl_gate_pass.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\Bennett_Compiler\\qsl_gate_v2.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\Bennett_Compiler\\qsl_gate_v3.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_builtins.qs",
+   "exit": 0,
+   "stream_sha16": "1239564F530650C5",
+   "file_sha16": "B1038A7FFB526ACA"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_discard.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_fs.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_full_stack.qs",
+   "exit": 0,
+   "stream_sha16": "CEEEF6E6AD5E700B",
+   "file_sha16": "DCEB40850B1B9CC3"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_graphics_pipeline.qs",
+   "exit": 0,
+   "stream_sha16": "E97C9E9E30BA4672",
+   "file_sha16": "5BF71CB27A4D026F"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_hello_wave.qs",
+   "exit": 0,
+   "stream_sha16": "C7748EC97E62ABBD",
+   "file_sha16": "5485F011006DAEE2"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_if_else_branch.qs",
+   "exit": 0,
+   "stream_sha16": "81E409A47D20F754",
+   "file_sha16": "631468B4DA799D6E"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_loop_unroll.qs",
+   "exit": 0,
+   "stream_sha16": "431BAA8214AC8FD3",
+   "file_sha16": "237320115D4A716C"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_matmul.qs",
+   "exit": 0,
+   "stream_sha16": "2D732D96C850588A",
+   "file_sha16": "BAF15C57727FFB17"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_moe_routing.qs",
+   "exit": 0,
+   "stream_sha16": "C3F2492CE6F3FFBB",
+   "file_sha16": "21A48C1BC51C4C53"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_pipe_chain.qs",
+   "exit": 0,
+   "stream_sha16": "D6BB577AC7119282",
+   "file_sha16": "8CA26F9E149B4480"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_quantum_pipeline.qs",
+   "exit": 0,
+   "stream_sha16": "ED6100C13BBFBEFC",
+   "file_sha16": "A618FDAA51EC8F17"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_sample.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_swizzle.qs",
+   "exit": 0,
+   "stream_sha16": "E6BFD42CB3EF4C11",
+   "file_sha16": "94354CE1F9729CD6"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_vec_types.qs",
+   "exit": 0,
+   "stream_sha16": "E6BFD42CB3EF4C11",
+   "file_sha16": "94354CE1F9729CD6"
+  },
+  {
+   "file": "papers\\PAPERS_2027\\workloads\\test_vs.qs",
+   "exit": 0,
+   "stream_sha16": "E3B0C44298FC1C14",
+   "file_sha16": "459060A90ECBB995"
+  },
+  {
+   "file": "qsl_viz_engine\\out\\_tmp\\shader_vs.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\demo.qs",
+   "exit": 0,
+   "stream_sha16": "D7F9D3FA8B8A9727",
+   "file_sha16": "BB1F463F50D51B3B"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\p1.qs",
+   "exit": 0,
+   "stream_sha16": "94ADF175F72D1044",
+   "file_sha16": "FEE61B55A735F357"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\p2.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\p3.qs",
+   "exit": 0,
+   "stream_sha16": "D109962AD12B43DE",
+   "file_sha16": "DB6C3004B11D5D9C"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\p4.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\p5.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\p6.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\q1.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\q2.qs",
+   "exit": 0,
+   "stream_sha16": "844C155599DB6F2E",
+   "file_sha16": "7E65A5423E7631B0"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\q4.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\q5.qs",
+   "exit": 0,
+   "stream_sha16": "90920EC1FE3EABE2",
+   "file_sha16": "13D5215770017E01"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\q7.qs",
+   "exit": 0,
+   "stream_sha16": "597F00275ED5ED39",
+   "file_sha16": "F2C055E956EB9900"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\q8.qs",
+   "exit": 0,
+   "stream_sha16": "B54302B99FDC4041",
+   "file_sha16": "870F7887E14C01A7"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\r1.qs",
+   "exit": 0,
+   "stream_sha16": "B39FC2E6B35622DA",
+   "file_sha16": "C4AC7590C446A05B"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\r2.qs",
+   "exit": 0,
+   "stream_sha16": "D6908B15EE77C99D",
+   "file_sha16": "8060801489CF5E4A"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\build\\probe\\r3.qs",
+   "exit": 0,
+   "stream_sha16": "CA9D3B56D5EF5AD4",
+   "file_sha16": "D8C5C378E1C189CD"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_if_else.qs",
+   "exit": 0,
+   "stream_sha16": "597F00275ED5ED39",
+   "file_sha16": "F2C055E956EB9900"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_loop.qs",
+   "exit": 0,
+   "stream_sha16": "90920EC1FE3EABE2",
+   "file_sha16": "13D5215770017E01"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_mop_top.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_pop_emq.qs",
+   "exit": 0,
+   "stream_sha16": "D6908B15EE77C99D",
+   "file_sha16": "8060801489CF5E4A"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_qop_wop.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_scalar_alu.qs",
+   "exit": 0,
+   "stream_sha16": "844C155599DB6F2E",
+   "file_sha16": "7E65A5423E7631B0"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid.qs",
+   "exit": 0,
+   "stream_sha16": "D109962AD12B43DE",
+   "file_sha16": "DB6C3004B11D5D9C"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid2.qs",
+   "exit": 0,
+   "stream_sha16": "B54302B99FDC4041",
+   "file_sha16": "870F7887E14C01A7"
+  },
+  {
+   "file": "qslc\\tests\\independent_sim\\programs\\cp_wide_imm.qs",
+   "exit": 0,
+   "stream_sha16": "B39FC2E6B35622DA",
+   "file_sha16": "C4AC7590C446A05B"
+  },
+  {
+   "file": "random.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "reports\\probes\\p01_if_else_controlflow.qs",
+   "exit": 0,
+   "stream_sha16": "81E409A47D20F754",
+   "file_sha16": "631468B4DA799D6E"
+  },
+  {
+   "file": "reports\\probes\\p02_attr_on_let.qs",
+   "exit": 0,
+   "stream_sha16": "D271D7C59AD1674A",
+   "file_sha16": "6A89328E695963D5"
+  },
+  {
+   "file": "reports\\probes\\p02_attr_on_let_clean.qs",
+   "exit": 0,
+   "stream_sha16": "D271D7C59AD1674A",
+   "file_sha16": "6A89328E695963D5"
+  },
+  {
+   "file": "reports\\probes\\p03_tex2d_gap_line.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "reports\\probes\\p04_assign_nonident_lhs.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "reports\\probes\\p04_assign_nonident_lhs_noassign.qs",
+   "exit": 0,
+   "stream_sha16": "E5BB126F22691016",
+   "file_sha16": "B820F032928E9085"
+  },
+  {
+   "file": "reports\\probes\\p05_let_binding_value.qs",
+   "exit": 0,
+   "stream_sha16": "48D93FC33A8E323B",
+   "file_sha16": "57ADDBCD5FD13337"
+  },
+  {
+   "file": "reports\\probes\\p06_loop_controlflow.qs",
+   "exit": 0,
+   "stream_sha16": "2BCCE49D3A455565",
+   "file_sha16": "26CC43B8D75776B1"
+  },
+  {
+   "file": "reports\\probes\\p07_swizzle_assign.qs",
+   "exit": 0,
+   "stream_sha16": "9AC787365CE20765",
+   "file_sha16": "927A290FB9B87CB6"
+  },
+  {
+   "file": "reports\\probes\\p07_swizzle_assign_clean.qs",
+   "exit": 0,
+   "stream_sha16": "E6BFD42CB3EF4C11",
+   "file_sha16": "94354CE1F9729CD6"
+  },
+  {
+   "file": "reports\\probes\\p08_sec_hybrid_core.qs",
+   "exit": 0,
+   "stream_sha16": "48D93FC33A8E323B",
+   "file_sha16": "57ADDBCD5FD13337"
+  },
+  {
+   "file": "reports\\probes\\p09_hlt_call.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "reports\\probes\\p10_demo_like.qs",
+   "exit": 0,
+   "stream_sha16": "B43D0C4F24737DD1",
+   "file_sha16": "8AD1B5B5E3138586"
+  },
+  {
+   "file": "reports\\probes\\p11_index_expr.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "reports\\probes\\p12_bennett_threshold.qs",
+   "exit": 0,
+   "stream_sha16": "ED6100C13BBFBEFC",
+   "file_sha16": "A618FDAA51EC8F17"
+  },
+  {
+   "file": "reports\\probes\\p13_bennett_fires.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "reports\\probes\\scratch\\demo_prod.qs",
+   "exit": 0,
+   "stream_sha16": "D7F9D3FA8B8A9727",
+   "file_sha16": "BB1F463F50D51B3B"
+  },
+  {
+   "file": "reports\\probes\\scratch\\noname.qs",
+   "exit": 0,
+   "stream_sha16": "D271D7C59AD1674A",
+   "file_sha16": "6A89328E695963D5"
+  },
+  {
+   "file": "scripts\\w2w_program.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "test_branch.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "test_lsu.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "w2w_program.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "wavelm_gru.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_ai_demo.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_llm.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_os\\cruel_desktop.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_os\\cruel_os.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_os\\loader.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_os\\scheduler_viz.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_proto\\cuda_bridge.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_proto\\dx12_trans.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_proto\\h264_codec.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_proto\\pool_ai.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_proto\\posix_fs.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_proto\\tcp_ip.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_proto\\x86_emul.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_summer_os\\_agent_prog.qs",
+   "exit": 1,
+   "stream_sha16": "none",
+   "file_sha16": "none"
+  },
+  {
+   "file": "weave_summer_os\\qsl\\sources\\hello_wave.qs",
+   "exit": 0,
+   "stream_sha16": "D6765543E9BD743E",
+   "file_sha16": "327213A1E2E52682"
+  }
+ ]
+}

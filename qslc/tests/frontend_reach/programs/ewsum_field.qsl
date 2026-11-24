@@ -1,0 +1,8 @@
+// front-end reachability fixture: the field reduction (sum of the re lanes into a scalar).
+// This is the one member of the family whose result is a GPR rather than the field.
+fn main() {
+    let q: wave = qq(0);
+    let e: scalar = ewsum(q);
+    barrier;
+    return e;
+}

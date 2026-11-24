@@ -1,0 +1,11 @@
+[package]
+name = "qslc"
+version = "0.4.0"
+edition = "2021"
+description = "QSL → QIS Production Compiler (Rust) with WOP graphics ISA"
+
+[[bin]]
+name = "qslc"
+path = "src/main.rs"
+
+[dependencies]

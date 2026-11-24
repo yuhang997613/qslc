@@ -1,0 +1,659 @@
+{
+  "schema": "weave_summer.bennett.t1_liveness/v1",
+  "question": "For each of the 14 in_place sites: does the later wave operation READ the field the site wrote (refusal correct), or DEFINE/OVERWRITE it before any read (refusal over-conservative)?",
+  "resource_model": {
+    "psi_reading_gpr_only_mqop": [
+      "qent",
+      "qft",
+      "qq",
+      "qwt"
+    ],
+    "psi_writing_mqop": [
+      "qfft",
+      "qifft"
+    ],
+    "psi_nonreading_mwop": [
+      "wsync"
+    ],
+    "default": "conservative: an unlisted MQop/MWop func is assumed to touch psi",
+    "func_to_machine_opcode": {
+      "MQop/qent": "0x0C",
+      "MQop/qfft": "0x02",
+      "MQop/qft": "0x04",
+      "MQop/qifft": "0x03",
+      "MQop/qq": "0x00",
+      "MQop/qwt": "0x08",
+      "MWop/watt": "0x14",
+      "MWop/wconv": "0x10",
+      "MWop/wnorm": "0x1C",
+      "MWop/wpool": "0x18"
+    },
+    "empirical_method": "each program is compiled and executed on the independent Python model (qslc/tests/independent_sim/isa_sim.py, SequentialCore) three times with distinct non-trivial seeded psi fields; an operation is recorded as psi-writing iff some seed makes psi differ across it"
+  },
+  "summary": {
+    "sites": 14,
+    "genuinely_live": 10,
+    "dead_write": 4,
+    "model_and_empirical_disagreements": [],
+    "by_forward": {
+      "wconv": {
+        "n": 6,
+        "genuinely_live": 6,
+        "dead_write": 0
+      },
+      "watt": {
+        "n": 4,
+        "genuinely_live": 4,
+        "dead_write": 0
+      },
+      "qft": {
+        "n": 3,
+        "genuinely_live": 0,
+        "dead_write": 3
+      },
+      "qq": {
+        "n": 1,
+        "genuinely_live": 0,
+        "dead_write": 1
+      }
+    }
+  },
+  "sites": [
+    {
+      "ordinal": 1,
+      "program": "demo.qs",
+      "source": "qslc\\demo.qs",
+      "mir_index": 1,
+      "op": "MWop",
+      "func": "wconv",
+      "dest": "%r1",
+      "src1": "",
+      "imm": 4,
+      "machine_opcode": "0x10",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 3,
+          "op": "MWop",
+          "func": "watt",
+          "opcode": "0x14",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 2,
+      "program": "demo.qs",
+      "source": "qslc\\demo.qs",
+      "mir_index": 3,
+      "op": "MWop",
+      "func": "watt",
+      "dest": "%r3",
+      "src1": "psi",
+      "imm": 8,
+      "machine_opcode": "0x14",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 3,
+      "program": "qsl_gate_pass.qs",
+      "source": "papers\\Bennett_Compiler\\qsl_gate_pass.qs",
+      "mir_index": 3,
+      "op": "MQop",
+      "func": "qft",
+      "dest": "%r3",
+      "src1": "a",
+      "imm": 2,
+      "machine_opcode": "0x04",
+      "site_writes_psi": false,
+      "empirical_site_writes_psi": false,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "watt",
+          "opcode": "0x14",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 6,
+          "op": "MWop",
+          "func": "wnorm",
+          "opcode": "0x1C",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 8,
+          "op": "MQop",
+          "func": "qq",
+          "opcode": "0x00",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 10,
+          "op": "MQop",
+          "func": "qent",
+          "opcode": "0x0C",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 12,
+          "op": "MQop",
+          "func": "qwt",
+          "opcode": "0x08",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "dead_write",
+      "refusal_layer": "3-observability",
+      "why": "the site's forward operation writes no psi at all, so the confinement test is asking about the wrong resource; the pass has already established that its destination register is dead"
+    },
+    {
+      "ordinal": 4,
+      "program": "qsl_gate_pass.qs",
+      "source": "papers\\Bennett_Compiler\\qsl_gate_pass.qs",
+      "mir_index": 5,
+      "op": "MWop",
+      "func": "watt",
+      "dest": "%r4",
+      "src1": "b",
+      "imm": 8,
+      "machine_opcode": "0x14",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 6,
+          "op": "MWop",
+          "func": "wnorm",
+          "opcode": "0x1C",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 8,
+          "op": "MQop",
+          "func": "qq",
+          "opcode": "0x00",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 10,
+          "op": "MQop",
+          "func": "qent",
+          "opcode": "0x0C",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 12,
+          "op": "MQop",
+          "func": "qwt",
+          "opcode": "0x08",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 5,
+      "program": "qsl_gate_v2.qs",
+      "source": "papers\\Bennett_Compiler\\qsl_gate_v2.qs",
+      "mir_index": 0,
+      "op": "MQop",
+      "func": "qft",
+      "dest": "%r1",
+      "src1": "in0",
+      "imm": 2,
+      "machine_opcode": "0x04",
+      "site_writes_psi": false,
+      "empirical_site_writes_psi": false,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 1,
+          "op": "MWop",
+          "func": "wnorm",
+          "opcode": "0x1C",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 3,
+          "op": "MQop",
+          "func": "qq",
+          "opcode": "0x00",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 5,
+          "op": "MQop",
+          "func": "qent",
+          "opcode": "0x0C",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 7,
+          "op": "MQop",
+          "func": "qwt",
+          "opcode": "0x08",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "dead_write",
+      "refusal_layer": "3-observability",
+      "why": "the site's forward operation writes no psi at all, so the confinement test is asking about the wrong resource; the pass has already established that its destination register is dead"
+    },
+    {
+      "ordinal": 6,
+      "program": "qsl_gate_v3.qs",
+      "source": "papers\\Bennett_Compiler\\qsl_gate_v3.qs",
+      "mir_index": 0,
+      "op": "MQop",
+      "func": "qft",
+      "dest": "%r1",
+      "src1": "in0",
+      "imm": 2,
+      "machine_opcode": "0x04",
+      "site_writes_psi": false,
+      "empirical_site_writes_psi": false,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 1,
+          "op": "MWop",
+          "func": "wnorm",
+          "opcode": "0x1C",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 3,
+          "op": "MQop",
+          "func": "qq",
+          "opcode": "0x00",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 5,
+          "op": "MQop",
+          "func": "qent",
+          "opcode": "0x0C",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        },
+        {
+          "index": 7,
+          "op": "MQop",
+          "func": "qwt",
+          "opcode": "0x08",
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "dead_write",
+      "refusal_layer": "3-observability",
+      "why": "the site's forward operation writes no psi at all, so the confinement test is asking about the wrong resource; the pass has already established that its destination register is dead"
+    },
+    {
+      "ordinal": 7,
+      "program": "test_full_stack.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_full_stack.qs",
+      "mir_index": 1,
+      "op": "MQop",
+      "func": "qq",
+      "dest": "%r1",
+      "src1": "%r2",
+      "imm": 2,
+      "machine_opcode": "0x00",
+      "site_writes_psi": false,
+      "empirical_site_writes_psi": false,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 3,
+          "op": "MWop",
+          "func": "wconv",
+          "opcode": "0x10",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "watt",
+          "opcode": "0x14",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 7,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "dead_write",
+      "refusal_layer": "3-observability",
+      "why": "the site's forward operation writes no psi at all, so the confinement test is asking about the wrong resource; the pass has already established that its destination register is dead"
+    },
+    {
+      "ordinal": 8,
+      "program": "test_full_stack.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_full_stack.qs",
+      "mir_index": 3,
+      "op": "MWop",
+      "func": "wconv",
+      "dest": "%r3",
+      "src1": "psi",
+      "imm": 4,
+      "machine_opcode": "0x10",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "watt",
+          "opcode": "0x14",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 7,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 9,
+      "program": "test_full_stack.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_full_stack.qs",
+      "mir_index": 5,
+      "op": "MWop",
+      "func": "watt",
+      "dest": "%r5",
+      "src1": "conv",
+      "imm": 8,
+      "machine_opcode": "0x14",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 7,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 10,
+      "program": "test_graphics_pipeline.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_graphics_pipeline.qs",
+      "mir_index": 9,
+      "op": "MWop",
+      "func": "wconv",
+      "dest": "%r4",
+      "src1": "%r5",
+      "imm": 1,
+      "machine_opcode": "0x10",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 6,
+      "later_wave_ops": [
+        {
+          "index": 11,
+          "op": "MWop",
+          "func": "watt",
+          "opcode": "0x14",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 13,
+          "op": "MWop",
+          "func": "wconv",
+          "opcode": "0x10",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 28,
+          "op": "MWop",
+          "func": "wsync",
+          "opcode": null,
+          "reads_psi": false,
+          "empirical_writes_psi": false
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 11,
+      "program": "test_hello_wave.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_hello_wave.qs",
+      "mir_index": 1,
+      "op": "MWop",
+      "func": "wconv",
+      "dest": "%r1",
+      "src1": "",
+      "imm": 4,
+      "machine_opcode": "0x10",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 3,
+          "op": "MWop",
+          "func": "watt",
+          "opcode": "0x14",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 12,
+      "program": "test_hello_wave.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_hello_wave.qs",
+      "mir_index": 3,
+      "op": "MWop",
+      "func": "watt",
+      "dest": "%r3",
+      "src1": "",
+      "imm": 8,
+      "machine_opcode": "0x14",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 13,
+      "program": "test_loop_unroll.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_loop_unroll.qs",
+      "mir_index": 2,
+      "op": "MWop",
+      "func": "wconv",
+      "dest": "%r2",
+      "src1": "",
+      "imm": 3,
+      "machine_opcode": "0x10",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 8574,
+      "later_wave_ops": [
+        {
+          "index": 4,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": false
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    },
+    {
+      "ordinal": 14,
+      "program": "test_pipe_chain.qs",
+      "source": "papers\\PAPERS_2027\\workloads\\test_pipe_chain.qs",
+      "mir_index": 1,
+      "op": "MWop",
+      "func": "wconv",
+      "dest": "%r1",
+      "src1": "",
+      "imm": 4,
+      "machine_opcode": "0x10",
+      "site_writes_psi": true,
+      "empirical_site_writes_psi": true,
+      "empirical_site_gpr_changed": false,
+      "empirical_site_retired": 3,
+      "later_wave_ops": [
+        {
+          "index": 3,
+          "op": "MWop",
+          "func": "watt",
+          "opcode": "0x14",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 5,
+          "op": "MWop",
+          "func": "wpool",
+          "opcode": "0x18",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        },
+        {
+          "index": 6,
+          "op": "MWop",
+          "func": "wnorm",
+          "opcode": "0x1C",
+          "reads_psi": true,
+          "empirical_writes_psi": true
+        }
+      ],
+      "any_later_reads_psi": true,
+      "verdict": "genuinely_live",
+      "refusal_layer": "correct",
+      "why": "the site writes psi and a later operation reads psi, so the field is genuinely live and the refusal is correct"
+    }
+  ]
+}

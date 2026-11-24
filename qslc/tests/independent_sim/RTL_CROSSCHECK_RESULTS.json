@@ -1,0 +1,6661 @@
+{
+  "schema": "weave_summer.qis_rtl_crosscheck/v1",
+  "generated_at_utc": "2026-10-16T06:19:57.052052+00:00",
+  "claim": "measured",
+  "commands": {
+    "compile": "target/release/qslc compile <file>.qs -o <file>.qis2",
+    "rtl": "qis_rtl/qis_top via weave_summer_os.drivers.rtl_driver.RTLBackend"
+  },
+  "toolchain": {
+    "qslc": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\target\\release\\qslc.exe",
+    "iverilog": "D:\\iverilog\\bin\\iverilog.EXE",
+    "vvp": "D:\\iverilog\\bin\\vvp.EXE"
+  },
+  "programs": [
+    {
+      "name": "test_builtins",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_builtins.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     88 instructions (PCU-ready)",
+          "  Time:    1.61 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_builtins.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_builtins.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 92,
+        "pc": 88,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          4294967295,
+          4294967295,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          4294967295,
+          4294967295,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 88,
+        "barrier": 1,
+        "cycles": 92,
+        "halted": 0,
+        "status": 16,
+        "hlt_pc": 88,
+        "gpr": [
+          0,
+          4294967295,
+          4294967295,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          4294967295,
+          4294967295,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 89,
+        "pc": 91,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 93,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 88,
+        "gpr": [
+          0,
+          4294967295,
+          4294967295,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          4294967295,
+          4294967295,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 92,
+          "rtl": 93,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 88,
+          "rtl": 91
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_discard",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_discard.qs",
+      "compile": {
+        "ok": false,
+        "returncode": 1,
+        "stderr": "ERROR: [MIR] swizzle of a value with unknown lanes for vector operation 'uv': the vector dialect is compiled by lane expansion,                  so its operands must have statically known lanes (construct them with float2/3/4 or swizzle them) at line 3, col 0",
+        "stdout_tail": [],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_discard.qis2"
+      },
+      "status": "compile_unavailable"
+    },
+    {
+      "name": "test_fs",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_fs.qs",
+      "compile": {
+        "ok": false,
+        "returncode": 1,
+        "stderr": "of a value with unknown lanes for vector operation 'uv': the vector dialect is compiled by lane expansion,                  so its operands must have statically known lanes (construct them with float2/3/4 or swizzle them) at line 2, col 0\n  ERROR: [MIR] swizzle of a value with unknown lanes for vector operation 'uv': the vector dialect is compiled by lane expansion,                  so its operands must have statically known lanes (construct them with float2/3/4 or swizzle them) at line 2, col 0",
+        "stdout_tail": [],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_fs.qis2"
+      },
+      "status": "compile_unavailable"
+    },
+    {
+      "name": "test_full_stack",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_full_stack.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     13 instructions (PCU-ready)",
+          "  Time:    0.95 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_full_stack.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_full_stack.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 17,
+        "pc": 13,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          128,
+          1026,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 13,
+        "barrier": 1,
+        "cycles": 17,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 13,
+        "gpr": [
+          128,
+          1026,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 14,
+        "pc": 16,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 18,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 13,
+        "gpr": [
+          128,
+          1026,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 17,
+          "rtl": 18,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 13,
+          "rtl": 16
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_graphics_pipeline",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_graphics_pipeline.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     29 instructions (PCU-ready)",
+          "  Time:    0.72 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_graphics_pipeline.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_graphics_pipeline.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 33,
+        "pc": 29,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          15,
+          15,
+          3072,
+          3072,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 29,
+        "barrier": 1,
+        "cycles": 33,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 34,
+        "gpr": [
+          15,
+          15,
+          3072,
+          3072,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 35,
+        "pc": 28,
+        "halted": 0,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 2001,
+        "backend": "rtl-iverilog"
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_re": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_im": {
+            "status": "missing",
+            "compared": 0
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_re": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_im": {
+            "status": "missing",
+            "compared": 0
+          }
+        }
+      },
+      "status": "rtl_unavailable",
+      "comparison": {
+        "agreed": false,
+        "rtl_halted": 0,
+        "cycles": {
+          "rust": 33,
+          "rtl": 2001,
+          "delta": 1968
+        },
+        "pc": {
+          "rust": 29,
+          "rtl": 28
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted"
+        ],
+        "state_dump": false,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_re": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_im": {
+              "status": "missing",
+              "compared": 0
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_re": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_im": {
+              "status": "missing",
+              "compared": 0
+            }
+          }
+        },
+        "gpr_match": false,
+        "psi_match": false,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": false,
+        "note": "old .vvp cached output has no STATE dump; rerun RTL compile so GPR/PSI/cycles comparison can run."
+      }
+    },
+    {
+      "name": "test_hello_wave",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_hello_wave.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     5 instructions (PCU-ready)",
+          "  Time:    0.39 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_hello_wave.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_hello_wave.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 9,
+        "pc": 5,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 5,
+        "barrier": 1,
+        "cycles": 9,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 5,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 6,
+        "pc": 8,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 10,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 5,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 9,
+          "rtl": 10,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 5,
+          "rtl": 8
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_if_else_branch",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_if_else_branch.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     9 instructions (PCU-ready)",
+          "  Time:    1.34 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_if_else_branch.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_if_else_branch.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 13,
+        "pc": 9,
+        "barrier": 0,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          128,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 9,
+        "barrier": 0,
+        "cycles": 13,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 9,
+        "gpr": [
+          0,
+          128,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 10,
+        "pc": 12,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 14,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 9,
+        "gpr": [
+          0,
+          128,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 13,
+          "rtl": 14,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 9,
+          "rtl": 12
+        },
+        "barrier": {
+          "rust": 0,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_loop_unroll",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_loop_unroll.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     8 instructions (PCU-ready)",
+          "  Time:    0.53 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_loop_unroll.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_loop_unroll.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 10000,
+        "pc": 1,
+        "barrier": 0,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          1,
+          1110,
+          1111,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 2,
+        "barrier": 0,
+        "cycles": 20000,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 8,
+        "gpr": [
+          0,
+          0,
+          0,
+          1,
+          2221,
+          2222,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 9,
+        "pc": 0,
+        "halted": 0,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 2001,
+        "backend": "rtl-iverilog"
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_re": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_im": {
+            "status": "missing",
+            "compared": 0
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_re": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_im": {
+            "status": "missing",
+            "compared": 0
+          }
+        }
+      },
+      "status": "rtl_unavailable",
+      "comparison": {
+        "agreed": false,
+        "rtl_halted": 0,
+        "cycles": {
+          "rust": 10000,
+          "rtl": 2001,
+          "delta": -7999
+        },
+        "pc": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "barrier": {
+          "rust": 0,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted"
+        ],
+        "state_dump": false,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_re": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_im": {
+              "status": "missing",
+              "compared": 0
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_re": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_im": {
+              "status": "missing",
+              "compared": 0
+            }
+          }
+        },
+        "gpr_match": false,
+        "psi_match": false,
+        "hlt_pc_match": true,
+        "cycles_match": false,
+        "cycles_floor_ok": false,
+        "cycles_exact": false,
+        "note": "old .vvp cached output has no STATE dump; rerun RTL compile so GPR/PSI/cycles comparison can run."
+      }
+    },
+    {
+      "name": "test_matmul",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_matmul.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     32 instructions (PCU-ready)",
+          "  Time:    0.71 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_matmul.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_matmul.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 36,
+        "pc": 32,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 32,
+        "barrier": 1,
+        "cycles": 36,
+        "halted": 0,
+        "status": 16,
+        "hlt_pc": 32,
+        "gpr": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 33,
+        "pc": 35,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 37,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 32,
+        "gpr": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 36,
+          "rtl": 37,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 32,
+          "rtl": 35
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_moe_routing",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_moe_routing.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     11 instructions (PCU-ready)",
+          "  Time:    0.57 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_moe_routing.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_moe_routing.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 15,
+        "pc": 11,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          65664,
+          65664,
+          1026,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 11,
+        "barrier": 1,
+        "cycles": 15,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 11,
+        "gpr": [
+          65664,
+          65664,
+          1026,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 12,
+        "pc": 14,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000010080",
+        "cycles": 16,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 11,
+        "gpr": [
+          65664,
+          65664,
+          1026,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 15,
+          "rtl": 16,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 11,
+          "rtl": 14
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_pipe_chain",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_pipe_chain.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     5 instructions (PCU-ready)",
+          "  Time:    2.00 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_pipe_chain.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_pipe_chain.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 9,
+        "pc": 5,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 5,
+        "barrier": 1,
+        "cycles": 9,
+        "halted": 0,
+        "status": 16,
+        "hlt_pc": 5,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 6,
+        "pc": 8,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 10,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 5,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 9,
+          "rtl": 10,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 5,
+          "rtl": 8
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_quantum_pipeline",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_quantum_pipeline.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     8 instructions (PCU-ready)",
+          "  Time:    1.88 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_quantum_pipeline.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_quantum_pipeline.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 12,
+        "pc": 8,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 8,
+        "barrier": 1,
+        "cycles": 12,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 8,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 9,
+        "pc": 11,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 13,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 8,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 12,
+          "rtl": 13,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 8,
+          "rtl": 11
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_sample",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_sample.qs",
+      "compile": {
+        "ok": false,
+        "returncode": 1,
+        "stderr": "ERROR: [MIR] tex2D sampling needs a texture sampling unit, which this target does not have;                               fetch texels with wtex(<literal texture id>, <uv>) instead at line 0, col 0",
+        "stdout_tail": [],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_sample.qis2"
+      },
+      "status": "compile_unavailable"
+    },
+    {
+      "name": "test_swizzle",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_swizzle.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     1 instructions (PCU-ready)",
+          "  Time:    2.08 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_swizzle.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_swizzle.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 5,
+        "pc": 1,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 1,
+        "barrier": 1,
+        "cycles": 5,
+        "halted": 0,
+        "status": 16,
+        "hlt_pc": 1,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 2,
+        "pc": 4,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 6,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 1,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 5,
+          "rtl": 6,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 1,
+          "rtl": 4
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_vec_types",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_vec_types.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     1 instructions (PCU-ready)",
+          "  Time:    0.45 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_vec_types.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_vec_types.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 5,
+        "pc": 1,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 1,
+        "barrier": 1,
+        "cycles": 5,
+        "halted": 0,
+        "status": 16,
+        "hlt_pc": 1,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 2,
+        "pc": 4,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 6,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 1,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 5,
+          "rtl": 6,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 1,
+          "rtl": 4
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "test_vs",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\papers\\PAPERS_2027\\workloads\\test_vs.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     2 instructions (PCU-ready)",
+          "  Time:    0.61 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_vs.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\test_vs.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 6,
+        "pc": 2,
+        "barrier": 0,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 2,
+        "barrier": 0,
+        "cycles": 6,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 2,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 3,
+        "pc": 5,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 7,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 2,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 6,
+          "rtl": 7,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 2,
+          "rtl": 5
+        },
+        "barrier": {
+          "rust": 0,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "cp_if_else",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_if_else.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     10 instructions (PCU-ready)",
+          "  Time:    1.28 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_if_else.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_if_else.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 15,
+        "pc": 10,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 10,
+        "barrier": 1,
+        "cycles": 15,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 10,
+        "gpr": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 11,
+        "pc": 13,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 16,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 10,
+        "gpr": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 15,
+          "rtl": 16,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 10,
+          "rtl": 13
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "cp_loop",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_loop.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     7 instructions (PCU-ready)",
+          "  Time:    2.01 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_loop.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_loop.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 10000,
+        "pc": 4,
+        "barrier": 0,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 4,
+        "barrier": 0,
+        "cycles": 20000,
+        "halted": 0,
+        "status": 40,
+        "hlt_pc": 7,
+        "gpr": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 8,
+        "pc": 0,
+        "halted": 0,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 2001,
+        "backend": "rtl-iverilog"
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_re": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_im": {
+            "status": "missing",
+            "compared": 0
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_re": {
+            "status": "missing",
+            "compared": 0
+          },
+          "psi_im": {
+            "status": "missing",
+            "compared": 0
+          }
+        }
+      },
+      "status": "rtl_unavailable",
+      "comparison": {
+        "agreed": false,
+        "rtl_halted": 0,
+        "cycles": {
+          "rust": 10000,
+          "rtl": 2001,
+          "delta": -7999
+        },
+        "pc": {
+          "rust": 4,
+          "rtl": 0
+        },
+        "barrier": {
+          "rust": 0,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted"
+        ],
+        "state_dump": false,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_re": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_im": {
+              "status": "missing",
+              "compared": 0
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_re": {
+              "status": "missing",
+              "compared": 0
+            },
+            "psi_im": {
+              "status": "missing",
+              "compared": 0
+            }
+          }
+        },
+        "gpr_match": false,
+        "psi_match": false,
+        "hlt_pc_match": true,
+        "cycles_match": false,
+        "cycles_floor_ok": false,
+        "cycles_exact": false,
+        "note": "old .vvp cached output has no STATE dump; rerun RTL compile so GPR/PSI/cycles comparison can run."
+      }
+    },
+    {
+      "name": "cp_loop_wide",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_loop_wide.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     16 instructions (PCU-ready)",
+          "  Time:    0.51 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_loop_wide.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_loop_wide.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 49,
+        "pc": 16,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          15000,
+          5000,
+          0,
+          10000,
+          15000,
+          1,
+          4294967295,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 16,
+        "barrier": 1,
+        "cycles": 49,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 17,
+        "gpr": [
+          15000,
+          5000,
+          0,
+          10000,
+          15000,
+          1,
+          4294967295,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 18,
+        "pc": 20,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 50,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 17,
+        "gpr": [
+          15000,
+          5000,
+          0,
+          10000,
+          15000,
+          1,
+          4294967295,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 49,
+          "rtl": 50,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 16,
+          "rtl": 20
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "cp_mop_top",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_mop_top.qs",
+      "compile": {
+        "ok": false,
+        "returncode": 1,
+        "stderr": "ERROR: [HIR] wrong number of arguments for 'mma': expected 2..3, got 1 at line 6, col 0",
+        "stdout_tail": [],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_mop_top.qis2"
+      },
+      "status": "compile_unavailable"
+    },
+    {
+      "name": "cp_pop_emq",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_pop_emq.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     10 instructions (PCU-ready)",
+          "  Time:    1.89 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_pop_emq.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_pop_emq.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 14,
+        "pc": 10,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          118,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 10,
+        "barrier": 1,
+        "cycles": 14,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 10,
+        "gpr": [
+          118,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 11,
+        "pc": 13,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 15,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 10,
+        "gpr": [
+          118,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 14,
+          "rtl": 15,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 10,
+          "rtl": 13
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "cp_qop_wop",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_qop_wop.qs",
+      "compile": {
+        "ok": false,
+        "returncode": 1,
+        "stderr": "ERROR: [HIR] wrong number of arguments for 'qent': expected 2, got 1 at line 6, col 0",
+        "stdout_tail": [],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_qop_wop.qis2"
+      },
+      "status": "compile_unavailable"
+    },
+    {
+      "name": "cp_scalar_alu",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_scalar_alu.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     11 instructions (PCU-ready)",
+          "  Time:    2.15 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_scalar_alu.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_scalar_alu.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 15,
+        "pc": 11,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          30,
+          12,
+          5,
+          30,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 11,
+        "barrier": 1,
+        "cycles": 15,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 11,
+        "gpr": [
+          30,
+          12,
+          5,
+          30,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 12,
+        "pc": 14,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 16,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 11,
+        "gpr": [
+          30,
+          12,
+          5,
+          30,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 15,
+          "rtl": 16,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 11,
+          "rtl": 14
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "cp_sec_hybrid",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     11 instructions (PCU-ready)",
+          "  Time:    0.52 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_sec_hybrid.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_sec_hybrid.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 15,
+        "pc": 11,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          14592,
+          9,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 11,
+        "barrier": 1,
+        "cycles": 15,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 11,
+        "gpr": [
+          14592,
+          9,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 12,
+        "pc": 14,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 16,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 11,
+        "gpr": [
+          14592,
+          9,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 15,
+          "rtl": 16,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 11,
+          "rtl": 14
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "cp_sec_hybrid2",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_sec_hybrid2.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     13 instructions (PCU-ready)",
+          "  Time:    1.51 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_sec_hybrid2.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_sec_hybrid2.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 17,
+        "pc": 13,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          11,
+          9,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 13,
+        "barrier": 1,
+        "cycles": 17,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 13,
+        "gpr": [
+          11,
+          9,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 14,
+        "pc": 16,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 18,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 13,
+        "gpr": [
+          11,
+          9,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 17,
+          "rtl": 18,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 13,
+          "rtl": 16
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    },
+    {
+      "name": "cp_wide_imm",
+      "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\programs\\cp_wide_imm.qs",
+      "compile": {
+        "ok": true,
+        "returncode": 0,
+        "stderr": "",
+        "stdout_tail": [
+          "  LIR:     10 instructions (PCU-ready)",
+          "  Time:    1.29 ms",
+          "  Output:  C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_wide_imm.qis2",
+          "  [OK] Compilation successful!"
+        ],
+        "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\independent_sim\\build_rtl\\cp_wide_imm.qis2"
+      },
+      "rust": {
+        "ok": true,
+        "cycles": 14,
+        "pc": 10,
+        "barrier": 1,
+        "halted": null,
+        "status": null,
+        "gpr": [
+          180064,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "python": {
+        "ok": true,
+        "pc": 10,
+        "barrier": 1,
+        "cycles": 14,
+        "halted": 0,
+        "status": 255,
+        "hlt_pc": 15,
+        "gpr": [
+          180064,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "rtl": {
+        "ok": true,
+        "n_insts": 16,
+        "pc": 18,
+        "halted": 1,
+        "barrier": 0,
+        "acc": "0x0000000000000000",
+        "cycles": 15,
+        "backend": "rtl-iverilog",
+        "hlt_pc": 15,
+        "gpr": [
+          180064,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_re": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psi_im": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "state_dump": true
+      },
+      "three_way": {
+        "rust": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        },
+        "python": {
+          "gpr": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_re": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          },
+          "psi_im": {
+            "status": "compared",
+            "compared": 16,
+            "differences": [],
+            "not_comparable": []
+          }
+        }
+      },
+      "status": "measured",
+      "comparison": {
+        "agreed": true,
+        "rtl_halted": 1,
+        "cycles": {
+          "rust": 14,
+          "rtl": 15,
+          "delta": 1
+        },
+        "pc": {
+          "rust": 10,
+          "rtl": 18
+        },
+        "barrier": {
+          "rust": 1,
+          "rtl": 0
+        },
+        "compared_fields": [
+          "halted",
+          "hlt_pc",
+          "gpr",
+          "psi_re",
+          "psi_im",
+          "cycles_floor"
+        ],
+        "state_dump": true,
+        "three_way": {
+          "rust": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          },
+          "python": {
+            "gpr": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_re": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            },
+            "psi_im": {
+              "status": "compared",
+              "compared": 16,
+              "differences": [],
+              "not_comparable": []
+            }
+          }
+        },
+        "gpr_match": true,
+        "psi_match": true,
+        "hlt_pc_match": true,
+        "cycles_match": true,
+        "cycles_floor_ok": true,
+        "cycles_exact": true,
+        "note": "RTL dumps hlt_pc/GPR/PSI/cycles; GPR/PSI are compared lane-exact, hlt_pc is exact, cycles only require rtl >= rust+1 (delta is recorded raw), and status is not modeled by qis_top."
+      }
+    }
+  ],
+  "summary": {
+    "programs_total": 26,
+    "programs_agreed": 18,
+    "programs_measured": 18,
+    "programs_unavailable": 8,
+    "programs_disagreed": 0,
+    "runs_total": 21,
+    "runs_agreed": 18,
+    "programs_total_success": 18
+  },
+  "not_covered": [
+    "RTL now exposes hlt_pc/GPR/PSI/cycles via the STATE dump; status is still not modeled by qis_top and is not claimed as compared.",
+    "QSYN 0xF4 page is not decoded/executed by the qslc Rust reference; the native VQPU + isa_sim model owns it and is not RTL evidence."
+  ],
+  "honesty": "Measured only when iverilog/vvp and qslc both ran successfully; otherwise the record is unavailable/not_covered, never a pass."
+}

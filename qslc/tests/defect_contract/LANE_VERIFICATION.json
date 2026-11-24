@@ -1,0 +1,44 @@
+[
+ {
+  "op": "dot",
+  "status": "PASS",
+  "expected_z": 32768,
+  "expected_acc": 1073741824,
+  "observed_acc": 1073741824
+ },
+ {
+  "op": "mul",
+  "status": "PASS",
+  "expected_z": 32768,
+  "expected_acc": 1073741824,
+  "observed_acc": 1073741824
+ },
+ {
+  "op": "cross",
+  "status": "PASS",
+  "expected_z": -4096,
+  "expected_acc": 16777216,
+  "observed_acc": 16777216
+ },
+ {
+  "op": "lerp",
+  "status": "PASS",
+  "expected_z": 512,
+  "expected_acc": 262144,
+  "observed_acc": 262144
+ },
+ {
+  "op": "clamp",
+  "status": "PASS",
+  "expected_z": 256,
+  "expected_acc": 65536,
+  "observed_acc": 65536
+ },
+ {
+  "op": "saturate",
+  "status": "PASS",
+  "expected_z": 4,
+  "expected_acc": 16,
+  "observed_acc": 16
+ }
+]

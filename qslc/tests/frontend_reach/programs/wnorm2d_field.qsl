@@ -1,0 +1,7 @@
+// front-end reachability fixture: the 2-D wave normalisation, reached by name.
+fn main() {
+    let q: wave = qq(0);
+    let n: wave = wnorm2d(q);
+    barrier;
+    return n;
+}

@@ -1,0 +1,5015 @@
+{
+ "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\artifacts\\M-FROZEN-ALL.json",
+ "purpose": "Third-party validation of the QIS-1 wave-field semantics against a numpy/scipy reference written from the ISA specification and the RTL, so that agreement no longer rests only on the authors' own models agreeing with each other.",
+ "generated_by": "papers/OOPSLA2027R1_QSL/extern/run_external_validation.py",
+ "generated_at_utc": "2026-10-05T08:22:34Z",
+ "environment": {
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "iverilog": "D:\\iverilog\\bin\\iverilog.EXE",
+  "qslc_binary": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\target\\release\\qslc.exe",
+  "repo_root": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer"
+ },
+ "models_compared": {
+  "EXT": "papers/OOPSLA2027R1_QSL/extern/qwave_ext.py (numpy/scipy; written for this validation)",
+  "A": "qslc/src/sim.rs via target/release/qslc.exe sim --dump",
+  "B": "qslc/tests/independent_sim/isa_sim.py",
+  "C": "papers/OOPSLA2027R1_QSL/indep/isa_ref.py",
+  "RTL": "qis_rtl/qis_qext.v + qis_qext2.v + qis_alu.v, executed under iverilog"
+ },
+ "seeds": [
+  20270101,
+  20270102,
+  20270103,
+  20270104
+ ],
+ "model_c_driver_faithfulness_check": true,
+ "pairwise_agreement": {
+  "vectors": 1143,
+  "agreement_counts": {
+   "A_vs_B": "1143/1143",
+   "A_vs_C": "1143/1143",
+   "A_vs_EXT": "1104/1143",
+   "A_vs_RTL": "1104/1143",
+   "B_vs_C": "1143/1143",
+   "B_vs_EXT": "1104/1143",
+   "B_vs_RTL": "1104/1143",
+   "C_vs_EXT": "1104/1143",
+   "C_vs_RTL": "1104/1143",
+   "RTL_vs_EXT": "1143/1143"
+  },
+  "note": "A and C are the two models that share a lineage with the RTL's author; B is the second Python model; EXT is the numpy reference and RTL is the executed hardware. A_vs_C agreeing everywhere while both differ from RTL/EXT is the circularity charge made numeric.",
+  "model_A_vs_RTL_by_op": {
+   "qcos": "39/39",
+   "qenergy": "39/39",
+   "qexp": "39/39",
+   "qfft": "39/39",
+   "qifft": "11/39",
+   "qload": "12/12",
+   "qphase": "29/39",
+   "qrd": "38/39",
+   "qrn": "234/234",
+   "qsin": "39/39",
+   "watt": "156/156",
+   "wconv": "156/156",
+   "wnorm": "39/39",
+   "wpool": "234/234"
+  }
+ },
+ "inputs": [
+  {
+   "name": "zeros",
+   "kind": "zeros",
+   "re": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "impulse_0",
+   "kind": "impulse",
+   "re": [
+    1024,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "impulse_1",
+   "kind": "impulse",
+   "re": [
+    0,
+    1024,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "impulse_4",
+   "kind": "impulse",
+   "re": [
+    0,
+    0,
+    0,
+    0,
+    1024,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "impulse_7",
+   "kind": "impulse",
+   "re": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1024,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "impulse_8",
+   "kind": "impulse",
+   "re": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1024,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "impulse_9",
+   "kind": "impulse",
+   "re": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1024,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "impulse_15",
+   "kind": "impulse",
+   "re": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1024
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "dc_1024",
+   "kind": "dc",
+   "re": [
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024,
+    1024
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "dc_16384",
+   "kind": "dc",
+   "re": [
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "dc_full_scale",
+   "kind": "dc",
+   "re": [
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "ramp_pos",
+   "kind": "ramp",
+   "re": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000,
+    1100,
+    1200,
+    1300,
+    1400,
+    1500
+   ],
+   "im": [
+    0,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    550,
+    600,
+    650,
+    700,
+    750
+   ]
+  },
+  {
+   "name": "ramp_cross_zero",
+   "kind": "ramp",
+   "re": [
+    30000,
+    26000,
+    22000,
+    18000,
+    14000,
+    10000,
+    6000,
+    2000,
+    63536,
+    59536,
+    55536,
+    51536,
+    47536,
+    43536,
+    39536,
+    35536
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "ramp_neg",
+   "kind": "ramp",
+   "re": [
+    0,
+    65436,
+    65336,
+    65236,
+    65136,
+    65036,
+    64936,
+    64836,
+    64736,
+    64636,
+    64536,
+    64436,
+    64336,
+    64236,
+    64136,
+    64036
+   ],
+   "im": [
+    0,
+    65486,
+    65436,
+    65386,
+    65336,
+    65286,
+    65236,
+    65186,
+    65136,
+    65086,
+    65036,
+    64986,
+    64936,
+    64886,
+    64836,
+    64786
+   ]
+  },
+  {
+   "name": "tone_f1_real",
+   "kind": "tone",
+   "re": [
+    0,
+    3135,
+    5793,
+    7568,
+    8192,
+    7568,
+    5793,
+    3135,
+    0,
+    62401,
+    59743,
+    57968,
+    57344,
+    57968,
+    59743,
+    62401
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tone_f3_real",
+   "kind": "tone",
+   "re": [
+    0,
+    7568,
+    5793,
+    62401,
+    57344,
+    62401,
+    5793,
+    7568,
+    0,
+    57968,
+    59743,
+    3135,
+    8192,
+    3135,
+    59743,
+    57968
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tone_f4_real",
+   "kind": "tone",
+   "re": [
+    0,
+    8192,
+    0,
+    57344,
+    0,
+    8192,
+    0,
+    57344,
+    0,
+    8192,
+    0,
+    57344,
+    0,
+    8192,
+    0,
+    57344
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "complex_phasor",
+   "kind": "tone",
+   "re": [
+    8192,
+    7568,
+    5793,
+    3135,
+    0,
+    62401,
+    59743,
+    57968,
+    57344,
+    57968,
+    59743,
+    62401,
+    0,
+    3135,
+    5793,
+    7568
+   ],
+   "im": [
+    0,
+    3135,
+    5793,
+    7568,
+    8192,
+    7568,
+    5793,
+    3135,
+    0,
+    62401,
+    59743,
+    57968,
+    57344,
+    57968,
+    59743,
+    62401
+   ]
+  },
+  {
+   "name": "rand_seed_20270101",
+   "kind": "random",
+   "re": [
+    62287,
+    22240,
+    21765,
+    33572,
+    32066,
+    22797,
+    56954,
+    10467,
+    1009,
+    33334,
+    21530,
+    38908,
+    34465,
+    1230,
+    48720,
+    27606
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "rand_seed_20270102",
+   "kind": "random",
+   "re": [
+    12771,
+    1465,
+    48065,
+    49221,
+    10280,
+    63390,
+    59459,
+    52618,
+    25863,
+    21036,
+    58549,
+    26865,
+    35240,
+    36221,
+    54437,
+    29988
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "rand_seed_20270103",
+   "kind": "random",
+   "re": [
+    47866,
+    64088,
+    45993,
+    13957,
+    5271,
+    5327,
+    46380,
+    705,
+    8961,
+    23575,
+    13238,
+    61031,
+    12448,
+    41346,
+    32537,
+    56979
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "rand_seed_20270104",
+   "kind": "random",
+   "re": [
+    8758,
+    38526,
+    1811,
+    11868,
+    39098,
+    62269,
+    44559,
+    11361,
+    14812,
+    27015,
+    52111,
+    15188,
+    20860,
+    39337,
+    22054,
+    2869
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "rand_small",
+   "kind": "random",
+   "re": [
+    65506,
+    204,
+    200,
+    65243,
+    294,
+    209,
+    65457,
+    96,
+    9,
+    65241,
+    197,
+    65292,
+    65251,
+    11,
+    65382,
+    253
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "rand_mixed_sign",
+   "kind": "random",
+   "re": [
+    12770,
+    1464,
+    48064,
+    49220,
+    10280,
+    63389,
+    59458,
+    52618,
+    25863,
+    21036,
+    58549,
+    26865,
+    35239,
+    36220,
+    54436,
+    29988
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "all_negative",
+   "kind": "corner",
+   "re": [
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536,
+    64536
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "qrd_tie",
+   "kind": "corner",
+   "re": [
+    500,
+    500,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "qrd_metric_wrap",
+   "kind": "corner",
+   "re": [
+    32768,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    32768,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "qrd_wrap_selects_other",
+   "kind": "corner",
+   "re": [
+    500,
+    32768,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    32768,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "qrd_metric_max",
+   "kind": "corner",
+   "re": [
+    32767,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    32767,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "qrd_all_zero",
+   "kind": "corner",
+   "re": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "phase_window_split",
+   "kind": "corner",
+   "re": [
+    100,
+    100,
+    100,
+    100,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536,
+    35536
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "phase_window_discriminating",
+   "kind": "corner",
+   "re": [
+    100,
+    100,
+    100,
+    100,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+   ],
+   "im": [
+    200,
+    200,
+    200,
+    200,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "phase_neg_octant",
+   "kind": "corner",
+   "re": [
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036
+   ],
+   "im": [
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036,
+    65036
+   ]
+  },
+  {
+   "name": "dft_null_vector",
+   "kind": "corner",
+   "re": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    65535,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bucket_sweep",
+   "kind": "corner",
+   "re": [
+    0,
+    8192,
+    16384,
+    24576,
+    32768,
+    40960,
+    49152,
+    57344,
+    0,
+    8192,
+    16384,
+    24576,
+    32768,
+    40960,
+    49152,
+    57344
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "bucket_sweep_hi",
+   "kind": "corner",
+   "re": [
+    2048,
+    6144,
+    10240,
+    14336,
+    18432,
+    22528,
+    26624,
+    30720,
+    34816,
+    38912,
+    43008,
+    47104,
+    51200,
+    55296,
+    59392,
+    63488
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wnorm_tiny",
+   "kind": "corner",
+   "re": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wnorm_fixed_point",
+   "kind": "corner",
+   "re": [
+    256,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wnorm_mid",
+   "kind": "corner",
+   "re": [
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "im": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "operations": {
+  "qload": {
+   "opcode": "0x01",
+   "external_reference": "QOP ext, qext_op 4'd0 -> qis_qext.v",
+   "rtl_citation": "qis_qext.v:40-44",
+   "vectors_run": 12,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 12,
+     "gpr_write_vectors": 0,
+     "psi_compared": 12,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 12,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 12
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 12,
+     "gpr_write_vectors": 0,
+     "psi_compared": 12,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 12,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 12
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 12,
+     "gpr_write_vectors": 0,
+     "psi_compared": 12,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 12,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 12
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 12,
+     "gpr_write_vectors": 0,
+     "psi_compared": 12,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 12,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 12
+     }
+    }
+   }
+  },
+  "qfft": {
+   "opcode": "0x02",
+   "external_reference": "QOP ext, qext_op 4'd1 -> qis_qext2.v",
+   "rtl_citation": "qis_qext2.v:60-74 (twiddle table :32-43)",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    }
+   }
+  },
+  "qifft": {
+   "opcode": "0x03",
+   "external_reference": "QOP ext, qext_op 4'd2 -> qis_qext2.v",
+   "rtl_citation": "qis_qext2.v:75-89 (slice sr[29:18] is 12 bits wide; twiddle table :32-43)",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 11,
+     "psi_max_abs_diff_lsb": 61440,
+     "psi_worst_rel_l2": Infinity,
+     "psi_worst_vector": {
+      "vector": "qrd_metric_wrap",
+      "imm": 0,
+      "mismatch_lanes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "max_abs_diff": 61440,
+      "rel_l2": 30.0,
+      "first_diffs": [
+       {
+        "lane": 0,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 1,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 2,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 3,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       }
+      ]
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 11,
+      "2": 1,
+      "3": 1,
+      "4": 4,
+      "5": 4,
+      "7": 1,
+      "8": 1,
+      "10": 1,
+      "12": 2,
+      "13": 6,
+      "16": 7
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 11,
+     "psi_max_abs_diff_lsb": 61440,
+     "psi_worst_rel_l2": Infinity,
+     "psi_worst_vector": {
+      "vector": "qrd_metric_wrap",
+      "imm": 0,
+      "mismatch_lanes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "max_abs_diff": 61440,
+      "rel_l2": 30.0,
+      "first_diffs": [
+       {
+        "lane": 0,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 1,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 2,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 3,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       }
+      ]
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 11,
+      "2": 1,
+      "3": 1,
+      "4": 4,
+      "5": 4,
+      "7": 1,
+      "8": 1,
+      "10": 1,
+      "12": 2,
+      "13": 6,
+      "16": 7
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 11,
+     "psi_max_abs_diff_lsb": 61440,
+     "psi_worst_rel_l2": Infinity,
+     "psi_worst_vector": {
+      "vector": "qrd_metric_wrap",
+      "imm": 0,
+      "mismatch_lanes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "max_abs_diff": 61440,
+      "rel_l2": 30.0,
+      "first_diffs": [
+       {
+        "lane": 0,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 1,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 2,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       },
+       {
+        "lane": 3,
+        "ref_re": 2048,
+        "got_re": 63488,
+        "ref_im": 2048,
+        "got_im": 63488
+       }
+      ]
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 11,
+      "2": 1,
+      "3": 1,
+      "4": 4,
+      "5": 4,
+      "7": 1,
+      "8": 1,
+      "10": 1,
+      "12": 2,
+      "13": 6,
+      "16": 7
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    }
+   }
+  },
+  "qsin": {
+   "opcode": "0x05",
+   "external_reference": "QOP ext, qext_op 4'd3 -> qis_qext2.v",
+   "rtl_citation": "qis_qext2.v:90-96 (LUT :45-48)",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    }
+   }
+  },
+  "qcos": {
+   "opcode": "0x06",
+   "external_reference": "QOP ext, qext_op 4'd4 -> qis_qext2.v",
+   "rtl_citation": "qis_qext2.v:97-103 (LUT :49-52)",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    }
+   }
+  },
+  "qexp": {
+   "opcode": "0x07",
+   "external_reference": "QOP ext, qext_op 4'd5 -> qis_qext2.v",
+   "rtl_citation": "qis_qext2.v:104-119",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    }
+   }
+  },
+  "qenergy": {
+   "opcode": "0x09",
+   "external_reference": "QOP ext, qext_op 4'd6 -> qis_qext.v",
+   "rtl_citation": "qis_qext.v:23-30,45-47",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 39,
+     "gpr_max_abs_diff": 0
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 39,
+     "gpr_max_abs_diff": 0
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 39,
+     "gpr_max_abs_diff": 0
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 39,
+     "gpr_max_abs_diff": 0
+    }
+   }
+  },
+  "qphase": {
+   "opcode": "0x0A",
+   "external_reference": "QOP ext, qext_op 4'd7 -> qis_qext2.v",
+   "rtl_citation": "qis_qext2.v:29-30 (4-lane, unsigned), :120-126",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 29,
+     "gpr_max_abs_diff": 5,
+     "gpr_worst_disagreement": {
+      "vector": "qrd_wrap_selects_other",
+      "ref": 0,
+      "got": 5,
+      "abs_diff": 5
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 29,
+     "gpr_max_abs_diff": 5,
+     "gpr_worst_disagreement": {
+      "vector": "qrd_wrap_selects_other",
+      "ref": 0,
+      "got": 5,
+      "abs_diff": 5
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 29,
+     "gpr_max_abs_diff": 5,
+     "gpr_worst_disagreement": {
+      "vector": "qrd_wrap_selects_other",
+      "ref": 0,
+      "got": 5,
+      "abs_diff": 5
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 0,
+     "gpr_write_vectors": 39,
+     "gpr_compared": 39,
+     "gpr_not_comparable": 0,
+     "gpr_exact_agreement": 39,
+     "gpr_max_abs_diff": 0
+    }
+   }
+  },
+  "qrd": {
+   "opcode": "0x0B",
+   "external_reference": "QOP ext, qext_op 4'd8 -> qis_qext2.v",
+   "rtl_citation": "qis_qext2.v:127-138",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 38,
+     "psi_max_abs_diff_lsb": 32768,
+     "psi_worst_rel_l2": 92.68729466329245,
+     "psi_worst_vector": {
+      "vector": "qrd_wrap_selects_other",
+      "imm": 0,
+      "mismatch_lanes": [
+       0,
+       1
+      ],
+      "max_abs_diff": 32768,
+      "rel_l2": 92.68729466329245,
+      "first_diffs": [
+       {
+        "lane": 0,
+        "ref_re": 500,
+        "got_re": 0,
+        "ref_im": 0,
+        "got_im": 0
+       },
+       {
+        "lane": 1,
+        "ref_re": 0,
+        "got_re": 32768,
+        "ref_im": 0,
+        "got_im": 32768
+       }
+      ]
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 38,
+      "2": 1
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 38,
+     "psi_max_abs_diff_lsb": 32768,
+     "psi_worst_rel_l2": 92.68729466329245,
+     "psi_worst_vector": {
+      "vector": "qrd_wrap_selects_other",
+      "imm": 0,
+      "mismatch_lanes": [
+       0,
+       1
+      ],
+      "max_abs_diff": 32768,
+      "rel_l2": 92.68729466329245,
+      "first_diffs": [
+       {
+        "lane": 0,
+        "ref_re": 500,
+        "got_re": 0,
+        "ref_im": 0,
+        "got_im": 0
+       },
+       {
+        "lane": 1,
+        "ref_re": 0,
+        "got_re": 32768,
+        "ref_im": 0,
+        "got_im": 32768
+       }
+      ]
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 38,
+      "2": 1
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 38,
+     "psi_max_abs_diff_lsb": 32768,
+     "psi_worst_rel_l2": 92.68729466329245,
+     "psi_worst_vector": {
+      "vector": "qrd_wrap_selects_other",
+      "imm": 0,
+      "mismatch_lanes": [
+       0,
+       1
+      ],
+      "max_abs_diff": 32768,
+      "rel_l2": 92.68729466329245,
+      "first_diffs": [
+       {
+        "lane": 0,
+        "ref_re": 500,
+        "got_re": 0,
+        "ref_im": 0,
+        "got_im": 0
+       },
+       {
+        "lane": 1,
+        "ref_re": 0,
+        "got_re": 32768,
+        "ref_im": 0,
+        "got_im": 32768
+       }
+      ]
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 38,
+      "2": 1
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    }
+   }
+  },
+  "qrn": {
+   "opcode": "0x0D",
+   "external_reference": "QOP ext, qext_op 4'd9 -> qis_qext.v",
+   "rtl_citation": "qis_qext.v:36,48-53",
+   "vectors_run": 234,
+   "immediates_swept": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    255
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    }
+   }
+  },
+  "wconv": {
+   "opcode": "0x10",
+   "external_reference": "WOP, alu_op 4'h4 -> qis_alu.v",
+   "rtl_citation": "qis_alu.v:89-112",
+   "vectors_run": 156,
+   "immediates_swept": [
+    0,
+    2,
+    4,
+    16
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    }
+   }
+  },
+  "watt": {
+   "opcode": "0x14",
+   "external_reference": "WOP, alu_op 4'h5 -> qis_alu.v",
+   "rtl_citation": "qis_alu.v:113-124",
+   "vectors_run": 156,
+   "immediates_swept": [
+    0,
+    1,
+    8,
+    100
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 156,
+     "gpr_write_vectors": 0,
+     "psi_compared": 156,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 156,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 156
+     }
+    }
+   }
+  },
+  "wpool": {
+   "opcode": "0x18",
+   "external_reference": "WOP, alu_op 4'h6 -> qis_alu.v",
+   "rtl_citation": "qis_alu.v:125-155",
+   "vectors_run": 234,
+   "immediates_swept": [
+    0,
+    2,
+    3,
+    4,
+    8,
+    32
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 234,
+     "gpr_write_vectors": 0,
+     "psi_compared": 234,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 234,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 234
+     }
+    }
+   }
+  },
+  "wnorm": {
+   "opcode": "0x1C",
+   "external_reference": "WOP, alu_op 4'h7 -> qis_alu.v",
+   "rtl_citation": "qis_alu.v:156-178",
+   "vectors_run": 39,
+   "immediates_swept": [
+    0
+   ],
+   "models": {
+    "A_rust_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "B_independent_isa_sim": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "C_independent_isa_ref": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    },
+    "RTL_executed": {
+     "psi_write_vectors": 39,
+     "gpr_write_vectors": 0,
+     "psi_compared": 39,
+     "psi_not_comparable": 0,
+     "psi_exact_agreement": 39,
+     "psi_max_abs_diff_lsb": 0,
+     "psi_worst_rel_l2": 0.0,
+     "psi_worst_vector": {
+      "vector": "zeros",
+      "imm": 0,
+      "mismatch_lanes": [],
+      "max_abs_diff": 0,
+      "rel_l2": 0.0,
+      "first_diffs": []
+     },
+     "psi_mismatch_lane_histogram": {
+      "0": 39
+     }
+    }
+   }
+  }
+ },
+ "dft_question": {
+  "question": "qis_qext2.v:32-43 lists only 4'd0..4'd7 with a default arm, while the index passed at :67/:82 is 4 bits (m = (k*n) % 16, then m[3:0]). Indices 8..15 therefore carry no rotation. Is the hardware transform a 16-point DFT?",
+  "answer": "No -- and the missing 8..15 entries are not the only reason. The eight entries that ARE present are the 8-point constants, not the 16-point ones.",
+  "citations": {
+   "twiddle_functions": "qis_rtl/qis_qext2.v:32-43",
+   "call_site_index": "qis_rtl/qis_qext2.v:67 (QFFT: m = (k*n) % 16), :82 (QIFFT)",
+   "default_arm": "qis_rtl/qis_qext2.v:36 (tw_c default 16'sd16384), :42 (tw_s default 16'sd0)",
+   "header_claim": "qis_rtl/qis_qext2.v:4-5 (claims N=16 and that the constants are only {0,+-1,+-sqrt2/2})",
+   "shift": "qis_rtl/qis_qext2.v:71-72 (>>14), :86-87 (>>18)"
+  },
+  "table_contents": {
+   "rtl_tw_c": [
+    16384,
+    11585,
+    0,
+    -11585,
+    -16384,
+    -11585,
+    0,
+    11585,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384,
+    16384
+   ],
+   "rtl_tw_s": [
+    0,
+    -11585,
+    -16384,
+    -11585,
+    0,
+    11585,
+    16384,
+    11585,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ideal_16pt_tw_c": [
+    16384,
+    15137,
+    11585,
+    6270,
+    0,
+    -6270,
+    -11585,
+    -15137,
+    -16384,
+    -15137,
+    -11585,
+    -6270,
+    0,
+    6270,
+    11585,
+    15137
+   ],
+   "ideal_16pt_tw_s": [
+    0,
+    -6270,
+    -11585,
+    -15137,
+    -16384,
+    -15137,
+    -11585,
+    -6270,
+    0,
+    6270,
+    11585,
+    15137,
+    16384,
+    15137,
+    11585,
+    6270
+   ],
+   "rtl_matches_8pt_constants_on_m_0_to_7": true,
+   "m1_rtl": [
+    11585,
+    -11585
+   ],
+   "m1_required_for_16pt": [
+    15137,
+    -6270
+   ],
+   "first_m_where_rtl_differs_from_16pt": 1
+  },
+  "operator_norm_relative_error_vs_true_dft": 2.2535241953064187,
+  "frobenius_relative_error_vs_true_dft": 1.3693045223513554,
+  "rank": 15,
+  "kernel_dimension": 1,
+  "singular_values": [
+   9.656854249492383,
+   6.205550098193282,
+   4.576449264943541,
+   4.57644926494354,
+   4.498281076259097,
+   3.4640779433811675,
+   3.4640779433811675,
+   2.8284271247461903,
+   2.828427124746189,
+   2.292730978065817,
+   1.9999589990347055,
+   1.999958999034705,
+   1.7480801243185413,
+   1.748080124318541,
+   1.65685424949238,
+   6.639783376089233e-16
+  ],
+  "spectral_condition_number": 1.4543929677386816e+16,
+  "qifft_inverse_pair_error": 1.3863170633295976,
+  "null_space": {
+   "rational_kernel_dimension_over_Q": 2,
+   "kernel_dimension_over_R_as_a_2x16_real_map": 4,
+   "witness_from_sympy_nullspace": {
+    "re": [
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "nonzero": true,
+    "integer_accumulator_re": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "integer_accumulator_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "qfft_output_is_all_zero": true
+   },
+   "hand_checkable_witness": {
+    "re": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "description": "x[0] = 1, x[8] = -1, all other lanes zero.  A[k,0] = T[0] = 1 and A[k,8] = T[(8k) mod 16], which is T[0] for even k and T[8] for odd k -- and T[8] is the default arm, also 1.  Every bin is therefore 1 - 1 = 0.",
+    "integer_accumulator_re": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "integer_accumulator_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hardware_output_all_zero": true,
+    "numpy_fft_of_the_same_field_re": [
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "numpy_fft_nonzero_bins": 8
+   },
+   "consequence": "qfft is not injective: a non-zero 16-lane field is mapped to the zero field, and no inverse can recover it.  A true DFT has full rank on this input."
+  },
+  "error_decomposition": {
+   "A_true_16pt_constants_everywhere": 1.18524665916754e-05,
+   "A_mix_correct_below_8_rtl_default_above": 1.0897247359173972,
+   "A_8pt_constants_applied_periodically": 1.3693026509372368,
+   "A_full_hardware": 1.3693045223513554,
+   "note": "Each variant removes one of the two defects. A_true reproduces numpy.fft to fixed-point rounding; the other three are all far from F, so both the wrong base constants and the default arm contribute."
+  },
+  "per_bin_row_error": [
+   {
+    "k": 0,
+    "rel_err_row": 0.0,
+    "abs_max_lsb": 0.0
+   },
+   {
+    "k": 1,
+    "rel_err_row": 1.4142099383980244,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 2,
+    "rel_err_row": 1.4142135623730951,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 3,
+    "rel_err_row": 1.4142099383980244,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 4,
+    "rel_err_row": 1.4142135623730954,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 5,
+    "rel_err_row": 1.414209938398025,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 6,
+    "rel_err_row": 1.4142135623730954,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 7,
+    "rel_err_row": 1.4142099383980247,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 8,
+    "rel_err_row": 1.4142135623730951,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 9,
+    "rel_err_row": 1.4142099383980247,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 10,
+    "rel_err_row": 1.4142135623730956,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 11,
+    "rel_err_row": 1.4142099383980264,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 12,
+    "rel_err_row": 1.4142135623730956,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 13,
+    "rel_err_row": 1.4142099383980231,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 14,
+    "rel_err_row": 1.414213562373096,
+    "abs_max_lsb": 32768.0
+   },
+   {
+    "k": 15,
+    "rel_err_row": 1.414209938398027,
+    "abs_max_lsb": 32768.0
+   }
+  ],
+  "samples": [
+   {
+    "input": "impulse_0",
+    "hardware_q14_re": [
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024
+    ],
+    "hardware_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_re": [
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024
+    ],
+    "numpy_fft_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "max_abs_diff_lsb": 0,
+    "rel_l2_error": 0.0,
+    "bins_exact": 16
+   },
+   {
+    "input": "impulse_1",
+    "hardware_q14_re": [
+     1024,
+     724,
+     0,
+     -725,
+     -1024,
+     -725,
+     0,
+     724,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024
+    ],
+    "hardware_q14_im": [
+     0,
+     -725,
+     -1024,
+     -725,
+     0,
+     724,
+     1024,
+     724,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_re": [
+     1024,
+     946,
+     724,
+     392,
+     0,
+     -392,
+     -724,
+     -946,
+     -1024,
+     -946,
+     -724,
+     -392,
+     0,
+     392,
+     724,
+     946
+    ],
+    "numpy_fft_q14_im": [
+     0,
+     -392,
+     -724,
+     -946,
+     -1024,
+     -946,
+     -724,
+     -392,
+     0,
+     392,
+     724,
+     946,
+     1024,
+     946,
+     724,
+     392
+    ],
+    "max_abs_diff_lsb": 2048,
+    "rel_l2_error": 1.4142786389613287,
+    "bins_exact": 1
+   },
+   {
+    "input": "impulse_8",
+    "hardware_q14_re": [
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024,
+     1024
+    ],
+    "hardware_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_re": [
+     1024,
+     -1024,
+     1024,
+     -1024,
+     1024,
+     -1024,
+     1024,
+     -1024,
+     1024,
+     -1024,
+     1024,
+     -1024,
+     1024,
+     -1024,
+     1024,
+     -1024
+    ],
+    "numpy_fft_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "max_abs_diff_lsb": 2048,
+    "rel_l2_error": 1.4142135623730951,
+    "bins_exact": 8
+   },
+   {
+    "input": "dc_1024",
+    "hardware_q14_re": [
+     16384,
+     8192,
+     8192,
+     8192,
+     8192,
+     8192,
+     8192,
+     8192,
+     16384,
+     8192,
+     8192,
+     8192,
+     8192,
+     8192,
+     8192,
+     8192
+    ],
+    "hardware_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_re": [
+     16384,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "max_abs_diff_lsb": 16384,
+    "rel_l2_error": 2.1213203435596424,
+    "bins_exact": 1
+   },
+   {
+    "input": "tone_f1",
+    "hardware_q14_re": [
+     0,
+     9890,
+     0,
+     -1473,
+     0,
+     -11069,
+     0,
+     294,
+     0,
+     -295,
+     0,
+     11068,
+     0,
+     1472,
+     0,
+     -9891
+    ],
+    "hardware_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_re": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_im": [
+     0,
+     -65536,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     3,
+     0,
+     -3,
+     0,
+     0,
+     0,
+     2,
+     0,
+     65536
+    ],
+    "max_abs_diff_lsb": 65536,
+    "rel_l2_error": 1.0255854245986988,
+    "bins_exact": 8
+   },
+   {
+    "input": "tone_f3",
+    "hardware_q14_re": [
+     0,
+     11068,
+     0,
+     9890,
+     0,
+     294,
+     0,
+     1472,
+     0,
+     -1473,
+     0,
+     -295,
+     0,
+     -9891,
+     0,
+     -11069
+    ],
+    "hardware_q14_im": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_re": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "numpy_fft_q14_im": [
+     0,
+     0,
+     0,
+     -65536,
+     0,
+     3,
+     0,
+     2,
+     0,
+     -2,
+     0,
+     -3,
+     0,
+     65536,
+     0,
+     0
+    ],
+    "max_abs_diff_lsb": 65536,
+    "rel_l2_error": 1.0255854245986988,
+    "bins_exact": 8
+   },
+   {
+    "input": "random_seed_20270101",
+    "hardware_q14_re": [
+     10198,
+     -32047,
+     -7591,
+     -12945,
+     -17932,
+     -30835,
+     -1771,
+     -7809,
+     10198,
+     24598,
+     15106,
+     12044,
+     -14300,
+     -3508,
+     -23632,
+     12813
+    ],
+    "hardware_q14_im": [
+     8714,
+     -32336,
+     -26679,
+     -8899,
+     2028,
+     3513,
+     5269,
+     -29704,
+     8714,
+     -14167,
+     13030,
+     17419,
+     -17962,
+     21628,
+     -14838,
+     -9182
+    ],
+    "numpy_fft_q14_re": [
+     10198,
+     109005,
+     38528,
+     34175,
+     3631,
+     -36373,
+     15203,
+     9328,
+     23106,
+     -140830,
+     -110310,
+     -65327,
+     -41915,
+     73118,
+     43639,
+     -17160
+    ],
+    "numpy_fft_q14_im": [
+     -56822,
+     -40540,
+     128129,
+     -17930,
+     -87675,
+     -87623,
+     111658,
+     155179,
+     -155720,
+     75469,
+     -210501,
+     83178,
+     -18507,
+     -75722,
+     80742,
+     156253
+    ],
+    "max_abs_diff_lsb": 223531,
+    "rel_l2_error": 1.1084938044645865,
+    "bins_exact": 0
+   }
+  ],
+  "qfft_qifft_round_trip": [
+   {
+    "input": "impulse_0",
+    "max_abs_err_lsb": 1024,
+    "rel_l2": 2.1213203435596424,
+    "max_abs_err_lsb_if_the_output_slice_were_16_bit": 1024,
+    "rel_l2_if_the_output_slice_were_16_bit": 2.1213203435596424
+   },
+   {
+    "input": "impulse_1",
+    "max_abs_err_lsb": 5791,
+    "rel_l2": 13.81865361739509,
+    "max_abs_err_lsb_if_the_output_slice_were_16_bit": 511,
+    "rel_l2_if_the_output_slice_were_16_bit": 1.2095454921359456
+   },
+   {
+    "input": "impulse_8",
+    "max_abs_err_lsb": 1024,
+    "rel_l2": 2.1213203435596424,
+    "max_abs_err_lsb_if_the_output_slice_were_16_bit": 1024,
+    "rel_l2_if_the_output_slice_were_16_bit": 2.1213203435596424
+   },
+   {
+    "input": "dc_1024",
+    "max_abs_err_lsb": 0,
+    "rel_l2": 0.0,
+    "max_abs_err_lsb_if_the_output_slice_were_16_bit": 8192,
+    "rel_l2_if_the_output_slice_were_16_bit": 4.69041575982343
+   },
+   {
+    "input": "tone_f1",
+    "max_abs_err_lsb": 9459,
+    "rel_l2": 1.0684411306087551,
+    "max_abs_err_lsb_if_the_output_slice_were_16_bit": 8925,
+    "rel_l2_if_the_output_slice_were_16_bit": 1.1146563434908832
+   },
+   {
+    "input": "tone_f3",
+    "max_abs_err_lsb": 9459,
+    "rel_l2": 1.0684411306087551,
+    "max_abs_err_lsb_if_the_output_slice_were_16_bit": 8925,
+    "rel_l2_if_the_output_slice_were_16_bit": 1.1146563434908832
+   },
+   {
+    "input": "random_seed_20270101",
+    "max_abs_err_lsb": 47658,
+    "rel_l2": 1.0314697247618605,
+    "max_abs_err_lsb_if_the_output_slice_were_16_bit": 48738,
+    "rel_l2_if_the_output_slice_were_16_bit": 0.9970186762726079
+   }
+  ],
+  "classification": {
+   "verdict": "latent RTL defect, in fact two independent ones: (i) the eight twiddle entries are the N=8 constants, (ii) the 4-bit index falls through to a no-rotation default for m >= 8",
+   "not_a_deliberate_3bit_approximation_because": [
+    "A deliberate 3-bit quantisation of the angle would still produce the correct e^{-j2pi m/16} for the low three bits, i.e. m=1 -> (15137, -6270). The RTL holds (11585, -11585) at m=1, which is e^{-j2pi/8}, a different transform length.",
+    "The QIFFT path uses the conjugate of the same table and the module calls the pair DFT/IDFT, so the code is not presenting itself as an approximation.",
+    "qis_qext2.v:4 asserts the constants are exact for N=16, which means the author believed the table was the 16-point one; the claim {0,+-1,+-sqrt2/2} is the N=8 set, so the defect is a length confusion, not a stated approximation.",
+    "The default arm makes bins 8..15 a partial derotation-free sum; no approximation of a DFT has that structure, and QFFT/QIFFT stop being an inverse pair."
+   ],
+   "effect": "the opcode remains labelled qfft/qifft in the ISA, the papers and the compiler, so any program using it silently computes a different transform"
+  }
+ },
+ "lut_domain_sweeps": {
+  "qsin": {
+   "inputs_swept": 65536,
+   "comparison": "numpy.sin(2*pi*v/65536)",
+   "max_abs_error_lsb": 11584,
+   "rms_error_lsb": 5172.384769857952,
+   "max_abs_error_full_scale_pct": 70.703125,
+   "rms_error_full_scale_pct": 31.56973126134004,
+   "exact_matches": 170,
+   "worst_input": 8191,
+   "interpretation": "45-degree bucket quantisation, exactly the design the RTL header describes (qis_qext2.v:5); the residual is the quantiser, not an arithmetic error"
+  },
+  "qcos": {
+   "inputs_swept": 65536,
+   "comparison": "numpy.cos(2*pi*v/65536)",
+   "max_abs_error_lsb": 11584,
+   "rms_error_lsb": 5172.384769857952,
+   "max_abs_error_full_scale_pct": 70.703125,
+   "rms_error_full_scale_pct": 31.56973126134004,
+   "exact_matches": 170,
+   "worst_input": 24575,
+   "interpretation": "45-degree bucket quantisation, exactly the design the RTL header describes (qis_qext2.v:5); the residual is the quantiser, not an arithmetic error"
+  },
+  "qexp": {
+   "inputs_swept": 65536,
+   "comparison": "numpy.exp(-v/65536)",
+   "max_abs_error_lsb": 1925,
+   "rms_error_lsb": 738.5434464554174,
+   "max_abs_error_full_scale_pct": 11.749267578125,
+   "rms_error_full_scale_pct": 4.507711465181991,
+   "exact_matches": 50,
+   "worst_input": 8189,
+   "interpretation": "bucket quantisation of x = v/65536 to 1/8 steps (qis_qext2.v:107) PLUS a rate error in the shipped LUT",
+   "implied_decay_rate_per_bucket": [
+    0.127203797893462,
+    0.12735162769627584,
+    0.1273929270433814,
+    0.12738617655250575,
+    0.12737958510787592,
+    0.12739141229150083,
+    0.12740178709168612
+   ],
+   "documented_decay_rate_per_bucket": 0.125,
+   "lut_vs_exp_minus_b_over_8_max_rel_err": 0.016671968122373648,
+   "lut_values": [
+    16384,
+    14427,
+    12700,
+    11180,
+    9843,
+    8666,
+    7629,
+    6716
+   ]
+  }
+ },
+ "spec_gloss_deviations": {
+  "wconv_spec_gloss": {
+   "spec_text": "docs/QIS_ISA_SPEC.md section 2.2: WCONV 0x10 = 'PSI array self-convolution'",
+   "rtl_formula": "qis_alu.v:96-108: r[k] = sum_{j<ks, k+j<16} x[j]*x[k+j]  (a lagged CORRELATION)",
+   "numpy_counterpart": "numpy.convolve(x, x)[k] = sum_j x[j]*x[k-j]",
+   "samples": 200,
+   "worst_sample": {
+    "rel_l2_vs_true_convolution": 0.9803420883740028,
+    "max_abs_diff_lsb": 1695588,
+    "re": [
+     239,
+     3951,
+     7618,
+     6284,
+     7010,
+     5930,
+     3022,
+     4772,
+     5376,
+     7579,
+     8159,
+     3912,
+     8051,
+     174,
+     6250,
+     43
+    ]
+   },
+   "verdict": "different operators. They coincide for symmetric input, which is why a gloss this loose has survived; on the sampled asymmetric inputs the correlation and the convolution differ by up to the reported number of LSB."
+  },
+  "wnorm_stated_target": {
+   "claim": "qis_alu.v:156 and qis_wave_unit.v:124 describe WNORM as normalising the field so that sum re^2 == 2^16",
+   "rtl_formula": "qis_alu.v:161-169: norm = sum re^2; wscale = 65536/norm; out = in*wscale (mod 2^16)",
+   "achieved": "scale^2 * norm = 2^32 / norm, which equals 2^16 only at norm == 2^16",
+   "survival_window": "scale >= 1 only for norm <= 65536; for norm > 65536 the integer division yields 0 and the entire field is zeroed",
+   "amplification": "for norm < 32768 the achieved norm exceeds the target (scale >= 2)",
+   "table": [
+    {
+     "input_re0": 1,
+     "norm_in": 1,
+     "scale_needed_for_target": 256.0,
+     "scale_rtl": 65536,
+     "norm_out_rtl": 0,
+     "target": 65536
+    },
+    {
+     "input_re0": 128,
+     "norm_in": 16384,
+     "scale_needed_for_target": 2.0,
+     "scale_rtl": 4,
+     "norm_out_rtl": 262144,
+     "target": 65536
+    },
+    {
+     "input_re0": 256,
+     "norm_in": 65536,
+     "scale_needed_for_target": 1.0,
+     "scale_rtl": 1,
+     "norm_out_rtl": 65536,
+     "target": 65536
+    },
+    {
+     "input_re0": 512,
+     "norm_in": 262144,
+     "scale_needed_for_target": 0.5,
+     "scale_rtl": 0,
+     "norm_out_rtl": 0,
+     "target": 65536
+    },
+    {
+     "input_re0": 1024,
+     "norm_in": 1048576,
+     "scale_needed_for_target": 0.25,
+     "scale_rtl": 0,
+     "norm_out_rtl": 0,
+     "target": 65536
+    },
+    {
+     "input_re0": 4096,
+     "norm_in": 16777216,
+     "scale_needed_for_target": 0.0625,
+     "scale_rtl": 0,
+     "norm_out_rtl": 0,
+     "target": 65536
+    },
+    {
+     "input_re0": 16384,
+     "norm_in": 268435456,
+     "scale_needed_for_target": 0.015625,
+     "scale_rtl": 0,
+     "norm_out_rtl": 0,
+     "target": 65536
+    },
+    {
+     "input_re0": 32767,
+     "norm_in": 1073676289,
+     "scale_needed_for_target": 0.007812738425855281,
+     "scale_rtl": 0,
+     "norm_out_rtl": 0,
+     "target": 65536
+    }
+   ]
+  },
+  "qphase_window": {
+   "rtl": "qis_qext2.v:29-30 reduces lanes 0..3 only",
+   "documented": "qis_qext2.v:7 and docs/QIS_ISA_SPEC.md call QPHASE the field vector sum",
+   "contrast_vector": "phase_window_split (lanes 0-3 = +100, lanes 4-15 = -30000)",
+   "rtl_code": 0,
+   "documented_code": 0,
+   "model_codes": {
+    "A_rust_sim": 3,
+    "B_independent_isa_sim": 3,
+    "C_independent_isa_ref": 3
+   },
+   "rtl_vs_16lane_disagreements_on_swept_vectors": 0,
+   "vectors_swept": 39
+  }
+ },
+ "qiifft_output_slice": {
+  "citation": "qis_qext2.v:86-87 (psi_re_out[k*16 +: 16] <= sr[29:18])",
+  "defect": "sr[29:18] is a 12-bit part-select.  A part-select of a signed vector is unsigned (IEEE 1800-2017 11.8.2), so the 16-bit lane receives a zero-extended 12-bit value: the result is confined to [0, 4095] and can never be negative.  QFFT's neighbouring slice sr[29:14] is 16 bits wide and does fill the lane, which is why the forward transform is unaffected.",
+  "consequence": "QIFFT cannot represent a negative result.  Combined with Finding 1 (qfft is not a DFT) the pair is doubly broken: the round trip fails both because the operator is not a DFT and because the inverse path cannot express half its range.",
+  "vectors_swept": 39,
+  "vectors_where_executed_rtl_matches_the_12bit_reference": 39,
+  "vectors_where_model_A_and_C_implement_the_16bit_reading": 25,
+  "rtl_output_range_observed": [
+   0,
+   4095
+  ],
+  "worst_vector": {
+   "vector": "impulse_1",
+   "rtl_matches_12bit_reference": true,
+   "model_A_matches_rtl": false,
+   "max_abs_16bit_vs_12bit_lsb": 61440,
+   "n_lanes_16bit_vs_12bit_differ": 3
+  },
+  "per_vector": [
+   {
+    "vector": "zeros",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "impulse_0",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "impulse_1",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 3
+   },
+   {
+    "vector": "impulse_4",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 4
+   },
+   {
+    "vector": "impulse_7",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 3
+   },
+   {
+    "vector": "impulse_8",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "impulse_9",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 3
+   },
+   {
+    "vector": "impulse_15",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 3
+   },
+   {
+    "vector": "dc_1024",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "dc_16384",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 16384,
+    "n_lanes_16bit_vs_12bit_differ": 16
+   },
+   {
+    "vector": "dc_full_scale",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 28672,
+    "n_lanes_16bit_vs_12bit_differ": 16
+   },
+   {
+    "vector": "ramp_pos",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "ramp_cross_zero",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 7
+   },
+   {
+    "vector": "ramp_neg",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 16
+   },
+   {
+    "vector": "tone_f1_real",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 4
+   },
+   {
+    "vector": "tone_f3_real",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 4
+   },
+   {
+    "vector": "tone_f4_real",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 2
+   },
+   {
+    "vector": "complex_phasor",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "rand_seed_20270101",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 12
+   },
+   {
+    "vector": "rand_seed_20270102",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 9
+   },
+   {
+    "vector": "rand_seed_20270103",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 6
+   },
+   {
+    "vector": "rand_seed_20270104",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 9
+   },
+   {
+    "vector": "rand_small",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 8
+   },
+   {
+    "vector": "rand_mixed_sign",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 9
+   },
+   {
+    "vector": "all_negative",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 16
+   },
+   {
+    "vector": "qrd_tie",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "qrd_metric_wrap",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 16
+   },
+   {
+    "vector": "qrd_wrap_selects_other",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 11
+   },
+   {
+    "vector": "qrd_metric_max",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "qrd_all_zero",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "phase_window_split",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 57344,
+    "n_lanes_16bit_vs_12bit_differ": 16
+   },
+   {
+    "vector": "phase_window_discriminating",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "phase_neg_octant",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 16
+   },
+   {
+    "vector": "dft_null_vector",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "bucket_sweep",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 7
+   },
+   {
+    "vector": "bucket_sweep_hi",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": false,
+    "max_abs_16bit_vs_12bit_lsb": 61440,
+    "n_lanes_16bit_vs_12bit_differ": 10
+   },
+   {
+    "vector": "wnorm_tiny",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "wnorm_fixed_point",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   },
+   {
+    "vector": "wnorm_mid",
+    "rtl_matches_12bit_reference": true,
+    "model_A_matches_rtl": true,
+    "max_abs_16bit_vs_12bit_lsb": 0,
+    "n_lanes_16bit_vs_12bit_differ": 0
+   }
+  ]
+ },
+ "qphase_octants": {
+  "citation": "qis_qext2.v:29-30 (declaration), :122-125 (octant selection)",
+  "why": "each term is $signed({16'd0, lane}); the concatenation's bit 31 is 0, so the term is the raw unsigned container in [0, 65535].  Both sums are therefore always non-negative, the guards at :122 are always true, and the branches at :123-:125 are dead.  A lane holding 0x8000 contributes +32768.",
+  "observed_codes_executed_rtl": [
+   0,
+   1
+  ],
+  "observed_codes_model_A": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "observed_codes_model_C": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "reachable_octants": 2,
+  "unreachable_octants": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "vectors_swept": 39,
+  "vectors_where_signed_and_unsigned_readings_differ": 10,
+  "contrast_vector": {
+   "name": "phase_window_discriminating",
+   "lanes_0_3": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "lanes_4_15_min": 1000,
+   "rtl_unsigned_4lane": 1,
+   "unsigned_16lane": 0,
+   "signed_4lane": 1,
+   "signed_16lane": 0,
+   "rtl_actual": 1,
+   "model_A": 0,
+   "model_C": 0
+  },
+  "effect": "QPHASE is documented and named as an 8-octant phase code; the RTL core can return 0 or 1 only, so it is a comparison of two unsigned magnitudes, not a phase."
+ },
+ "sign_convention_split": {
+  "statement": "WCONV/WATT/WPOOL/WNORM operate on the raw unsigned 16-bit containers (qis_alu.v:100,119,141,163 are plain part-selects of an unsigned wire); QFFT/QIFFT/QRD reinterpret the same containers as two's complement (qis_qext2.v:65-66, :131-132); and QPHASE sits BETWEEN the two -- it lives in the same module as QFFT but reads its lanes unsigned (qis_qext2.v:29-30 via $signed of a zero-extended concatenation). One field, three conventions, none of them written down.",
+  "evidence": {
+   "wop_unsigned": "qis_alu.v:100 `psi_re_in[wj*16 +: 16] * psi_re_in[(wk+wj)*16 +: 16]`",
+   "qop_signed": "qis_qext2.v:65 `lane_re = $signed(psi_re_in[n*16 +: 16]);`",
+   "qphase_unsigned": "qis_qext2.v:29 `$signed({16'd0, psi_re_in[0 +: 16]})` -- the concatenation's bit 31 is 0, so no sign extension happens"
+  },
+  "consequence": {
+   "all_minus_1000": {
+    "re0_signed": -1000,
+    "re0_unsigned_container": 64536,
+    "wnorm_norm_unsigned": 66638324736,
+    "wnorm_scale": 0,
+    "wnorm_out_all_zero": true
+   },
+   "all_plus_1000": {
+    "re0_signed": 1000,
+    "re0_unsigned_container": 1000,
+    "wnorm_norm_unsigned": 16000000,
+    "wnorm_scale": 0,
+    "wnorm_out_all_zero": true
+   },
+   "single_minus_1": {
+    "re0_signed": -1,
+    "re0_unsigned_container": 65535,
+    "wnorm_norm_unsigned": 4294836225,
+    "wnorm_scale": 0,
+    "wnorm_out_all_zero": true
+   }
+  },
+  "qenergy_of_minus_1000_field": {
+   "gpr": 2213815296,
+   "note": "squares, so the sign cancels; the split is harmless here"
+  }
+ },
+ "positive_corroboration": [
+  {
+   "op": "qload",
+   "opcode": "0x01",
+   "model": "A_rust_sim",
+   "vectors": 12,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 12 vectors"
+  },
+  {
+   "op": "qload",
+   "opcode": "0x01",
+   "model": "B_independent_isa_sim",
+   "vectors": 12,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 12 vectors"
+  },
+  {
+   "op": "qload",
+   "opcode": "0x01",
+   "model": "C_independent_isa_ref",
+   "vectors": 12,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 12 vectors"
+  },
+  {
+   "op": "qload",
+   "opcode": "0x01",
+   "model": "RTL_executed",
+   "vectors": 12,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 12 vectors"
+  },
+  {
+   "op": "qfft",
+   "opcode": "0x02",
+   "model": "A_rust_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qfft",
+   "opcode": "0x02",
+   "model": "B_independent_isa_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qfft",
+   "opcode": "0x02",
+   "model": "C_independent_isa_ref",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qfft",
+   "opcode": "0x02",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qifft",
+   "opcode": "0x03",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qsin",
+   "opcode": "0x05",
+   "model": "A_rust_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qsin",
+   "opcode": "0x05",
+   "model": "B_independent_isa_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qsin",
+   "opcode": "0x05",
+   "model": "C_independent_isa_ref",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qsin",
+   "opcode": "0x05",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qcos",
+   "opcode": "0x06",
+   "model": "A_rust_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qcos",
+   "opcode": "0x06",
+   "model": "B_independent_isa_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qcos",
+   "opcode": "0x06",
+   "model": "C_independent_isa_ref",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qcos",
+   "opcode": "0x06",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qexp",
+   "opcode": "0x07",
+   "model": "A_rust_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qexp",
+   "opcode": "0x07",
+   "model": "B_independent_isa_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qexp",
+   "opcode": "0x07",
+   "model": "C_independent_isa_ref",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qexp",
+   "opcode": "0x07",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qenergy",
+   "opcode": "0x09",
+   "model": "A_rust_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qenergy",
+   "opcode": "0x09",
+   "model": "B_independent_isa_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qenergy",
+   "opcode": "0x09",
+   "model": "C_independent_isa_ref",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qenergy",
+   "opcode": "0x09",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qphase",
+   "opcode": "0x0A",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qrd",
+   "opcode": "0x0B",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "qrn",
+   "opcode": "0x0D",
+   "model": "A_rust_sim",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "qrn",
+   "opcode": "0x0D",
+   "model": "B_independent_isa_sim",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "qrn",
+   "opcode": "0x0D",
+   "model": "C_independent_isa_ref",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "qrn",
+   "opcode": "0x0D",
+   "model": "RTL_executed",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "wconv",
+   "opcode": "0x10",
+   "model": "A_rust_sim",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "wconv",
+   "opcode": "0x10",
+   "model": "B_independent_isa_sim",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "wconv",
+   "opcode": "0x10",
+   "model": "C_independent_isa_ref",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "wconv",
+   "opcode": "0x10",
+   "model": "RTL_executed",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "watt",
+   "opcode": "0x14",
+   "model": "A_rust_sim",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "watt",
+   "opcode": "0x14",
+   "model": "B_independent_isa_sim",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "watt",
+   "opcode": "0x14",
+   "model": "C_independent_isa_ref",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "watt",
+   "opcode": "0x14",
+   "model": "RTL_executed",
+   "vectors": 156,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 156 vectors"
+  },
+  {
+   "op": "wpool",
+   "opcode": "0x18",
+   "model": "A_rust_sim",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "wpool",
+   "opcode": "0x18",
+   "model": "B_independent_isa_sim",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "wpool",
+   "opcode": "0x18",
+   "model": "C_independent_isa_ref",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "wpool",
+   "opcode": "0x18",
+   "model": "RTL_executed",
+   "vectors": 234,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 234 vectors"
+  },
+  {
+   "op": "wnorm",
+   "opcode": "0x1C",
+   "model": "A_rust_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "wnorm",
+   "opcode": "0x1C",
+   "model": "B_independent_isa_sim",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "wnorm",
+   "opcode": "0x1C",
+   "model": "C_independent_isa_ref",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  },
+  {
+   "op": "wnorm",
+   "opcode": "0x1C",
+   "model": "RTL_executed",
+   "vectors": 39,
+   "max_abs_diff_lsb": 0,
+   "statement": "bit-exact against the numpy reference on all 39 vectors"
+  }
+ ],
+ "not_validated": [
+  {
+   "model": "all",
+   "op": "qexp",
+   "reason": "qis_qext2.v contradicts itself: the module header (:6) writes 'exp(x)' while the opcode body (:104) writes 'exp(-x)' and ships a monotonically decreasing table. The reference models exp(-x); the exp(+x) reading is a different function and is NOT validated here."
+  },
+  {
+   "model": "all",
+   "op": "qfft/qifft",
+   "reason": "whether the intended transform is a 16-point DFT or an 8-point one is not settled by the tree: qis_qext2.v:4 says N=16, the shipped constants are the N=8 set, and docs/QIS_ISA_SPEC.md does not list the v3.4 QOP extension at all (its instruction table has 45 entries and none of qload/qfft/qifft/qsin/qcos/qexp/qenergy/qphase/qrd/qrn appears in them). What is validated is what the RTL computes."
+  },
+  {
+   "model": "C_independent_isa_ref",
+   "op": "all",
+   "reason": "isa_ref.run() has no PSI seeding hook, so the seeded comparison drives its step_narrow() directly. The driver is checked against isa_ref.run() on a zero-seed program; see model_c_driver_faithfulness_check."
+  },
+  {
+   "model": "all",
+   "op": "qload with a scalar above 0xFFF",
+   "reason": "the narrow encoding carries a 12-bit immediate and QLOAD takes its scalar from rs1, so the harness loads rs1 with MSP (0x20), whose immediate is also 12 bits. Scalars above 4095 would need the GOLDEN WIDE 2-word form; sim.rs decodes 0x80/subop 7 as that form but isa_ref.py:345-347 rejects subop 7 outright, so the two software models disagree about the encoding before the semantics are reached. Not validated here."
+  }
+ ],
+ "totals": {
+  "instructions_executed": 1143,
+  "operations_covered": 14,
+  "input_vectors": 39
+ },
+ "mutant": {
+  "qext2_source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qis_rtl\\qis_qext2.v",
+  "run_tag": "M-FROZEN-ALL",
+  "note": "Re-injected-defect run: the RTL leg executed an explicitly mutated copy of the QOP extension module while EXT kept the frozen as-coded readings. A_vs_RTL is therefore model-versus-hardware for the mutant, and RTL_vs_EXT remains a transcription check of the mutant against the as-coded reference.  Ledger and expected signatures: qslc/tests/divergence_mutants/mutants.json."
+ }
+}

@@ -1,0 +1,7 @@
+// front-end reachability fixture: the 2-D wave pooling, reached by name.
+fn main() {
+    let q: wave = qq(0);
+    let p: wave = wpool2d(q);
+    barrier;
+    return p;
+}

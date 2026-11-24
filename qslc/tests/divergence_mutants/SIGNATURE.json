@@ -1,0 +1,175 @@
+{
+ "schema": "weave_summer.qsl_divergence_mutants_signature/v1",
+ "ledger": "qslc/tests/divergence_mutants/mutants.json",
+ "harness": "papers/OOPSLA2027R1_QSL/extern/run_external_validation.py",
+ "mutants_expected": 4,
+ "mutants_passed": 4,
+ "verdict": "PASS",
+ "results": [
+  {
+   "id": "M-FROZEN-ALL",
+   "ok": true,
+   "rtl_source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qis_rtl\\qis_qext2.v",
+   "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\artifacts\\M-FROZEN-ALL.json",
+   "measured": {
+    "A_vs_B": "1143/1143",
+    "A_vs_C": "1143/1143",
+    "A_vs_EXT": "1104/1143",
+    "A_vs_RTL": "1104/1143",
+    "B_vs_C": "1143/1143",
+    "B_vs_EXT": "1104/1143",
+    "B_vs_RTL": "1104/1143",
+    "C_vs_EXT": "1104/1143",
+    "C_vs_RTL": "1104/1143",
+    "RTL_vs_EXT": "1143/1143"
+   },
+   "model_A_vs_RTL_by_op": {
+    "qcos": "39/39",
+    "qenergy": "39/39",
+    "qexp": "39/39",
+    "qfft": "39/39",
+    "qifft": "11/39",
+    "qload": "12/12",
+    "qphase": "29/39",
+    "qrd": "38/39",
+    "qrn": "234/234",
+    "qsin": "39/39",
+    "watt": "156/156",
+    "wconv": "156/156",
+    "wnorm": "39/39",
+    "wpool": "234/234"
+   },
+   "divergent_vectors_total": 39,
+   "expected": {
+    "A_vs_RTL": "1104/1143",
+    "A_vs_EXT": "1104/1143",
+    "RTL_vs_EXT": "1143/1143",
+    "A_vs_C": "1143/1143"
+   },
+   "mismatches": []
+  },
+  {
+   "id": "M-QIFFT-12BIT-SLICE",
+   "ok": true,
+   "rtl_source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\_scratch\\M-QIFFT-12BIT-SLICE.v",
+   "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\artifacts\\M-QIFFT-12BIT-SLICE.json",
+   "measured": {
+    "A_vs_B": "1143/1143",
+    "A_vs_C": "1143/1143",
+    "A_vs_EXT": "1104/1143",
+    "A_vs_RTL": "1115/1143",
+    "B_vs_C": "1143/1143",
+    "B_vs_EXT": "1104/1143",
+    "B_vs_RTL": "1115/1143",
+    "C_vs_EXT": "1104/1143",
+    "C_vs_RTL": "1115/1143",
+    "RTL_vs_EXT": "1132/1143"
+   },
+   "model_A_vs_RTL_by_op": {
+    "qcos": "39/39",
+    "qenergy": "39/39",
+    "qexp": "39/39",
+    "qfft": "39/39",
+    "qifft": "11/39",
+    "qload": "12/12",
+    "qphase": "39/39",
+    "qrd": "39/39",
+    "qrn": "234/234",
+    "qsin": "39/39",
+    "watt": "156/156",
+    "wconv": "156/156",
+    "wnorm": "39/39",
+    "wpool": "234/234"
+   },
+   "divergent_vectors_total": 28,
+   "expected": {
+    "A_vs_RTL": "1115/1143",
+    "A_vs_EXT": "1104/1143",
+    "RTL_vs_EXT": "1132/1143"
+   },
+   "mismatches": []
+  },
+  {
+   "id": "M-QPHASE-UNSIGNED-4LANE",
+   "ok": true,
+   "rtl_source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\_scratch\\M-QPHASE-UNSIGNED-4LANE.v",
+   "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\artifacts\\M-QPHASE-UNSIGNED-4LANE.json",
+   "measured": {
+    "A_vs_B": "1143/1143",
+    "A_vs_C": "1143/1143",
+    "A_vs_EXT": "1104/1143",
+    "A_vs_RTL": "1133/1143",
+    "B_vs_C": "1143/1143",
+    "B_vs_EXT": "1104/1143",
+    "B_vs_RTL": "1133/1143",
+    "C_vs_EXT": "1104/1143",
+    "C_vs_RTL": "1133/1143",
+    "RTL_vs_EXT": "1114/1143"
+   },
+   "model_A_vs_RTL_by_op": {
+    "qcos": "39/39",
+    "qenergy": "39/39",
+    "qexp": "39/39",
+    "qfft": "39/39",
+    "qifft": "39/39",
+    "qload": "12/12",
+    "qphase": "29/39",
+    "qrd": "39/39",
+    "qrn": "234/234",
+    "qsin": "39/39",
+    "watt": "156/156",
+    "wconv": "156/156",
+    "wnorm": "39/39",
+    "wpool": "234/234"
+   },
+   "divergent_vectors_total": 10,
+   "expected": {
+    "A_vs_RTL": "1133/1143",
+    "A_vs_EXT": "1104/1143",
+    "RTL_vs_EXT": "1114/1143"
+   },
+   "mismatches": []
+  },
+  {
+   "id": "M-QRD-16BIT-METRIC",
+   "ok": true,
+   "rtl_source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\_scratch\\M-QRD-16BIT-METRIC.v",
+   "artifact": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qslc\\tests\\divergence_mutants\\artifacts\\M-QRD-16BIT-METRIC.json",
+   "measured": {
+    "A_vs_B": "1143/1143",
+    "A_vs_C": "1143/1143",
+    "A_vs_EXT": "1104/1143",
+    "A_vs_RTL": "1142/1143",
+    "B_vs_C": "1143/1143",
+    "B_vs_EXT": "1104/1143",
+    "B_vs_RTL": "1142/1143",
+    "C_vs_EXT": "1104/1143",
+    "C_vs_RTL": "1142/1143",
+    "RTL_vs_EXT": "1105/1143"
+   },
+   "model_A_vs_RTL_by_op": {
+    "qcos": "39/39",
+    "qenergy": "39/39",
+    "qexp": "39/39",
+    "qfft": "39/39",
+    "qifft": "39/39",
+    "qload": "12/12",
+    "qphase": "39/39",
+    "qrd": "38/39",
+    "qrn": "234/234",
+    "qsin": "39/39",
+    "watt": "156/156",
+    "wconv": "156/156",
+    "wnorm": "39/39",
+    "wpool": "234/234"
+   },
+   "divergent_vectors_total": 1,
+   "expected": {
+    "A_vs_RTL": "1142/1143",
+    "A_vs_EXT": "1104/1143",
+    "RTL_vs_EXT": "1105/1143"
+   },
+   "mismatches": []
+  }
+ ]
+}

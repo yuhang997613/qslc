@@ -1,0 +1,13 @@
+// front-end reachability fixture: the 2-D family composed as a pipeline
+// (convolution -> pooling -> normalisation), reduced by the field reduction so that the
+// whole chain is observable as one scalar. Every step of this chain has RTL and simulator
+// agreeing lane for lane, so the composed value is checked exactly (see run_frontend_reach.py).
+fn main() {
+    let q: wave = qq(0);
+    let g: wave = wconv2d(q);
+    let p: wave = wpool2d(g);
+    let n: wave = wnorm2d(p);
+    let e: scalar = ewsum(n);
+    barrier;
+    return e;
+}
