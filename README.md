@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/yuhang997613/qslc/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/qslc/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> One repository, one subproject — part of a [open research portfolio](https://github.com/yuhang997613/research-portfolio).
+> One repository, one subproject — part of an [open research portfolio](https://github.com/yuhang997613/research-portfolio).
 
 A standalone Rust compiler for **QSL**, a small shader/wave/quantum DSL, plus a
 cycle-level simulator for the machine it targets. One binary, zero dependencies,
