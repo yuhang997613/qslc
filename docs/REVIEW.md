@@ -147,7 +147,7 @@ pass `-o`). Not fixed: `qslc/src/main.rs` is out of scope for this pass.
 ### F5 — There was no workspace root, so `cargo` in this tree built a different repository (medium; fixed)
 
 **Evidence:** command 1 — invoked from `dist/repos-v2/qslc`, `cargo metadata`
-reported `workspace_root = C:\Users\lenovo\WorkBuddy\Claw\brain\WeaveSummer` and
+reported `workspace_root = <workspace>` and
 listed 12 members of the enclosing monorepo. Cargo walks up the directory tree
 for a `[workspace]`, and there was none here.
 
